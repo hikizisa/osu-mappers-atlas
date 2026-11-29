@@ -5,7 +5,7 @@
     "demonym": "Norway",
     "nativeName": "Norway"
   },
-  "lastUpdated": "2026-11-15T09:02:03.434Z",
+  "lastUpdated": "2026-11-29T10:04:21.190Z",
   "totalMappers": 5,
   "totalBeatmaps": 286,
   "totalBeatmapsets": 103,
@@ -5063,7 +5063,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 94
       },
-      "lastUpdated": "2026-11-15T09:02:03.434Z"
+      "lastUpdated": "2026-11-29T10:04:21.190Z"
     },
     {
       "user_id": "3414261",
@@ -8724,9 +8724,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "23",
-          "playcount": "3853"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "2139627",
@@ -8743,9 +8741,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "21",
-          "playcount": "5797"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "2136340",
@@ -9442,7 +9438,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 77
       },
-      "lastUpdated": "2026-11-15T09:02:03.434Z"
+      "lastUpdated": "2026-11-29T10:04:21.190Z"
     },
     {
       "user_id": "8352623",
@@ -12495,7 +12491,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 57
       },
-      "lastUpdated": "2026-11-15T09:02:03.434Z"
+      "lastUpdated": "2026-11-29T10:04:21.190Z"
     },
     {
       "user_id": "9738159",
@@ -14080,7 +14076,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 29
       },
-      "lastUpdated": "2026-11-15T09:02:03.434Z"
+      "lastUpdated": "2026-11-29T10:04:21.190Z"
     },
     {
       "user_id": "3475189",
@@ -15438,9 +15434,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "354",
-          "playcount": "93448"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "1743421",
@@ -15767,7 +15761,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 29
       },
-      "lastUpdated": "2026-11-15T09:02:03.434Z"
+      "lastUpdated": "2026-11-29T10:04:21.190Z"
     }
   ]
 }
