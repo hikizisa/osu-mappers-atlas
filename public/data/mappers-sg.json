@@ -59,13 +59,13 @@
           "tags": "kuroko no basuke basketball which plays anime full version opening season 2 second rock alternate japanese handsome jrock j-rock グランロデオ",
           "genre_id": "4",
           "language_id": "3",
-          "favourite_count": "131",
+          "favourite_count": "138",
           "rating": "9.88889",
           "storyboard": "0",
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "7237",
+          "playcount": "10162",
           "passcount": "523",
           "packs": null,
           "max_combo": "2263",
@@ -14478,7 +14478,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "138",
+          "playcount": "10162"
         },
         {
           "beatmapset_id": "641211",
@@ -17765,13 +17767,13 @@
           "tags": "sdvx 4 xroniàl xéro xronial xero the 7th kacオリジナル楽曲コンテスト original song contest electronic instrumental speedcore chordstream",
           "genre_id": "10",
           "language_id": "5",
-          "favourite_count": "57",
+          "favourite_count": "59",
           "rating": "9.75",
           "storyboard": "0",
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "118",
+          "playcount": "154",
           "passcount": "32",
           "packs": "LR109",
           "max_combo": "8772",
@@ -17809,13 +17811,13 @@
           "tags": "sdvx 4 xroniàl xéro xronial xero the 7th kacオリジナル楽曲コンテスト original song contest electronic instrumental speedcore chordstream",
           "genre_id": "10",
           "language_id": "5",
-          "favourite_count": "57",
+          "favourite_count": "59",
           "rating": "9.75",
           "storyboard": "0",
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "37",
+          "playcount": "45",
           "passcount": "15",
           "packs": "LR109",
           "max_combo": "8756",
@@ -17853,13 +17855,13 @@
           "tags": "sdvx 4 xroniàl xéro xronial xero the 7th kacオリジナル楽曲コンテスト original song contest electronic instrumental speedcore chordstream",
           "genre_id": "10",
           "language_id": "5",
-          "favourite_count": "57",
+          "favourite_count": "59",
           "rating": "9.75",
           "storyboard": "0",
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "102",
+          "playcount": "133",
           "passcount": "24",
           "packs": "LR109",
           "max_combo": "8740",
@@ -24726,7 +24728,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "59",
+          "playcount": "332"
         }
       ],
       "guestDifficulties": [],
@@ -42433,13 +42437,13 @@
           "tags": "video game english chinese pop piano canto 8 viii the surrendered witnessing boss theme song cassie wei momocashew 葛西大和 yamato kasai pm project moon projectmili",
           "genre_id": "2",
           "language_id": "2",
-          "favourite_count": "65",
+          "favourite_count": "69",
           "rating": "7",
           "storyboard": "0",
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "297",
+          "playcount": "321",
           "passcount": "60",
           "packs": "SM342",
           "max_combo": "6910",
@@ -42477,13 +42481,13 @@
           "tags": "video game english chinese pop piano canto 8 viii the surrendered witnessing boss theme song cassie wei momocashew 葛西大和 yamato kasai pm project moon projectmili",
           "genre_id": "2",
           "language_id": "2",
-          "favourite_count": "65",
+          "favourite_count": "69",
           "rating": "7",
           "storyboard": "0",
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "446",
+          "playcount": "497",
           "passcount": "64",
           "packs": "SM342",
           "max_combo": "4607",
@@ -42527,7 +42531,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "1909",
+          "playcount": "1981",
           "passcount": "313",
           "packs": "SM335",
           "max_combo": "1477",
@@ -42571,7 +42575,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "1405",
+          "playcount": "1468",
           "passcount": "615",
           "packs": "SM335",
           "max_combo": "996",
@@ -43307,7 +43311,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "69",
+          "playcount": "818"
         },
         {
           "beatmapset_id": "2474711",
@@ -43331,7 +43337,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "25",
+          "playcount": "3449"
         },
         {
           "beatmapset_id": "1993035",

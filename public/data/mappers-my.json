@@ -62,13 +62,13 @@
           "tags": "cho-kaguya chou hime! movie kaguya-hime cpk かぐや kaguya 月見ヤチヨ yachiyo runami japanese pop jpop j-pop electronic anime original soundtrack ost cover bump of chicken boc motoo fujiwara 藤原基央 hiroaki masukawa 増川弘明 yoshifumi naoi 直井由文 hideo masu 升秀夫 taku inoue 井上拓",
           "genre_id": "5",
           "language_id": "3",
-          "favourite_count": "8",
+          "favourite_count": "9",
           "rating": "10",
           "storyboard": "0",
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "276",
+          "playcount": "409",
           "passcount": "40",
           "packs": null,
           "max_combo": "1247",
@@ -156,7 +156,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "758",
+          "playcount": "793",
           "passcount": "83",
           "packs": "ST391",
           "max_combo": "1758",
@@ -200,7 +200,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "378",
+          "playcount": "387",
           "passcount": "144",
           "packs": "ST391",
           "max_combo": "1169",
@@ -5989,7 +5989,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "9",
+          "playcount": "409"
         },
         {
           "beatmapset_id": "2505954",
@@ -6030,7 +6032,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "13",
+          "playcount": "1180"
         },
         {
           "beatmapset_id": "2176545",
@@ -7425,13 +7429,13 @@
           "tags": "mwc 2025 world cup mwc2025 mwc7k2025 qualifiers ln long note coordination featured artist fa electronic dance music japanese jpop",
           "genre_id": "10",
           "language_id": "3",
-          "favourite_count": "73",
+          "favourite_count": "74",
           "rating": "10",
           "storyboard": "0",
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "4627",
+          "playcount": "4879",
           "passcount": "1674",
           "packs": "LR89,P270",
           "max_combo": "4241",
@@ -7475,7 +7479,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "4186",
+          "playcount": "4447",
           "passcount": "1521",
           "packs": "P312,SM339",
           "max_combo": "7794",
@@ -11284,7 +11288,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "74",
+          "playcount": "4879"
         },
         {
           "beatmapset_id": "2501772",
@@ -11301,7 +11307,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "41",
+          "playcount": "4447"
         },
         {
           "beatmapset_id": "2325151",
