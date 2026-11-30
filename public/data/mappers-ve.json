@@ -5,7 +5,7 @@
     "demonym": "Venezuela",
     "nativeName": "Venezuela"
   },
-  "lastUpdated": "2026-11-16T09:19:51.092Z",
+  "lastUpdated": "2026-11-30T11:22:05.429Z",
   "totalMappers": 7,
   "totalBeatmaps": 250,
   "totalBeatmapsets": 52,
@@ -3923,9 +3923,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "388",
-          "playcount": "106496"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "2342727",
@@ -3963,9 +3961,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "74",
-          "playcount": "25006"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "2261087",
@@ -4079,9 +4075,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "60",
-          "playcount": "11459"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "1689156",
@@ -4126,9 +4120,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "269",
-          "playcount": "139478"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "2089549",
@@ -4676,7 +4668,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 87
       },
-      "lastUpdated": "2026-11-16T09:19:51.092Z"
+      "lastUpdated": "2026-11-30T11:22:05.429Z"
     },
     {
       "user_id": "131918",
@@ -8761,7 +8753,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 76
       },
-      "lastUpdated": "2026-11-16T09:19:51.092Z"
+      "lastUpdated": "2026-11-30T11:22:05.429Z"
     },
     {
       "user_id": "2140739",
@@ -10798,7 +10790,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 39
       },
-      "lastUpdated": "2026-11-16T09:19:51.092Z"
+      "lastUpdated": "2026-11-30T11:22:05.429Z"
     },
     {
       "user_id": "547882",
@@ -11906,7 +11898,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 20
       },
-      "lastUpdated": "2026-11-16T09:19:51.092Z"
+      "lastUpdated": "2026-11-30T11:22:05.429Z"
     },
     {
       "user_id": "2675027",
@@ -12739,7 +12731,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 15
       },
-      "lastUpdated": "2026-11-16T09:19:51.092Z"
+      "lastUpdated": "2026-11-30T11:22:05.429Z"
     },
     {
       "user_id": "3859048",
@@ -13295,7 +13287,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 10
       },
-      "lastUpdated": "2026-11-16T09:19:51.092Z"
+      "lastUpdated": "2026-11-30T11:22:05.429Z"
     },
     {
       "user_id": "45683",
@@ -13484,7 +13476,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 3
       },
-      "lastUpdated": "2026-11-16T09:19:51.092Z"
+      "lastUpdated": "2026-11-30T11:22:05.429Z"
     }
   ]
 }
