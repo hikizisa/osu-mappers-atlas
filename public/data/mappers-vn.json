@@ -5,7 +5,7 @@
     "demonym": "Vietnam",
     "nativeName": "Vietnam"
   },
-  "lastUpdated": "2026-11-17T10:27:48.574Z",
+  "lastUpdated": "2026-12-01T18:58:55.106Z",
   "totalMappers": 7,
   "totalBeatmaps": 466,
   "totalBeatmapsets": 108,
@@ -9959,7 +9959,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 188
       },
-      "lastUpdated": "2026-11-17T10:27:48.574Z"
+      "lastUpdated": "2026-12-01T18:58:55.106Z"
     },
     {
       "user_id": "7262798",
@@ -14909,9 +14909,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "335",
-          "playcount": "91896"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "1515555",
@@ -15042,9 +15040,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "158",
-          "playcount": "120353"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "1267263",
@@ -15061,9 +15057,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "155",
-          "playcount": "70202"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "1000057",
@@ -15972,7 +15966,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 111
       },
-      "lastUpdated": "2026-11-17T10:27:48.574Z"
+      "lastUpdated": "2026-12-01T18:58:55.106Z"
     },
     {
       "user_id": "6486831",
@@ -19473,7 +19467,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 65
       },
-      "lastUpdated": "2026-11-17T10:27:48.574Z"
+      "lastUpdated": "2026-12-01T18:58:55.106Z"
     },
     {
       "user_id": "2209412",
@@ -21955,7 +21949,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 46
       },
-      "lastUpdated": "2026-11-17T10:27:48.574Z"
+      "lastUpdated": "2026-12-01T18:58:55.106Z"
     },
     {
       "user_id": "252527",
@@ -23713,7 +23707,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 32
       },
-      "lastUpdated": "2026-11-17T10:27:48.574Z"
+      "lastUpdated": "2026-12-01T18:58:55.106Z"
     },
     {
       "user_id": "2743764",
@@ -24536,7 +24530,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 15
       },
-      "lastUpdated": "2026-11-17T10:27:48.574Z"
+      "lastUpdated": "2026-12-01T18:58:55.106Z"
     },
     {
       "user_id": "694267",
@@ -25051,7 +25045,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 9
       },
-      "lastUpdated": "2026-11-17T10:27:48.574Z"
+      "lastUpdated": "2026-12-01T18:58:55.106Z"
     }
   ]
 }

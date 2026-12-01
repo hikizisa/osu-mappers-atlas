@@ -1,6 +1,6 @@
 {
   "defaultCountry": "KR",
-  "generatedAt": "2026-11-30T11:22:09.638Z",
+  "generatedAt": "2026-12-01T18:58:59.413Z",
   "source": "https://osu.ppy.sh/rankings/osu/country",
   "countries": [
     {
@@ -685,7 +685,7 @@
       "nativeName": "France",
       "hasData": true,
       "mapperCount": 11,
-      "lastUpdated": "2026-11-17T10:27:34.211Z"
+      "lastUpdated": "2026-12-01T18:58:35.439Z"
     },
     {
       "code": "GF",
@@ -1495,7 +1495,7 @@
       "nativeName": "Philippines",
       "hasData": true,
       "mapperCount": 40,
-      "lastUpdated": "2026-11-17T10:27:37.323Z"
+      "lastUpdated": "2026-12-01T18:58:39.903Z"
     },
     {
       "code": "PL",
@@ -2071,7 +2071,7 @@
       "nativeName": "Vietnam",
       "hasData": true,
       "mapperCount": 7,
-      "lastUpdated": "2026-11-17T10:27:48.574Z"
+      "lastUpdated": "2026-12-01T18:58:55.106Z"
     },
     {
       "code": "VG",
