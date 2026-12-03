@@ -5,7 +5,7 @@
     "demonym": "Austria",
     "nativeName": "Austria"
   },
-  "lastUpdated": "2026-11-19T10:04:45.829Z",
+  "lastUpdated": "2026-12-03T00:10:47.123Z",
   "totalMappers": 2,
   "totalBeatmaps": 160,
   "totalBeatmapsets": 58,
@@ -6379,9 +6379,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "59",
-          "playcount": "6617"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "2557046",
@@ -6398,9 +6396,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "16",
-          "playcount": "1378"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "2538431",
@@ -6445,9 +6441,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "23",
-          "playcount": "8582"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "2495507",
@@ -6464,9 +6458,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "16",
-          "playcount": "1360"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "2480662",
@@ -6483,9 +6475,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "5",
-          "playcount": "967"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "2461510",
@@ -6523,9 +6513,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "24",
-          "playcount": "2749"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "2419181",
@@ -6577,9 +6565,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "66",
-          "playcount": "13785"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "2338848",
@@ -6624,9 +6610,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "117",
-          "playcount": "25502"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "2402732",
@@ -6643,9 +6627,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "17",
-          "playcount": "6868"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "2347281",
@@ -7024,9 +7006,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "131",
-          "playcount": "26591"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "2147438",
@@ -7043,9 +7023,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "21",
-          "playcount": "2584"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "2137241",
@@ -7062,9 +7040,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "21",
-          "playcount": "10549"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "1960126",
@@ -7898,7 +7874,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 143
       },
-      "lastUpdated": "2026-11-19T10:04:45.829Z"
+      "lastUpdated": "2026-12-03T00:10:47.123Z"
     },
     {
       "user_id": "73480",
@@ -8831,7 +8807,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 17
       },
-      "lastUpdated": "2026-11-19T10:04:45.829Z"
+      "lastUpdated": "2026-12-03T00:10:47.123Z"
     }
   ]
 }
