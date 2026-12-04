@@ -5,11 +5,11 @@
     "demonym": "Hong Kong",
     "nativeName": "Hong Kong"
   },
-  "lastUpdated": "2026-11-20T09:53:23.896Z",
+  "lastUpdated": "2026-12-04T03:00:33.009Z",
   "totalMappers": 58,
-  "totalBeatmaps": 3952,
-  "totalBeatmapsets": 886,
-  "totalOwnBeatmapsets": 886,
+  "totalBeatmaps": 3956,
+  "totalBeatmapsets": 887,
+  "totalOwnBeatmapsets": 887,
   "totalGuestBeatmapsets": 0,
   "totalGuestDiffs": 0,
   "totalOwnDifficulties": 3946,
@@ -18992,9 +18992,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "86",
-          "playcount": "20363"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "2613712",
@@ -20234,9 +20232,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "11",
-          "playcount": "7284"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "2170785",
@@ -20253,9 +20249,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "18",
-          "playcount": "4042"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "900108",
@@ -20300,9 +20294,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "62",
-          "playcount": "34421"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "2163558",
@@ -20333,9 +20325,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "74",
-          "playcount": "19191"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "2142885",
@@ -20415,9 +20405,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "235",
-          "playcount": "215101"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "2085344",
@@ -20455,9 +20443,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "205",
-          "playcount": "87205"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "2082478",
@@ -20516,9 +20502,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "57",
-          "playcount": "36466"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "2109521",
@@ -23015,7 +22999,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 430
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "394326",
@@ -41493,9 +41477,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "12",
-          "playcount": "4384"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "2106715",
@@ -45038,7 +45020,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 415
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "876419",
@@ -62604,7 +62586,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 330
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "7354729",
@@ -77053,9 +77035,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "91",
-          "playcount": "30812"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "2475339",
@@ -77114,9 +77094,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "730",
-          "playcount": "225016"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "2397979",
@@ -77161,9 +77139,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "152",
-          "playcount": "48605"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "2468347",
@@ -77180,9 +77156,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "66",
-          "playcount": "9451"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "2401973",
@@ -77248,9 +77222,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "176",
-          "playcount": "67571"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "2258353",
@@ -77302,9 +77274,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "60",
-          "playcount": "27447"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "1833718",
@@ -77349,9 +77319,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "150",
-          "playcount": "58514"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "2074153",
@@ -77403,9 +77371,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "110",
-          "playcount": "46518"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "2337469",
@@ -77724,9 +77690,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "616",
-          "playcount": "94577"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "2114695",
@@ -77785,9 +77749,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "606",
-          "playcount": "287269"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "2147857",
@@ -77860,9 +77822,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "1001",
-          "playcount": "743787"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "2091778",
@@ -79961,7 +79921,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 327
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "1367570",
@@ -92215,9 +92175,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "71",
-          "playcount": "14878"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "1857924",
@@ -94586,20 +94544,196 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 275
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "419954",
       "username": "Regou",
       "aliases": [],
       "country": "HK",
-      "rankedBeatmaps": 173,
-      "rankedBeatmapsets": 35,
-      "ownBeatmapsets": 35,
+      "rankedBeatmaps": 177,
+      "rankedBeatmapsets": 36,
+      "ownBeatmapsets": 36,
       "guestBeatmapsets": 0,
       "totalGuestDiffs": 0,
       "ownDifficulties": 173,
       "beatmaps": [
+        {
+          "beatmapset_id": "2360453",
+          "beatmap_id": "5696251",
+          "approved": "1",
+          "total_length": "255",
+          "hit_length": "252",
+          "version": "IOException's Insane",
+          "file_md5": "b2ff80d259565740d3e281fd847db907",
+          "diff_size": "4",
+          "diff_overall": "8.5",
+          "diff_approach": "9.2",
+          "diff_drain": "5",
+          "mode": "0",
+          "count_normal": "741",
+          "count_slider": "322",
+          "count_spinner": "3",
+          "submit_date": "2025-04-25 06:26:39",
+          "approved_date": "2026-12-02 01:02:34",
+          "last_update": "2026-11-24 16:06:10",
+          "artist": "xi-on",
+          "artist_unicode": "彩音 〜xi-on〜",
+          "title": "Reichi no Taiyou Shinkou ~ Nuclear Fusion",
+          "title_unicode": "霊知の太陽信仰　～ Nuclear Fusion",
+          "creator": "Regou",
+          "creator_id": "419954",
+          "bpm": "165",
+          "source": "東方地霊殿　～ Subterranean Animism.",
+          "tags": "saion ~xion~ ~xi-on~ 霊烏路空 コミックマーケット コミケ comic market comiket c76 東方project touhou chireiden 11 th11 solar sect of mystic wisdom electronic rock instrumental video game team shanghai alice zun 霊烏路 空 reiuji utsuho stage 6 touhoushisou shisou 東方志奏 3rd spell -asteroid orbit- xith-0003 okuu ioexception deadcode ceo of osu ceo_of_osu kojio paradogi onosakihito ono onosaki hito 324c 上海アリス幻樂団 上海アリス幻楽団 同人 doujin",
+          "genre_id": "10",
+          "language_id": "5",
+          "favourite_count": "14",
+          "rating": "9.53846",
+          "storyboard": "0",
+          "video": "0",
+          "download_unavailable": "0",
+          "audio_unavailable": "0",
+          "playcount": "610",
+          "passcount": "158",
+          "packs": null,
+          "max_combo": "1452",
+          "diff_aim": "2.62943",
+          "diff_speed": "2.56082",
+          "difficultyrating": "5.28236"
+        },
+        {
+          "beatmapset_id": "2360453",
+          "beatmap_id": "5745591",
+          "approved": "1",
+          "total_length": "255",
+          "hit_length": "254",
+          "version": "Ono's Taiko Oni",
+          "file_md5": "4b5a7eab901560577963166745d680e5",
+          "diff_size": "4",
+          "diff_overall": "5.5",
+          "diff_approach": "4",
+          "diff_drain": "5",
+          "mode": "1",
+          "count_normal": "1473",
+          "count_slider": "3",
+          "count_spinner": "0",
+          "submit_date": "2025-04-25 06:26:39",
+          "approved_date": "2026-12-02 01:02:34",
+          "last_update": "2026-11-24 16:06:10",
+          "artist": "xi-on",
+          "artist_unicode": "彩音 〜xi-on〜",
+          "title": "Reichi no Taiyou Shinkou ~ Nuclear Fusion",
+          "title_unicode": "霊知の太陽信仰　～ Nuclear Fusion",
+          "creator": "Regou",
+          "creator_id": "419954",
+          "bpm": "165",
+          "source": "東方地霊殿　～ Subterranean Animism.",
+          "tags": "saion ~xion~ ~xi-on~ 霊烏路空 コミックマーケット コミケ comic market comiket c76 東方project touhou chireiden 11 th11 solar sect of mystic wisdom electronic rock instrumental video game team shanghai alice zun 霊烏路 空 reiuji utsuho stage 6 touhoushisou shisou 東方志奏 3rd spell -asteroid orbit- xith-0003 okuu ioexception deadcode ceo of osu ceo_of_osu kojio paradogi onosakihito ono onosaki hito 324c 上海アリス幻樂団 上海アリス幻楽団 同人 doujin",
+          "genre_id": "10",
+          "language_id": "5",
+          "favourite_count": "14",
+          "rating": "9.53846",
+          "storyboard": "0",
+          "video": "0",
+          "download_unavailable": "0",
+          "audio_unavailable": "0",
+          "playcount": "46",
+          "passcount": "17",
+          "packs": null,
+          "max_combo": "1473",
+          "diff_aim": null,
+          "diff_speed": null,
+          "difficultyrating": "4.75178"
+        },
+        {
+          "beatmapset_id": "2360453",
+          "beatmap_id": "5749562",
+          "approved": "1",
+          "total_length": "255",
+          "hit_length": "243",
+          "version": "Kojio's Extra",
+          "file_md5": "d5f2f7b478a0b24446a809d30aee7ed3",
+          "diff_size": "6",
+          "diff_overall": "9",
+          "diff_approach": "8.5",
+          "diff_drain": "4",
+          "mode": "0",
+          "count_normal": "851",
+          "count_slider": "291",
+          "count_spinner": "2",
+          "submit_date": "2025-04-25 06:26:39",
+          "approved_date": "2026-12-02 01:02:34",
+          "last_update": "2026-11-24 16:06:10",
+          "artist": "xi-on",
+          "artist_unicode": "彩音 〜xi-on〜",
+          "title": "Reichi no Taiyou Shinkou ~ Nuclear Fusion",
+          "title_unicode": "霊知の太陽信仰　～ Nuclear Fusion",
+          "creator": "Regou",
+          "creator_id": "419954",
+          "bpm": "165",
+          "source": "東方地霊殿　～ Subterranean Animism.",
+          "tags": "saion ~xion~ ~xi-on~ 霊烏路空 コミックマーケット コミケ comic market comiket c76 東方project touhou chireiden 11 th11 solar sect of mystic wisdom electronic rock instrumental video game team shanghai alice zun 霊烏路 空 reiuji utsuho stage 6 touhoushisou shisou 東方志奏 3rd spell -asteroid orbit- xith-0003 okuu ioexception deadcode ceo of osu ceo_of_osu kojio paradogi onosakihito ono onosaki hito 324c 上海アリス幻樂団 上海アリス幻楽団 同人 doujin",
+          "genre_id": "10",
+          "language_id": "5",
+          "favourite_count": "14",
+          "rating": "9.53846",
+          "storyboard": "0",
+          "video": "0",
+          "download_unavailable": "0",
+          "audio_unavailable": "0",
+          "playcount": "454",
+          "passcount": "61",
+          "packs": null,
+          "max_combo": "1476",
+          "diff_aim": "3.49653",
+          "diff_speed": "2.67623",
+          "difficultyrating": "6.52046"
+        },
+        {
+          "beatmapset_id": "2360453",
+          "beatmap_id": "5955097",
+          "approved": "1",
+          "total_length": "255",
+          "hit_length": "255",
+          "version": "Belief in Sun",
+          "file_md5": "8c6530165d885be6547d0c8c4b66bf6c",
+          "diff_size": "4",
+          "diff_overall": "9",
+          "diff_approach": "0",
+          "diff_drain": "4",
+          "mode": "0",
+          "count_normal": "770",
+          "count_slider": "340",
+          "count_spinner": "0",
+          "submit_date": "2025-04-25 06:26:39",
+          "approved_date": "2026-12-02 01:02:34",
+          "last_update": "2026-11-24 16:06:10",
+          "artist": "xi-on",
+          "artist_unicode": "彩音 〜xi-on〜",
+          "title": "Reichi no Taiyou Shinkou ~ Nuclear Fusion",
+          "title_unicode": "霊知の太陽信仰　～ Nuclear Fusion",
+          "creator": "Regou",
+          "creator_id": "419954",
+          "bpm": "165",
+          "source": "東方地霊殿　～ Subterranean Animism.",
+          "tags": "saion ~xion~ ~xi-on~ 霊烏路空 コミックマーケット コミケ comic market comiket c76 東方project touhou chireiden 11 th11 solar sect of mystic wisdom electronic rock instrumental video game team shanghai alice zun 霊烏路 空 reiuji utsuho stage 6 touhoushisou shisou 東方志奏 3rd spell -asteroid orbit- xith-0003 okuu ioexception deadcode ceo of osu ceo_of_osu kojio paradogi onosakihito ono onosaki hito 324c 上海アリス幻樂団 上海アリス幻楽団 同人 doujin",
+          "genre_id": "10",
+          "language_id": "5",
+          "favourite_count": "14",
+          "rating": "9.53846",
+          "storyboard": "0",
+          "video": "0",
+          "download_unavailable": "0",
+          "audio_unavailable": "0",
+          "playcount": "652",
+          "passcount": "80",
+          "packs": null,
+          "max_combo": "1518",
+          "diff_aim": "3.49691",
+          "diff_speed": "3.28392",
+          "difficultyrating": "7.74907"
+        },
         {
           "beatmapset_id": "2333996",
           "beatmap_id": "5009100",
@@ -103774,18 +103908,56 @@
             }
           ],
           "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2360453",
+          "title": "Reichi no Taiyou Shinkou ~ Nuclear Fusion",
+          "artist": "xi-on",
+          "creator": "Regou",
+          "approved_date": "2026-12-02 01:02:34",
+          "difficulties": [
+            {
+              "beatmap_id": "5696251",
+              "version": "IOException's Insane",
+              "difficultyrating": "5.28236",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5745591",
+              "version": "Ono's Taiko Oni",
+              "difficultyrating": "4.75178",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5749562",
+              "version": "Kojio's Extra",
+              "difficultyrating": "6.52046",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5955097",
+              "version": "Belief in Sun",
+              "difficultyrating": "7.74907",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
         }
       ],
       "guestDifficulties": [],
       "stats": {
-        "totalBeatmaps": 173,
-        "totalBeatmapsets": 35,
-        "ownBeatmapsets": 35,
+        "totalBeatmaps": 177,
+        "totalBeatmapsets": 36,
+        "ownBeatmapsets": 36,
         "guestBeatmapsets": 0,
         "totalGuestDiffs": 0,
-        "ownDifficulties": 173
+        "ownDifficulties": 177
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "873961",
@@ -112323,7 +112495,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 159
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "3901754",
@@ -120515,7 +120687,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 154
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "310747",
@@ -127257,7 +127429,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 126
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "636114",
@@ -132820,6 +132992,23 @@
       ],
       "beatmapsets": [
         {
+          "beatmapset_id": "2007950",
+          "title": "TouchDown",
+          "artist": "Tanchiky",
+          "creator": "autofanboy",
+          "approved_date": "2026-11-14 17:02:38",
+          "difficulties": [
+            {
+              "beatmap_id": "4176785",
+              "version": "KickOff",
+              "difficultyrating": "4.61976",
+              "mode": "2",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
           "beatmapset_id": "1988423",
           "title": "Hacktivism",
           "artist": "Aoi vs. siqlo",
@@ -132943,9 +133132,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "34",
-          "playcount": "4924"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "1191707",
@@ -134125,25 +134312,6 @@
             }
           ],
           "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2007950",
-          "title": "TouchDown",
-          "artist": "Tanchiky",
-          "creator": "autofanboy",
-          "approved_date": "2026-11-14 17:02:38",
-          "difficulties": [
-            {
-              "beatmap_id": "4176785",
-              "version": "KickOff",
-              "difficultyrating": "4.61976",
-              "mode": "2",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true,
-          "favourite_count": "19",
-          "playcount": "622"
         }
       ],
       "guestDifficulties": [],
@@ -134155,7 +134323,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 126
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "2045914",
@@ -139093,9 +139261,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "102",
-          "playcount": "85360"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "1079970",
@@ -139976,7 +140142,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 111
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "643394",
@@ -144545,9 +144711,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "120",
-          "playcount": "33842"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "1514712",
@@ -145438,7 +145602,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 102
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "3178411",
@@ -150794,7 +150958,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 100
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "4600383",
@@ -155776,7 +155940,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 94
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "515967",
@@ -160280,7 +160444,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 86
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "4835997",
@@ -163690,7 +163854,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 64
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "155707",
@@ -166855,7 +167019,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 59
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "207340",
@@ -169928,7 +170092,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 57
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "2286528",
@@ -172932,7 +173096,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 56
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "7401",
@@ -175842,7 +176006,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 54
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "26507",
@@ -178744,7 +178908,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 54
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "21961",
@@ -181072,7 +181236,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 42
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "3718151",
@@ -183320,7 +183484,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 42
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "3793769",
@@ -185252,7 +185416,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 36
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "91501",
@@ -187163,7 +187327,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 35
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "27896",
@@ -189004,7 +189168,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 33
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "31610",
@@ -190732,7 +190896,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 32
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "4887865",
@@ -192470,7 +192634,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 32
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "1856463",
@@ -194096,7 +194260,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 30
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "3565813",
@@ -195732,7 +195896,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 30
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "220939",
@@ -197032,7 +197196,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 24
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "342856",
@@ -198281,7 +198445,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 23
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "100497",
@@ -199499,7 +199663,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 22
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "355278",
@@ -200544,7 +200708,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 19
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "968756",
@@ -201569,7 +201733,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 19
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "22343",
@@ -202563,7 +202727,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 18
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "324768",
@@ -203506,7 +203670,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 17
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "1530993",
@@ -204449,7 +204613,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 17
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "57603",
@@ -205219,7 +205383,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 14
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "321",
@@ -205930,7 +206094,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 12
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "214933",
@@ -206496,7 +206660,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 10
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "1367674",
@@ -207001,7 +207165,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 9
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "31054",
@@ -207516,7 +207680,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 9
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "1488736",
@@ -208071,7 +208235,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 9
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "18404",
@@ -208525,7 +208689,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 8
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "1927544",
@@ -208979,7 +209143,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 8
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "858416",
@@ -209321,7 +209485,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 6
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "42824",
@@ -209624,7 +209788,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 5
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "43938",
@@ -209925,7 +210089,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 5
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "10641",
@@ -210216,7 +210380,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 5
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "1333167",
@@ -210507,7 +210671,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 5
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "71",
@@ -210757,7 +210921,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 4
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "21870",
@@ -210997,7 +211161,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 4
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "6188",
@@ -211237,7 +211401,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 4
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "72",
@@ -211448,7 +211612,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 3
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "593",
@@ -211637,7 +211801,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 3
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "21824",
@@ -211826,7 +211990,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 3
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     },
     {
       "user_id": "312215",
@@ -212015,7 +212179,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 3
       },
-      "lastUpdated": "2026-11-20T09:53:23.896Z"
+      "lastUpdated": "2026-12-04T03:00:33.009Z"
     }
   ]
 }

@@ -5,7 +5,7 @@
     "demonym": "Portugal",
     "nativeName": "Portugal"
   },
-  "lastUpdated": "2026-12-01T20:38:14.108Z",
+  "lastUpdated": "2026-12-04T03:00:55.171Z",
   "totalMappers": 5,
   "totalBeatmaps": 136,
   "totalBeatmapsets": 32,
@@ -13,7 +13,7 @@
   "totalGuestBeatmapsets": 0,
   "totalGuestDiffs": 0,
   "totalOwnDifficulties": 136,
-  "scanType": "full",
+  "scanType": "incremental",
   "mappers": [
     {
       "user_id": "537344",
@@ -3990,37 +3990,37 @@
       ],
       "beatmapsets": [
         {
-          "beatmapset_id": "37380",
-          "title": "Sakura Forever Friendship",
-          "artist": "Mitani Nana",
+          "beatmapset_id": "729875",
+          "title": "Robin (Blockrock)",
+          "artist": "Joakim Sandberg",
           "creator": "Pereira006",
-          "approved_date": "2011-11-06 01:13:53",
+          "approved_date": "2018-05-05 08:20:04",
           "difficulties": [
             {
-              "beatmap_id": "120225",
-              "version": "Hard",
-              "difficultyrating": "3.25474",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "120428",
+              "beatmap_id": "1540509",
               "version": "Insane",
-              "difficultyrating": "4.2295",
+              "difficultyrating": "3.09706",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "122606",
+              "beatmap_id": "1554436",
+              "version": "Hard",
+              "difficultyrating": "2.79712",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "1554495",
+              "version": "Easy",
+              "difficultyrating": "1.39847",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "1554496",
               "version": "Normal",
-              "difficultyrating": "2.42073",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "122709",
-              "version": "Easy",
-              "difficultyrating": "1.78113",
+              "difficultyrating": "2.06981",
               "mode": "0",
               "isGuestDiff": false
             }
@@ -4028,120 +4028,37 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "39348",
-          "title": "Emerald Hill Zone (1-player)",
-          "artist": "Masato Nakamura",
+          "beatmapset_id": "469815",
+          "title": "osu!stream theme",
+          "artist": "nekodex",
           "creator": "Pereira006",
-          "approved_date": "2012-03-02 04:33:39",
+          "approved_date": "2017-01-28 04:00:24",
           "difficulties": [
             {
-              "beatmap_id": "125504",
-              "version": "Hard",
-              "difficultyrating": "2.79988",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "126360",
-              "version": "Dunskin's Taiko Oni",
-              "difficultyrating": "3.77373",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "127266",
+              "beatmap_id": "1093095",
               "version": "Insane",
-              "difficultyrating": "3.72678",
+              "difficultyrating": "4.16757",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "127289",
-              "version": "Easy",
-              "difficultyrating": "1.631",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "129077",
-              "version": "[TeA]'s Normal",
-              "difficultyrating": "2.25893",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "44321",
-          "title": "Smile of Sunshine",
-          "artist": "ESTi",
-          "creator": "Pereira006",
-          "approved_date": "2012-06-17 03:04:34",
-          "difficulties": [
-            {
-              "beatmap_id": "138890",
-              "version": "Easy",
-              "difficultyrating": "1.95139",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "138891",
-              "version": "Hard",
-              "difficultyrating": "2.70668",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "138892",
-              "version": "Insane",
-              "difficultyrating": "3.74342",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "138893",
+              "beatmap_id": "1108817",
               "version": "Normal",
-              "difficultyrating": "2.03092",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "53682",
-          "title": "Theme of Nova",
-          "artist": "Hideyuki Fukasawa",
-          "creator": "Pereira006",
-          "approved_date": "2012-09-15 23:15:43",
-          "difficulties": [
-            {
-              "beatmap_id": "163507",
-              "version": "Insane",
-              "difficultyrating": "3.82246",
+              "difficultyrating": "2.05874",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "164930",
-              "version": "Hard",
-              "difficultyrating": "2.4225",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "166889",
-              "version": "Normal",
-              "difficultyrating": "1.98303",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "166895",
+              "beatmap_id": "1108838",
               "version": "Easy",
-              "difficultyrating": "1.77076",
+              "difficultyrating": "1.65055",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "1108839",
+              "version": "Kuron's Hard",
+              "difficultyrating": "3.34752",
               "mode": "0",
               "isGuestDiff": false
             }
@@ -4149,141 +4066,203 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "56215",
-          "title": "Flying Battery Zone Act 2",
-          "artist": "Maeda Tatsuyuki",
+          "beatmapset_id": "499809",
+          "title": "Collision Chaos \"P\" mix",
+          "artist": "Masafumi Ogata",
           "creator": "Pereira006",
-          "approved_date": "2012-12-29 21:19:55",
+          "approved_date": "2016-11-18 04:40:16",
           "difficulties": [
             {
-              "beatmap_id": "170101",
+              "beatmap_id": "1063623",
               "version": "Insane",
-              "difficultyrating": "4.17652",
+              "difficultyrating": "3.63756",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "173565",
-              "version": "Dunskin's Muzukashii",
-              "difficultyrating": "2.8663",
-              "mode": "1",
+              "beatmap_id": "1064725",
+              "version": "Easy",
+              "difficultyrating": "1.69132",
+              "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "173566",
+              "beatmap_id": "1064726",
+              "version": "Hard",
+              "difficultyrating": "2.86613",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "1064727",
+              "version": "Normal",
+              "difficultyrating": "2.51483",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "461945",
+          "title": "Final Boss 2",
+          "artist": "Woofle",
+          "creator": "Pereira006",
+          "approved_date": "2016-06-21 07:40:09",
+          "difficulties": [
+            {
+              "beatmap_id": "989232",
+              "version": "Insane",
+              "difficultyrating": "4.64323",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "994699",
+              "version": "Hard",
+              "difficultyrating": "3.46273",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "994738",
+              "version": "Normal",
+              "difficultyrating": "2.35002",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "994755",
+              "version": "Easy",
+              "difficultyrating": "1.9132",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "439220",
+          "title": "Winky Face",
+          "artist": "World of Wandag",
+          "creator": "Pereira006",
+          "approved_date": "2016-06-07 11:00:10",
+          "difficulties": [
+            {
+              "beatmap_id": "945298",
+              "version": "Insane",
+              "difficultyrating": "4.21389",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "945869",
+              "version": "Hard",
+              "difficultyrating": "3.31824",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "946373",
+              "version": "Normal",
+              "difficultyrating": "2.08126",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "946425",
+              "version": "Easy",
+              "difficultyrating": "1.7292",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "424923",
+          "title": "Bossoft (Aquatic Boss Battle)",
+          "artist": "Woofle",
+          "creator": "Pereira006",
+          "approved_date": "2016-03-18 05:00:08",
+          "difficulties": [
+            {
+              "beatmap_id": "917798",
+              "version": "Insane",
+              "difficultyrating": "3.73998",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "918247",
+              "version": "Hard",
+              "difficultyrating": "2.99981",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "918366",
+              "version": "Normal",
+              "difficultyrating": "2.30221",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "918382",
+              "version": "Easy",
+              "difficultyrating": "1.73273",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "385028",
+          "title": "Escape From The City",
+          "artist": "Cash Cash RMX",
+          "creator": "Pereira006",
+          "approved_date": "2016-01-06 03:20:19",
+          "difficulties": [
+            {
+              "beatmap_id": "841144",
+              "version": "Easy",
+              "difficultyrating": "1.64088",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "841145",
+              "version": "Hard",
+              "difficultyrating": "2.9453",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "841146",
               "version": "Dunskin's Oni",
-              "difficultyrating": "4.07326",
+              "difficultyrating": "3.49733",
               "mode": "1",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "173744",
-              "version": "Crimmi's Normal",
-              "difficultyrating": "2.19021",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "174915",
-              "version": "R e d's Easy",
-              "difficultyrating": "1.60907",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "175726",
-              "version": "Hard",
-              "difficultyrating": "2.75853",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "71061",
-          "title": "Eggman's Theme",
-          "artist": "Masato Nakamura",
-          "creator": "Pereira006",
-          "approved_date": "2013-02-06 17:03:07",
-          "difficulties": [
-            {
-              "beatmap_id": "203993",
-              "version": "Insane",
-              "difficultyrating": "3.70168",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "204005",
+              "beatmap_id": "841147",
               "version": "Normal",
-              "difficultyrating": "1.83895",
+              "difficultyrating": "2.28781",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "204019",
-              "version": "Easy",
-              "difficultyrating": "1.43519",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "204350",
-              "version": "R e d's Hard",
-              "difficultyrating": "2.60418",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "204955",
-              "version": "Koka's Taiko Futsuu",
-              "difficultyrating": "1.957",
+              "beatmap_id": "846661",
+              "version": "Dunskin's Muzukashii",
+              "difficultyrating": "2.33308",
               "mode": "1",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "204956",
-              "version": "Koka's Taiko Oni",
-              "difficultyrating": "3.66934",
-              "mode": "1",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "212046",
-          "title": "Tengu Man Stage",
-          "artist": "Capcom Sound Team",
-          "creator": "Pereira006",
-          "approved_date": "2014-11-03 22:00:45",
-          "difficulties": [
-            {
-              "beatmap_id": "498609",
+              "beatmap_id": "846662",
               "version": "Insane",
-              "difficultyrating": "3.29459",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "498646",
-              "version": "Hard",
-              "difficultyrating": "2.54791",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "498667",
-              "version": "Normal",
-              "difficultyrating": "1.93357",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "498669",
-              "version": "Easy",
-              "difficultyrating": "1.52214",
+              "difficultyrating": "3.87317",
               "mode": "0",
               "isGuestDiff": false
             }
@@ -4291,37 +4270,37 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "217444",
-          "title": "Fortune Night 1",
-          "artist": "Woofle and Strife",
+          "beatmapset_id": "373347",
+          "title": "Arctic Justice (Frostbite Island)",
+          "artist": "Jake Kaufman",
           "creator": "Pereira006",
-          "approved_date": "2015-04-06 03:20:14",
+          "approved_date": "2015-12-04 13:20:08",
           "difficulties": [
             {
-              "beatmap_id": "511403",
-              "version": "Hard",
-              "difficultyrating": "3.04262",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "512394",
-              "version": "Normal",
-              "difficultyrating": "2.30924",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "512438",
-              "version": "Easy",
-              "difficultyrating": "1.70951",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "543834",
+              "beatmap_id": "817923",
               "version": "Insane",
-              "difficultyrating": "4.09768",
+              "difficultyrating": "4.04669",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "818336",
+              "version": "Hard",
+              "difficultyrating": "3.28456",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "818377",
+              "version": "Normal",
+              "difficultyrating": "2.51934",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "821487",
+              "version": "Yuiireira's Easy",
+              "difficultyrating": "1.89583",
               "mode": "0",
               "isGuestDiff": false
             }
@@ -4329,75 +4308,37 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "223668",
-          "title": "Up The Creek (Jade Creek 1)",
-          "artist": "Woofle and Strife",
+          "beatmapset_id": "358450",
+          "title": "HuniePop Theme",
+          "artist": "World of Wandag",
           "creator": "Pereira006",
-          "approved_date": "2015-05-29 22:20:14",
+          "approved_date": "2015-10-16 03:00:09",
           "difficulties": [
             {
-              "beatmap_id": "530197",
-              "version": "Hard",
-              "difficultyrating": "3.33766",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "538081",
-              "version": "Normal",
-              "difficultyrating": "2.46117",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "538112",
+              "beatmap_id": "788189",
               "version": "Easy",
-              "difficultyrating": "1.9436",
+              "difficultyrating": "1.76604",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "542636",
-              "version": "Insane",
-              "difficultyrating": "4.40032",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "310056",
-          "title": "Destiny",
-          "artist": "SNK Sound Team",
-          "creator": "Pereira006",
-          "approved_date": "2015-06-21 15:00:15",
-          "difficulties": [
-            {
-              "beatmap_id": "692976",
-              "version": "Insane",
-              "difficultyrating": "3.57042",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "693049",
+              "beatmap_id": "788190",
               "version": "Hard",
-              "difficultyrating": "2.84012",
+              "difficultyrating": "3.08579",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "693168",
+              "beatmap_id": "788191",
+              "version": "Insane",
+              "difficultyrating": "3.83583",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "788192",
               "version": "Normal",
-              "difficultyrating": "2.34508",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "693405",
-              "version": "Easy",
-              "difficultyrating": "1.79676",
+              "difficultyrating": "2.23842",
               "mode": "0",
               "isGuestDiff": false
             }
@@ -4464,37 +4405,37 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "358450",
-          "title": "HuniePop Theme",
-          "artist": "World of Wandag",
+          "beatmapset_id": "310056",
+          "title": "Destiny",
+          "artist": "SNK Sound Team",
           "creator": "Pereira006",
-          "approved_date": "2015-10-16 03:00:09",
+          "approved_date": "2015-06-21 15:00:15",
           "difficulties": [
             {
-              "beatmap_id": "788189",
-              "version": "Easy",
-              "difficultyrating": "1.76604",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "788190",
-              "version": "Hard",
-              "difficultyrating": "3.08579",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "788191",
+              "beatmap_id": "692976",
               "version": "Insane",
-              "difficultyrating": "3.83583",
+              "difficultyrating": "3.57042",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "788192",
+              "beatmap_id": "693049",
+              "version": "Hard",
+              "difficultyrating": "2.84012",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "693168",
               "version": "Normal",
-              "difficultyrating": "2.23842",
+              "difficultyrating": "2.34508",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "693405",
+              "version": "Easy",
+              "difficultyrating": "1.79676",
               "mode": "0",
               "isGuestDiff": false
             }
@@ -4502,37 +4443,37 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "373347",
-          "title": "Arctic Justice (Frostbite Island)",
-          "artist": "Jake Kaufman",
+          "beatmapset_id": "223668",
+          "title": "Up The Creek (Jade Creek 1)",
+          "artist": "Woofle and Strife",
           "creator": "Pereira006",
-          "approved_date": "2015-12-04 13:20:08",
+          "approved_date": "2015-05-29 22:20:14",
           "difficulties": [
             {
-              "beatmap_id": "817923",
-              "version": "Insane",
-              "difficultyrating": "4.04669",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "818336",
+              "beatmap_id": "530197",
               "version": "Hard",
-              "difficultyrating": "3.28456",
+              "difficultyrating": "3.33766",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "818377",
+              "beatmap_id": "538081",
               "version": "Normal",
-              "difficultyrating": "2.51934",
+              "difficultyrating": "2.46117",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "821487",
-              "version": "Yuiireira's Easy",
-              "difficultyrating": "1.89583",
+              "beatmap_id": "538112",
+              "version": "Easy",
+              "difficultyrating": "1.9436",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "542636",
+              "version": "Insane",
+              "difficultyrating": "4.40032",
               "mode": "0",
               "isGuestDiff": false
             }
@@ -4540,89 +4481,179 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "385028",
-          "title": "Escape From The City",
-          "artist": "Cash Cash RMX",
+          "beatmapset_id": "217444",
+          "title": "Fortune Night 1",
+          "artist": "Woofle and Strife",
           "creator": "Pereira006",
-          "approved_date": "2016-01-06 03:20:19",
+          "approved_date": "2015-04-06 03:20:14",
           "difficulties": [
             {
-              "beatmap_id": "841144",
-              "version": "Easy",
-              "difficultyrating": "1.64088",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "841145",
+              "beatmap_id": "511403",
               "version": "Hard",
-              "difficultyrating": "2.9453",
+              "difficultyrating": "3.04262",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "841146",
-              "version": "Dunskin's Oni",
-              "difficultyrating": "3.49733",
+              "beatmap_id": "512394",
+              "version": "Normal",
+              "difficultyrating": "2.30924",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "512438",
+              "version": "Easy",
+              "difficultyrating": "1.70951",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "543834",
+              "version": "Insane",
+              "difficultyrating": "4.09768",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "212046",
+          "title": "Tengu Man Stage",
+          "artist": "Capcom Sound Team",
+          "creator": "Pereira006",
+          "approved_date": "2014-11-03 22:00:45",
+          "difficulties": [
+            {
+              "beatmap_id": "498609",
+              "version": "Insane",
+              "difficultyrating": "3.29459",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "498646",
+              "version": "Hard",
+              "difficultyrating": "2.54791",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "498667",
+              "version": "Normal",
+              "difficultyrating": "1.93357",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "498669",
+              "version": "Easy",
+              "difficultyrating": "1.52214",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "71061",
+          "title": "Eggman's Theme",
+          "artist": "Masato Nakamura",
+          "creator": "Pereira006",
+          "approved_date": "2013-02-06 17:03:07",
+          "difficulties": [
+            {
+              "beatmap_id": "203993",
+              "version": "Insane",
+              "difficultyrating": "3.70168",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "204005",
+              "version": "Normal",
+              "difficultyrating": "1.83895",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "204019",
+              "version": "Easy",
+              "difficultyrating": "1.43519",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "204350",
+              "version": "R e d's Hard",
+              "difficultyrating": "2.60418",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "204955",
+              "version": "Koka's Taiko Futsuu",
+              "difficultyrating": "1.957",
               "mode": "1",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "841147",
-              "version": "Normal",
-              "difficultyrating": "2.28781",
+              "beatmap_id": "204956",
+              "version": "Koka's Taiko Oni",
+              "difficultyrating": "3.66934",
+              "mode": "1",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "56215",
+          "title": "Flying Battery Zone Act 2",
+          "artist": "Maeda Tatsuyuki",
+          "creator": "Pereira006",
+          "approved_date": "2012-12-29 21:19:55",
+          "difficulties": [
+            {
+              "beatmap_id": "170101",
+              "version": "Insane",
+              "difficultyrating": "4.17652",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "846661",
+              "beatmap_id": "173565",
               "version": "Dunskin's Muzukashii",
-              "difficultyrating": "2.33308",
+              "difficultyrating": "2.8663",
               "mode": "1",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "846662",
-              "version": "Insane",
-              "difficultyrating": "3.87317",
-              "mode": "0",
+              "beatmap_id": "173566",
+              "version": "Dunskin's Oni",
+              "difficultyrating": "4.07326",
+              "mode": "1",
               "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "424923",
-          "title": "Bossoft (Aquatic Boss Battle)",
-          "artist": "Woofle",
-          "creator": "Pereira006",
-          "approved_date": "2016-03-18 05:00:08",
-          "difficulties": [
+            },
             {
-              "beatmap_id": "917798",
-              "version": "Insane",
-              "difficultyrating": "3.73998",
+              "beatmap_id": "173744",
+              "version": "Crimmi's Normal",
+              "difficultyrating": "2.19021",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "918247",
+              "beatmap_id": "174915",
+              "version": "R e d's Easy",
+              "difficultyrating": "1.60907",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "175726",
               "version": "Hard",
-              "difficultyrating": "2.99981",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "918366",
-              "version": "Normal",
-              "difficultyrating": "2.30221",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "918382",
-              "version": "Easy",
-              "difficultyrating": "1.73273",
+              "difficultyrating": "2.75853",
               "mode": "0",
               "isGuestDiff": false
             }
@@ -4630,37 +4661,37 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "439220",
-          "title": "Winky Face",
-          "artist": "World of Wandag",
+          "beatmapset_id": "53682",
+          "title": "Theme of Nova",
+          "artist": "Hideyuki Fukasawa",
           "creator": "Pereira006",
-          "approved_date": "2016-06-07 11:00:10",
+          "approved_date": "2012-09-15 23:15:43",
           "difficulties": [
             {
-              "beatmap_id": "945298",
+              "beatmap_id": "163507",
               "version": "Insane",
-              "difficultyrating": "4.21389",
+              "difficultyrating": "3.82246",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "945869",
+              "beatmap_id": "164930",
               "version": "Hard",
-              "difficultyrating": "3.31824",
+              "difficultyrating": "2.4225",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "946373",
+              "beatmap_id": "166889",
               "version": "Normal",
-              "difficultyrating": "2.08126",
+              "difficultyrating": "1.98303",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "946425",
+              "beatmap_id": "166895",
               "version": "Easy",
-              "difficultyrating": "1.7292",
+              "difficultyrating": "1.77076",
               "mode": "0",
               "isGuestDiff": false
             }
@@ -4668,37 +4699,37 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "461945",
-          "title": "Final Boss 2",
-          "artist": "Woofle",
+          "beatmapset_id": "44321",
+          "title": "Smile of Sunshine",
+          "artist": "ESTi",
           "creator": "Pereira006",
-          "approved_date": "2016-06-21 07:40:09",
+          "approved_date": "2012-06-17 03:04:34",
           "difficulties": [
             {
-              "beatmap_id": "989232",
-              "version": "Insane",
-              "difficultyrating": "4.64323",
+              "beatmap_id": "138890",
+              "version": "Easy",
+              "difficultyrating": "1.95139",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "994699",
+              "beatmap_id": "138891",
               "version": "Hard",
-              "difficultyrating": "3.46273",
+              "difficultyrating": "2.70668",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "994738",
+              "beatmap_id": "138892",
+              "version": "Insane",
+              "difficultyrating": "3.74342",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "138893",
               "version": "Normal",
-              "difficultyrating": "2.35002",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "994755",
-              "version": "Easy",
-              "difficultyrating": "1.9132",
+              "difficultyrating": "2.03092",
               "mode": "0",
               "isGuestDiff": false
             }
@@ -4706,75 +4737,44 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "499809",
-          "title": "Collision Chaos \"P\" mix",
-          "artist": "Masafumi Ogata",
+          "beatmapset_id": "39348",
+          "title": "Emerald Hill Zone (1-player)",
+          "artist": "Masato Nakamura",
           "creator": "Pereira006",
-          "approved_date": "2016-11-18 04:40:16",
+          "approved_date": "2012-03-02 04:33:39",
           "difficulties": [
             {
-              "beatmap_id": "1063623",
-              "version": "Insane",
-              "difficultyrating": "3.63756",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "1064725",
-              "version": "Easy",
-              "difficultyrating": "1.69132",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "1064726",
+              "beatmap_id": "125504",
               "version": "Hard",
-              "difficultyrating": "2.86613",
+              "difficultyrating": "2.79988",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "1064727",
-              "version": "Normal",
-              "difficultyrating": "2.51483",
-              "mode": "0",
+              "beatmap_id": "126360",
+              "version": "Dunskin's Taiko Oni",
+              "difficultyrating": "3.77373",
+              "mode": "1",
               "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "469815",
-          "title": "osu!stream theme",
-          "artist": "nekodex",
-          "creator": "Pereira006",
-          "approved_date": "2017-01-28 04:00:24",
-          "difficulties": [
+            },
             {
-              "beatmap_id": "1093095",
+              "beatmap_id": "127266",
               "version": "Insane",
-              "difficultyrating": "4.16757",
+              "difficultyrating": "3.72678",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "1108817",
-              "version": "Normal",
-              "difficultyrating": "2.05874",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "1108838",
+              "beatmap_id": "127289",
               "version": "Easy",
-              "difficultyrating": "1.65055",
+              "difficultyrating": "1.631",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "1108839",
-              "version": "Kuron's Hard",
-              "difficultyrating": "3.34752",
+              "beatmap_id": "129077",
+              "version": "[TeA]'s Normal",
+              "difficultyrating": "2.25893",
               "mode": "0",
               "isGuestDiff": false
             }
@@ -4782,37 +4782,37 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "729875",
-          "title": "Robin (Blockrock)",
-          "artist": "Joakim Sandberg",
+          "beatmapset_id": "37380",
+          "title": "Sakura Forever Friendship",
+          "artist": "Mitani Nana",
           "creator": "Pereira006",
-          "approved_date": "2018-05-05 08:20:04",
+          "approved_date": "2011-11-06 01:13:53",
           "difficulties": [
             {
-              "beatmap_id": "1540509",
-              "version": "Insane",
-              "difficultyrating": "3.09706",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "1554436",
+              "beatmap_id": "120225",
               "version": "Hard",
-              "difficultyrating": "2.79712",
+              "difficultyrating": "3.25474",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "1554495",
-              "version": "Easy",
-              "difficultyrating": "1.39847",
+              "beatmap_id": "120428",
+              "version": "Insane",
+              "difficultyrating": "4.2295",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "1554496",
+              "beatmap_id": "122606",
               "version": "Normal",
-              "difficultyrating": "2.06981",
+              "difficultyrating": "2.42073",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "122709",
+              "version": "Easy",
+              "difficultyrating": "1.78113",
               "mode": "0",
               "isGuestDiff": false
             }
@@ -4829,7 +4829,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 90
       },
-      "lastUpdated": "2026-12-01T20:38:14.108Z"
+      "lastUpdated": "2026-12-04T03:00:55.171Z"
     },
     {
       "user_id": "3003978",
@@ -6124,199 +6124,37 @@
       ],
       "beatmapsets": [
         {
-          "beatmapset_id": "190736",
-          "title": "IGNITE (TV size ver.)",
-          "artist": "Aoi Eir",
-          "creator": "Yuzu-",
-          "approved_date": "2014-09-27 02:03:01",
+          "beatmapset_id": "467222",
+          "title": "Neko to Switch",
+          "artist": "Nanahira",
+          "creator": "Maruyu",
+          "approved_date": "2016-09-02 16:00:45",
           "difficulties": [
             {
-              "beatmap_id": "454118",
-              "version": "Hard",
-              "difficultyrating": "3.16989",
+              "beatmap_id": "999724",
+              "version": "Nyan!",
+              "difficultyrating": "4.65582",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "454119",
-              "version": "Normal",
-              "difficultyrating": "2.10178",
+              "beatmap_id": "1001291",
+              "version": "Akitoshi's Normal",
+              "difficultyrating": "2.15204",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "454120",
-              "version": "Collab Insane",
-              "difficultyrating": "4.71952",
+              "beatmap_id": "1006834",
+              "version": "Mira's Easy",
+              "difficultyrating": "1.84886",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "454448",
-              "version": "pishi's Easy",
-              "difficultyrating": "1.79966",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "454449",
-              "version": "Winber1's Extra",
-              "difficultyrating": "5.65991",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "455262",
-              "version": "toybot's Insane",
-              "difficultyrating": "4.50178",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "188621",
-          "title": "kururi",
-          "artist": "dai",
-          "creator": "Yuzu-",
-          "approved_date": "2014-09-29 01:02:09",
-          "difficulties": [
-            {
-              "beatmap_id": "449540",
-              "version": "Music Box",
-              "difficultyrating": "2.81623",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "449542",
-              "version": "Desperate's Easy",
-              "difficultyrating": "1.52073",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "449543",
-              "version": "Normal",
-              "difficultyrating": "1.96319",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "184079",
-          "title": "Hazy",
-          "artist": "sphere",
-          "creator": "Yuzu-",
-          "approved_date": "2014-10-30 17:00:46",
-          "difficulties": [
-            {
-              "beatmap_id": "440789",
-              "version": "Hard",
-              "difficultyrating": "2.83354",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "440790",
-              "version": "Normal",
-              "difficultyrating": "1.63111",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "500753",
-              "version": "Desperate's Insane",
-              "difficultyrating": "3.70287",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "233336",
-          "title": "Resuscitated Hope (TV Version)",
-          "artist": "Komine Lisa",
-          "creator": "Yuzu-",
-          "approved_date": "2014-12-10 17:41:37",
-          "difficulties": [
-            {
-              "beatmap_id": "541596",
-              "version": "Hard",
-              "difficultyrating": "2.4987",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "543381",
-              "version": "Normal",
-              "difficultyrating": "1.84851",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "551913",
-              "version": "Easy",
-              "difficultyrating": "1.46483",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "272431",
-          "title": "Saya no Uta",
-          "artist": "Ito Kanako",
-          "creator": "Yuzu-",
-          "approved_date": "2015-02-16 16:21:28",
-          "difficulties": [
-            {
-              "beatmap_id": "619269",
-              "version": "Miracle",
-              "difficultyrating": "2.30359",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "307854",
-          "title": "Prime number~Kimi to Deaeru Hi~",
-          "artist": "Okura Asuka",
-          "creator": "Yuzu-",
-          "approved_date": "2015-07-29 17:00:14",
-          "difficulties": [
-            {
-              "beatmap_id": "688618",
-              "version": "White",
-              "difficultyrating": "3.81674",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "689601",
-              "version": "Desperate's Easy",
-              "difficultyrating": "1.6466",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "690363",
-              "version": "Mira's Normal",
-              "difficultyrating": "2.12489",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "693423",
-              "version": "Karia's Hard",
-              "difficultyrating": "2.82841",
+              "beatmap_id": "1013629",
+              "version": "Meyrink's Hard",
+              "difficultyrating": "3.33254",
               "mode": "0",
               "isGuestDiff": false
             }
@@ -6369,37 +6207,199 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "467222",
-          "title": "Neko to Switch",
-          "artist": "Nanahira",
-          "creator": "Maruyu",
-          "approved_date": "2016-09-02 16:00:45",
+          "beatmapset_id": "307854",
+          "title": "Prime number~Kimi to Deaeru Hi~",
+          "artist": "Okura Asuka",
+          "creator": "Yuzu-",
+          "approved_date": "2015-07-29 17:00:14",
           "difficulties": [
             {
-              "beatmap_id": "999724",
-              "version": "Nyan!",
-              "difficultyrating": "4.65582",
+              "beatmap_id": "688618",
+              "version": "White",
+              "difficultyrating": "3.81674",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "1001291",
-              "version": "Akitoshi's Normal",
-              "difficultyrating": "2.15204",
+              "beatmap_id": "689601",
+              "version": "Desperate's Easy",
+              "difficultyrating": "1.6466",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "1006834",
-              "version": "Mira's Easy",
-              "difficultyrating": "1.84886",
+              "beatmap_id": "690363",
+              "version": "Mira's Normal",
+              "difficultyrating": "2.12489",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "1013629",
-              "version": "Meyrink's Hard",
-              "difficultyrating": "3.33254",
+              "beatmap_id": "693423",
+              "version": "Karia's Hard",
+              "difficultyrating": "2.82841",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "272431",
+          "title": "Saya no Uta",
+          "artist": "Ito Kanako",
+          "creator": "Yuzu-",
+          "approved_date": "2015-02-16 16:21:28",
+          "difficulties": [
+            {
+              "beatmap_id": "619269",
+              "version": "Miracle",
+              "difficultyrating": "2.30359",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "233336",
+          "title": "Resuscitated Hope (TV Version)",
+          "artist": "Komine Lisa",
+          "creator": "Yuzu-",
+          "approved_date": "2014-12-10 17:41:37",
+          "difficulties": [
+            {
+              "beatmap_id": "541596",
+              "version": "Hard",
+              "difficultyrating": "2.4987",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "543381",
+              "version": "Normal",
+              "difficultyrating": "1.84851",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "551913",
+              "version": "Easy",
+              "difficultyrating": "1.46483",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "184079",
+          "title": "Hazy",
+          "artist": "sphere",
+          "creator": "Yuzu-",
+          "approved_date": "2014-10-30 17:00:46",
+          "difficulties": [
+            {
+              "beatmap_id": "440789",
+              "version": "Hard",
+              "difficultyrating": "2.83354",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "440790",
+              "version": "Normal",
+              "difficultyrating": "1.63111",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "500753",
+              "version": "Desperate's Insane",
+              "difficultyrating": "3.70287",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "188621",
+          "title": "kururi",
+          "artist": "dai",
+          "creator": "Yuzu-",
+          "approved_date": "2014-09-29 01:02:09",
+          "difficulties": [
+            {
+              "beatmap_id": "449540",
+              "version": "Music Box",
+              "difficultyrating": "2.81623",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "449542",
+              "version": "Desperate's Easy",
+              "difficultyrating": "1.52073",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "449543",
+              "version": "Normal",
+              "difficultyrating": "1.96319",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "190736",
+          "title": "IGNITE (TV size ver.)",
+          "artist": "Aoi Eir",
+          "creator": "Yuzu-",
+          "approved_date": "2014-09-27 02:03:01",
+          "difficulties": [
+            {
+              "beatmap_id": "454118",
+              "version": "Hard",
+              "difficultyrating": "3.16989",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "454119",
+              "version": "Normal",
+              "difficultyrating": "2.10178",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "454120",
+              "version": "Collab Insane",
+              "difficultyrating": "4.71952",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "454448",
+              "version": "pishi's Easy",
+              "difficultyrating": "1.79966",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "454449",
+              "version": "Winber1's Extra",
+              "difficultyrating": "5.65991",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "455262",
+              "version": "toybot's Insane",
+              "difficultyrating": "4.50178",
               "mode": "0",
               "isGuestDiff": false
             }
@@ -6416,7 +6416,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 29
       },
-      "lastUpdated": "2026-12-01T20:38:14.108Z"
+      "lastUpdated": "2026-12-04T03:00:55.171Z"
     },
     {
       "user_id": "3996979",
@@ -6917,51 +6917,6 @@
       ],
       "beatmapsets": [
         {
-          "beatmapset_id": "327696",
-          "title": "Stay by my side",
-          "artist": "Draw the Emotional & Foreground Eclipse",
-          "creator": "- Milhofo -",
-          "approved_date": "2016-04-07 14:40:34",
-          "difficulties": [
-            {
-              "beatmap_id": "728001",
-              "version": "DavidEd's Insane",
-              "difficultyrating": "4.80885",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "733933",
-              "version": "Normal",
-              "difficultyrating": "2.21665",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "734648",
-              "version": "Hard",
-              "difficultyrating": "3.41464",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "734996",
-              "version": "Easy",
-              "difficultyrating": "1.57401",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "860188",
-              "version": "Chen",
-              "difficultyrating": "5.45264",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
           "beatmapset_id": "235068",
           "title": "MiKUSABBATH",
           "artist": "utsuP",
@@ -7012,6 +6967,51 @@
             }
           ],
           "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "327696",
+          "title": "Stay by my side",
+          "artist": "Draw the Emotional & Foreground Eclipse",
+          "creator": "- Milhofo -",
+          "approved_date": "2016-04-07 14:40:34",
+          "difficulties": [
+            {
+              "beatmap_id": "728001",
+              "version": "DavidEd's Insane",
+              "difficultyrating": "4.80885",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "733933",
+              "version": "Normal",
+              "difficultyrating": "2.21665",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "734648",
+              "version": "Hard",
+              "difficultyrating": "3.41464",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "734996",
+              "version": "Easy",
+              "difficultyrating": "1.57401",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "860188",
+              "version": "Chen",
+              "difficultyrating": "5.45264",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
         }
       ],
       "guestDifficulties": [],
@@ -7023,7 +7023,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 11
       },
-      "lastUpdated": "2026-12-01T20:38:14.108Z"
+      "lastUpdated": "2026-12-04T03:00:55.171Z"
     },
     {
       "user_id": "39355",
@@ -7212,7 +7212,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 3
       },
-      "lastUpdated": "2026-12-01T20:38:14.108Z"
+      "lastUpdated": "2026-12-04T03:00:55.171Z"
     },
     {
       "user_id": "16956",
@@ -7401,7 +7401,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 3
       },
-      "lastUpdated": "2026-12-01T20:38:14.108Z"
+      "lastUpdated": "2026-12-04T03:00:55.171Z"
     }
   ]
 }
