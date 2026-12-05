@@ -40,6 +40,8 @@ jobs:
       run: npm ci
 
     - name: Monthly full data refresh
+      id: fetch_data
+      continue-on-error: true
       env:
         OSU_API_KEY: ${{ secrets.OSU_API_KEY }}
         FORCE_REFRESH: 'true'
@@ -47,13 +49,17 @@ jobs:
         SHARD_COUNT: ${{ github.event.inputs.shard_count || '6' }}
       run: |
         npm run init-countries
+        set +e
         if [ -n "$COUNTRY_CODE" ]; then
           node scripts/fetch-country-batch.js --countries="$COUNTRY_CODE" --continue-on-error=false
         else
           SHARD_INDEX=$((10#$(date -u +%m) % SHARD_COUNT))
-          node scripts/fetch-all-countries.js --only-existing --shard-count="$SHARD_COUNT" --shard-index="$SHARD_INDEX" --continue-on-error=true --max-discovery-requests=100
+          node scripts/fetch-all-countries.js --only-existing --shard-count="$SHARD_COUNT" --shard-index="$SHARD_INDEX" --continue-on-error=true --discovery-mode=historical --max-discovery-requests=150
         fi
+        FETCH_STATUS=$?
+        set -e
         npm run init-countries
+        exit "$FETCH_STATUS"
 
     - name: Check for changes
       id: verify-changed-files
@@ -87,6 +93,10 @@ jobs:
         done
         echo "Failed to push after retries"
         exit 1
+
+    - name: Fail if data fetch failed
+      if: steps.fetch_data.outcome == 'failure'
+      run: exit 1
 
     - name: Build and deploy site
       if: steps.verify-changed-files.outputs.changed == 'true'

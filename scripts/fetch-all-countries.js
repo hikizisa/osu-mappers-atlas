@@ -5,6 +5,13 @@ const path = require('path');
 
 require('dotenv').config();
 
+const {
+  loadUserCountries,
+  saveUserCountries,
+  loadDiscoveryState,
+  saveDiscoveryState
+} = require('./lib/discovery-cache');
+
 const OSU_API_KEY = process.env.OSU_API_KEY;
 const BASE_URL = 'https://osu.ppy.sh/api';
 const DATA_DIR = path.join(__dirname, '..', 'data');
@@ -37,7 +44,11 @@ function delay(ms) {
 
 function readJsonIfExists(filePath, fallback) {
   if (!fs.existsSync(filePath)) return fallback;
-  return JSON.parse(fs.readFileSync(filePath, 'utf8'));
+  try {
+    return JSON.parse(fs.readFileSync(filePath, 'utf8'));
+  } catch (e) {
+    return fallback;
+  }
 }
 
 function normalizeCountryCode(code) {
@@ -45,6 +56,7 @@ function normalizeCountryCode(code) {
 }
 
 function normalizeIdList(ids) {
+  if (!Array.isArray(ids)) return [];
   return Array.from(new Set(
     ids
       .map(id => parseInt(id, 10))
@@ -108,6 +120,18 @@ function hasMapperData(countryCode) {
   }
 }
 
+function getExistingMapperIds(countryCode) {
+  const file = path.join(PUBLIC_DATA_DIR, `mappers-${countryCode.toLowerCase()}.json`);
+  if (!fs.existsSync(file)) return [];
+  try {
+    const data = JSON.parse(fs.readFileSync(file, 'utf8'));
+    if (Array.isArray(data.mappers)) {
+      return data.mappers.map(m => parseInt(m.user_id, 10)).filter(Number.isFinite);
+    }
+  } catch (e) {}
+  return [];
+}
+
 function selectCountries(allCountries) {
   const explicitCountries = getArg('countries');
   let selected = explicitCountries
@@ -159,30 +183,115 @@ async function makeApiRequest(url, params = {}, retries = MAX_RETRIES) {
   }
 }
 
-async function discoverMappersByCountry(countryCodes, sinceDate, maxRequests) {
+async function discoverMappersByCountry(countryCodes, options = {}) {
   if (!OSU_API_KEY) {
     throw new Error('OSU_API_KEY environment variable is required.');
   }
+
+  const {
+    discoveryMode = 'recent',
+    sinceDate = null,
+    maxRequests = 100,
+    recentDays = 30
+  } = options;
 
   const countrySet = new Set(countryCodes);
   const { mappersByCountry, checkedUsers } = loadExistingMappers();
   const discovered = Object.fromEntries(
     countryCodes.map(countryCode => [countryCode, mappersByCountry[countryCode] || []])
   );
+  const userCountries = loadUserCountries();
+  const discoveryState = loadDiscoveryState();
   let since = sinceDate;
+  if (!since) {
+    if (discoveryMode === 'recent') {
+      const d = new Date();
+      d.setDate(d.getDate() - recentDays);
+      since = d.toISOString().replace('T', ' ').substring(0, 19);
+    } else if (discoveryMode === 'historical' || discoveryMode === 'backfill') {
+      since = discoveryState.historicalCursor || DEFAULT_FETCH_START_DATE;
+    } else {
+      since = DEFAULT_FETCH_START_DATE;
+    }
+  }
+
+  console.log(`Starting discovery in [${discoveryMode.toUpperCase()}] mode from ${since} (max ${maxRequests} requests)...`);
+  console.log(`Pre-cached user countries available: ${Object.keys(userCountries).length}`);
+
   let requestCount = 0;
+  let totalBeatmapsChecked = 0;
+  let newUsersDiscovered = 0;
+  let cachedHits = 0;
+  let discoveryFailed = false;
+  const pendingUserIds = new Set();
+
+  async function resolveUserCountry(creatorId) {
+    const strId = String(creatorId);
+    const cachedCountryCode = normalizeCountryCode(userCountries[strId]);
+    if (cachedCountryCode) {
+      cachedHits++;
+      return { countryCode: cachedCountryCode, failed: false };
+    }
+
+    try {
+      const userData = await makeApiRequest(`${BASE_URL}/get_user`, {
+        k: OSU_API_KEY,
+        u: creatorId,
+        type: 'id'
+      });
+
+      const user = Array.isArray(userData) ? userData[0] : null;
+      const countryCode = normalizeCountryCode(user?.country);
+      if (countryCode) {
+        userCountries[strId] = countryCode;
+        newUsersDiscovered++;
+      }
+      return { countryCode, failed: false };
+    } catch (error) {
+      console.error(`Failed to check user ${creatorId}: ${error.message}`);
+      return { countryCode: null, failed: true };
+    } finally {
+      await delay(RATE_LIMIT_DELAY);
+    }
+  }
+
+  const previouslyPendingUserIds = normalizeIdList(discoveryState.pendingUserIds || []);
+  if (previouslyPendingUserIds.length > 0) {
+    console.log(`Retrying ${previouslyPendingUserIds.length} unresolved user lookups...`);
+  }
+  for (const creatorId of previouslyPendingUserIds) {
+    checkedUsers.add(creatorId);
+    const { countryCode, failed } = await resolveUserCountry(creatorId);
+    if (failed) {
+      pendingUserIds.add(creatorId);
+    } else if (countryCode && countrySet.has(countryCode)) {
+      discovered[countryCode].push(creatorId);
+    }
+  }
 
   while (requestCount < maxRequests) {
     console.log(`Discovery request ${requestCount + 1}/${maxRequests}: beatmaps since ${since}`);
-    const beatmaps = await makeApiRequest(`${BASE_URL}/get_beatmaps`, {
-      k: OSU_API_KEY,
-      since,
-      limit: MAX_BEATMAPS_PER_REQUEST
-    });
-
-    if (!Array.isArray(beatmaps) || beatmaps.length === 0) {
+    let beatmaps;
+    try {
+      beatmaps = await makeApiRequest(`${BASE_URL}/get_beatmaps`, {
+        k: OSU_API_KEY,
+        since,
+        limit: MAX_BEATMAPS_PER_REQUEST
+      });
+    } catch (err) {
+      console.error(`Failed discovery request at ${since}:`, err.message);
+      discoveryFailed = true;
       break;
     }
+
+    if (!Array.isArray(beatmaps) || beatmaps.length === 0) {
+      if (discoveryMode === 'historical' || discoveryMode === 'backfill') {
+        discoveryState.historicalComplete = true;
+      }
+      break;
+    }
+
+    totalBeatmapsChecked += beatmaps.length;
 
     for (const beatmap of beatmaps) {
       const creatorId = parseInt(beatmap.creator_id, 10);
@@ -190,24 +299,13 @@ async function discoverMappersByCountry(countryCodes, sinceDate, maxRequests) {
         continue;
       }
 
-      try {
-        const userData = await makeApiRequest(`${BASE_URL}/get_user`, {
-          k: OSU_API_KEY,
-          u: creatorId,
-          type: 'id'
-        });
-
-        const user = Array.isArray(userData) ? userData[0] : null;
-        const countryCode = normalizeCountryCode(user?.country);
-        if (countrySet.has(countryCode)) {
-          discovered[countryCode].push(creatorId);
-        }
-        checkedUsers.add(creatorId);
-      } catch (error) {
-        console.error(`Failed to check user ${creatorId}: ${error.message}`);
+      checkedUsers.add(creatorId);
+      const { countryCode, failed } = await resolveUserCountry(creatorId);
+      if (failed) {
+        pendingUserIds.add(creatorId);
+      } else if (countryCode && countrySet.has(countryCode)) {
+        discovered[countryCode].push(creatorId);
       }
-
-      await delay(RATE_LIMIT_DELAY);
     }
 
     const lastBeatmap = beatmaps[beatmaps.length - 1];
@@ -217,6 +315,9 @@ async function discoverMappersByCountry(countryCodes, sinceDate, maxRequests) {
     } else {
       since = nextSince;
       requestCount += 1;
+      if (discoveryMode === 'historical' || discoveryMode === 'backfill') {
+        discoveryState.historicalCursor = since;
+      }
     }
 
     await delay(RATE_LIMIT_DELAY);
@@ -226,22 +327,46 @@ async function discoverMappersByCountry(countryCodes, sinceDate, maxRequests) {
     discovered[countryCode] = normalizeIdList(discovered[countryCode]);
   }
 
+  // Update & persist caches
+  saveUserCountries(userCountries);
+
+  discoveryState.lastUpdated = new Date().toISOString();
+  discoveryState.totalBeatmapsScanned = (discoveryState.totalBeatmapsScanned || 0) + totalBeatmapsChecked;
+  discoveryState.totalUsersCached = Object.keys(userCountries).length;
+  discoveryState.pendingUserIds = normalizeIdList([...pendingUserIds]);
+  if (discoveryMode === 'recent') {
+    discoveryState.lastRecentDiscovery = new Date().toISOString();
+  } else if (discoveryMode === 'historical' || discoveryMode === 'backfill') {
+    discoveryState.historicalCursor = since;
+  }
+  saveDiscoveryState(discoveryState);
+
+  console.log(`Checked ${checkedUsers.size} unique users across ${totalBeatmapsChecked} beatmaps.`);
+  console.log(`Cache stats: ${cachedHits} hits, ${newUsersDiscovered} new users cached (total cached: ${Object.keys(userCountries).length}).`);
+  console.log(`Unresolved user lookups queued for retry: ${discoveryState.pendingUserIds.length}.`);
+  if (discoveryMode === 'historical' || discoveryMode === 'backfill') {
+    console.log(`Historical cursor advanced to: ${discoveryState.historicalCursor}`);
+  }
+
   return {
     generatedAt: new Date().toISOString(),
     source: `${BASE_URL}/get_beatmaps`,
-    since: sinceDate,
+    since,
+    discoveryMode,
     maxRequests,
+    discoveryFailed,
     checkedUserCount: checkedUsers.size,
+    totalBeatmapsChecked,
     countries: discovered
   };
 }
 
 function writeDiscoveryFile(filePath, discovery) {
   fs.mkdirSync(path.dirname(filePath), { recursive: true });
-  fs.writeFileSync(filePath, JSON.stringify(discovery, null, 2));
+  fs.writeFileSync(filePath, JSON.stringify(discovery, null, 2) + '\n');
 }
 
-function loadOrCreateDiscovery(countryCodes, sinceDate, maxRequests) {
+function loadOrCreateDiscovery(countryCodes, options) {
   const discoveryFile = getArg('discovery-file');
   const refreshDiscovery = hasFlag('refresh-discovery');
 
@@ -250,7 +375,7 @@ function loadOrCreateDiscovery(countryCodes, sinceDate, maxRequests) {
     return Promise.resolve(readJsonIfExists(discoveryFile, { countries: {} }));
   }
 
-  return discoverMappersByCountry(countryCodes, sinceDate, maxRequests).then(discovery => {
+  return discoverMappersByCountry(countryCodes, options).then(discovery => {
     if (discoveryFile) {
       writeDiscoveryFile(discoveryFile, discovery);
       console.log(`Discovery saved to ${discoveryFile}`);
@@ -282,12 +407,12 @@ function writeEmptyCountryData(countryCode, country) {
   };
 
   fs.mkdirSync(PUBLIC_DATA_DIR, { recursive: true });
-  fs.writeFileSync(outputFile, JSON.stringify(outputData, null, 2));
+  fs.writeFileSync(outputFile, JSON.stringify(outputData, null, 2) + '\n');
   console.log(`Wrote empty mapper data for ${countryCode}`);
 }
 
 function runCountryFetch(countryCode, mapperIds) {
-  console.log(`\n=== Fetching ${countryCode} from ${mapperIds.length} discovered mapper IDs ===`);
+  console.log(`\n=== Fetching ${countryCode} for ${mapperIds.length} mapper IDs ===`);
 
   const result = spawnSync(process.execPath, [FETCH_SCRIPT, '--country', countryCode, '--skip-discovery'], {
     cwd: path.join(__dirname, '..'),
@@ -300,7 +425,11 @@ function runCountryFetch(countryCode, mapperIds) {
     }
   });
 
-  return result.status || 0;
+  if (result.error) {
+    console.error(`Failed to launch fetch for ${countryCode}: ${result.error.message}`);
+    return 1;
+  }
+  return Number.isInteger(result.status) ? result.status : 1;
 }
 
 async function main() {
@@ -310,8 +439,11 @@ async function main() {
     .filter(Boolean)
     .sort();
   const selectedCountries = selectCountries(allCountries);
-  const sinceDate = getArg('since', config.defaultFetchStartDate || DEFAULT_FETCH_START_DATE);
-  const maxRequests = parseInt(getArg('max-discovery-requests', '200'), 10);
+
+  const discoveryMode = getArg('discovery-mode') || getArg('mode-discovery') || (hasFlag('historical') ? 'historical' : 'recent');
+  const explicitSince = getArg('since', null);
+  const recentDays = parseInt(getArg('recent-days', '30'), 10);
+  const maxRequests = parseInt(getArg('max-discovery-requests', discoveryMode === 'historical' ? '150' : '30'), 10);
   const dryRun = hasFlag('dry-run');
   const discoverOnly = hasFlag('discover-only');
   const writeEmpty = hasFlag('write-empty');
@@ -323,14 +455,27 @@ async function main() {
 
   console.log(`Loaded ${allCountries.length} countries.`);
   console.log(`Selected ${selectedCountries.length} countries: ${selectedCountries.join(', ') || '(none)'}`);
-  console.log(`Discovery window starts at ${sinceDate}; max requests: ${maxRequests}.`);
 
   if (selectedCountries.length === 0 && !discoverOnly) {
     console.log('No selected countries require fetching; skipping discovery.');
     return;
   }
 
-  const discovery = await loadOrCreateDiscovery(allCountries, sinceDate, maxRequests);
+  const discovery = await loadOrCreateDiscovery(allCountries, {
+    discoveryMode,
+    sinceDate: explicitSince,
+    maxRequests,
+    recentDays
+  });
+  const cachedIdsByCountry = {};
+  for (const [userId, countryCode] of Object.entries(loadUserCountries())) {
+    const normalizedCountryCode = normalizeCountryCode(countryCode);
+    if (!cachedIdsByCountry[normalizedCountryCode]) {
+      cachedIdsByCountry[normalizedCountryCode] = [];
+    }
+    cachedIdsByCountry[normalizedCountryCode].push(userId);
+  }
+
   const discoveredCounts = Object.fromEntries(
     selectedCountries.map(countryCode => [
       countryCode,
@@ -338,26 +483,31 @@ async function main() {
     ])
   );
 
-  console.log(`Checked ${discovery.checkedUserCount || 0} users during discovery.`);
-  console.log(`Selected-country discovered mapper counts: ${JSON.stringify(discoveredCounts)}`);
+  console.log(`Selected-country newly discovered mapper counts: ${JSON.stringify(discoveredCounts)}`);
 
   if (dryRun || discoverOnly || selectedCountries.length === 0) {
+    if (discovery.discoveryFailed) process.exitCode = 1;
     return;
   }
 
   const failures = [];
   for (const countryCode of selectedCountries) {
-    const mapperIds = normalizeIdList(discovery.countries?.[countryCode] || []);
-    if (mapperIds.length === 0) {
+    const discoveredIds = normalizeIdList(discovery.countries?.[countryCode] || []);
+    const cachedIds = normalizeIdList(cachedIdsByCountry[countryCode] || []);
+    const existingIds = getExistingMapperIds(countryCode);
+    const manualIds = normalizeIdList(config.countries?.[countryCode]?.manualMapperIds || []);
+    const allMapperIds = normalizeIdList([...manualIds, ...existingIds, ...cachedIds, ...discoveredIds]);
+
+    if (allMapperIds.length === 0) {
       if (writeEmpty) {
         writeEmptyCountryData(countryCode, config.countries[countryCode]);
       } else {
-        console.log(`Skipping ${countryCode}; no discovered mapper IDs.`);
+        console.log(`Skipping ${countryCode}; no discovered or existing mapper IDs.`);
       }
       continue;
     }
 
-    const status = runCountryFetch(countryCode, mapperIds);
+    const status = runCountryFetch(countryCode, allMapperIds);
     if (status !== 0) {
       failures.push({ countryCode, status });
       if (!continueOnError) break;
@@ -367,6 +517,10 @@ async function main() {
   if (failures.length > 0) {
     console.error(`Failed countries: ${failures.map(failure => `${failure.countryCode}(${failure.status})`).join(', ')}`);
     process.exit(1);
+  }
+  if (discovery.discoveryFailed) {
+    console.error('Mapper discovery was incomplete; see the earlier API error.');
+    process.exitCode = 1;
   }
 }
 

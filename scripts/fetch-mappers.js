@@ -3,6 +3,8 @@ const fsSync = require('fs');
 const fs = require('fs').promises;
 const path = require('path');
 
+const { loadUserCountries, saveUserCountries } = require('./lib/discovery-cache');
+
 // Load environment variables from .env file
 require('dotenv').config();
 
@@ -361,12 +363,13 @@ async function fetchAllBeatmapsForUser(userId, sinceDate = null) {
 async function fetchCountryMappersFromAPI(isFullScan = false) {
     const countryMappers = new Set();
     const checkedUsers = new Set();
+    const userCountries = loadUserCountries();
     
     console.log(`Discovering ${COUNTRY_SETTINGS.name} mappers from ranked beatmaps...`);
     
     // Determine date range based on scan type:
     // - Full scan (monthly): Check from the configured start date to catch all mappers
-    // - Incremental scan (daily): Check from a week ago to catch recent activity
+    // - Incremental scan (daily): Check from 30 days ago to catch recent activity
     let sinceDate;
     let maxRequests;
     
@@ -376,14 +379,15 @@ async function fetchCountryMappersFromAPI(isFullScan = false) {
         maxRequests = 200; // More requests for comprehensive scan
         console.log(`Full scan mode: Checking beatmaps since ${sinceDate} for comprehensive ${COUNTRY_SETTINGS.name} mapper discovery`);
     } else {
-        // Daily update: Check from a week ago for recent activity
-        const weekAgo = new Date();
-        weekAgo.setDate(weekAgo.getDate() - 7);
-        sinceDate = weekAgo.toISOString().split('T')[0]; // YYYY-MM-DD format
-        maxRequests = 20; // Fewer requests for incremental scan
-        console.log(`Daily update mode: Checking beatmaps from the last week for new ${COUNTRY_SETTINGS.name} mappers`);
+        // Daily update: Check from 30 days ago for recent activity
+        const lookback = new Date();
+        lookback.setDate(lookback.getDate() - 30);
+        sinceDate = lookback.toISOString().split('T')[0]; // YYYY-MM-DD format
+        maxRequests = 30; // 30 requests for incremental scan
+        console.log(`Incremental update mode: Checking beatmaps from the last 30 days (${sinceDate}) for new ${COUNTRY_SETTINGS.name} mappers`);
     }
     
+    let newUsersDiscovered = 0;
     try {
         // Fetch recent ranked beatmaps
         let hasMore = true;
@@ -391,7 +395,7 @@ async function fetchCountryMappersFromAPI(isFullScan = false) {
         let requestCount = 0;
         
         while (hasMore && requestCount < maxRequests) {
-            console.log(`Checking ${MAX_BEATMAPS_PER_REQUEST} beatmaps since ${since}...`)
+            console.log(`Checking ${MAX_BEATMAPS_PER_REQUEST} beatmaps since ${since}...`);
             const beatmaps = await makeApiRequest(`${BASE_URL}/get_beatmaps`, {
                 k: OSU_API_KEY,
                 since: since,
@@ -408,29 +412,39 @@ async function fetchCountryMappersFromAPI(isFullScan = false) {
             // Check each unique creator
             for (const beatmap of beatmaps) {
                 const creatorId = beatmap.creator_id;
+                const strId = String(creatorId);
                 
                 if (!checkedUsers.has(creatorId)) {
                     checkedUsers.add(creatorId);
                     
-                    try {
-                        // Get user data to check country
-                        const userData = await makeApiRequest(`${BASE_URL}/get_user`, {
-                            k: OSU_API_KEY,
-                            u: creatorId,
-                            type: 'id'
-                        });
-                        
-                        if (userData && userData.length > 0) {
-                            const user = userData[0];
-                            if (user.country === COUNTRY_SETTINGS.code) {
-                                countryMappers.add(creatorId);
-                                console.log(`Found ${COUNTRY_SETTINGS.name} mapper: ${user.username} (${creatorId})`);
+                    let countryCode = userCountries[strId];
+                    if (!countryCode) {
+                        try {
+                            // Get user data to check country
+                            const userData = await makeApiRequest(`${BASE_URL}/get_user`, {
+                                k: OSU_API_KEY,
+                                u: creatorId,
+                                type: 'id'
+                            });
+
+                            if (userData && userData.length > 0) {
+                                const user = userData[0];
+                                countryCode = (user.country || '').trim().toUpperCase();
+                                if (countryCode) {
+                                    userCountries[strId] = countryCode;
+                                    newUsersDiscovered++;
+                                }
                             }
+
+                            await delay(RATE_LIMIT_DELAY);
+                        } catch (error) {
+                            console.error(`Error checking user ${creatorId}:`, error.message);
                         }
-                        
-                        await delay(RATE_LIMIT_DELAY);
-                    } catch (error) {
-                        console.error(`Error checking user ${creatorId}:`, error.message);
+                    }
+
+                    if (countryCode === COUNTRY_SETTINGS.code) {
+                        countryMappers.add(creatorId);
+                        console.log(`Found ${COUNTRY_SETTINGS.name} mapper: ID ${creatorId}`);
                     }
                 }
             }
@@ -445,11 +459,14 @@ async function fetchCountryMappersFromAPI(isFullScan = false) {
             await delay(RATE_LIMIT_DELAY);
         }
         
+        if (newUsersDiscovered > 0) {
+            saveUserCountries(userCountries);
+        }
     } catch (error) {
         console.error(`Error discovering ${COUNTRY_SETTINGS.name} mappers:`, error.message);
     }
     
-    console.log(`Discovered ${countryMappers.size} ${COUNTRY_SETTINGS.name} mappers from recent beatmaps`);
+    console.log(`Discovered ${countryMappers.size} ${COUNTRY_SETTINGS.name} mappers from ranked beatmaps`);
     return Array.from(countryMappers);
 }
 
@@ -747,9 +764,11 @@ async function fetchCountryMappers() {
         }
     }
 
-    // Process configured and externally discovered mapper IDs
-    console.log(`Processing ${SEEDED_MAPPER_IDS.length} seeded mapper IDs...`);
-    for (const userId of SEEDED_MAPPER_IDS) {
+    // Process configured, existing, and externally discovered mapper IDs
+    const existingMapperIds = Array.from(mappers.keys()).map(id => parseInt(id, 10)).filter(Number.isFinite);
+    const allCandidateIds = normalizeIdList([...SEEDED_MAPPER_IDS, ...existingMapperIds]);
+    console.log(`Processing ${allCandidateIds.length} mapper IDs (${existingMapperIds.length} existing, ${SEEDED_MAPPER_IDS.length} seeded)...`);
+    for (const userId of allCandidateIds) {
         await processUser(userId.toString());
     }
 
