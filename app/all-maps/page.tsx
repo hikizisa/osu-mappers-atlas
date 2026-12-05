@@ -193,7 +193,7 @@ export default function AllMapsPage() {
           <div className="flex items-center justify-between mb-6">
             <Link
               href="/"
-              className="flex items-center gap-2 font-semibold text-osu-pink hover:text-sky-700 transition-colors"
+              className="flex items-center gap-2 font-semibold text-osu-pink hover:text-osu-pink/80 transition-colors duration-150"
             >
               <ArrowLeft className="h-5 w-5" />
               <span className="font-medium">{t.backToHome}</span>
@@ -219,7 +219,7 @@ export default function AllMapsPage() {
         <div className="atlas-sticky-controls animate-slide-in">
           <div className="atlas-panel p-6">
           <div className="space-y-4">
-            {/* First Row: Search */}
+            {/* First Row: Search & Sort */}
             <div className="flex flex-col sm:flex-row gap-4">
               <div className="flex-1">
                 <input
@@ -233,38 +233,40 @@ export default function AllMapsPage() {
               
               {/* Sort */}
               <div className="flex items-center gap-2 min-w-fit">
-                <label className="text-sm font-medium text-gray-700 dark:text-gray-300 whitespace-nowrap">{t.sortBy}:</label>
-                <select
-                  value={sortBy}
-                  onChange={(e) => setSortBy(e.target.value as 'date' | 'artist' | 'title' | 'favorite' | 'playcount')}
-                  className="px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-osu-pink focus:border-transparent dark:bg-gray-700 dark:border-gray-600 dark:text-white transition-all duration-200 ease-in-out"
-                >
-                  <option value="date">{t.sortByDate}</option>
-                  <option value="artist">{t.sortByArtist}</option>
-                  <option value="title">{t.sortByTitle}</option>
-                  <option value="favorite">{t.sortByFavorites}</option>
-                  <option value="playcount">{t.sortByPlaycount}</option>
-                </select>
-                <button
-                  onClick={() => setSortDirection(sortDirection === 'asc' ? 'desc' : 'asc')}
-                  className="p-2 border border-gray-300 rounded-lg hover:bg-gray-50 dark:border-gray-600 dark:hover:bg-gray-700 transition-all duration-200 ease-in-out"
-                  title={sortDirection === 'asc' ? t.ascending : t.descending}
-                >
-                  {sortDirection === 'asc' ? (
-                    <ChevronUp className="h-4 w-4 text-gray-600 dark:text-gray-300" />
-                  ) : (
-                    <ChevronDown className="h-4 w-4 text-gray-600 dark:text-gray-300" />
-                  )}
-                </button>
+                <label className="text-sm font-medium text-slate-700 dark:text-slate-300 whitespace-nowrap">{t.sortBy}:</label>
+                <div className="flex items-center">
+                  <select
+                    value={sortBy}
+                    onChange={(e) => setSortBy(e.target.value as 'date' | 'artist' | 'title' | 'favorite' | 'playcount')}
+                    className="px-3 py-2 border border-slate-300 dark:border-slate-700 rounded-l-md text-sm bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 focus:border-osu-pink focus:ring-1 focus:ring-osu-pink outline-none transition-colors duration-150"
+                  >
+                    <option value="date">{t.sortByDate}</option>
+                    <option value="artist">{t.sortByArtist}</option>
+                    <option value="title">{t.sortByTitle}</option>
+                    <option value="favorite">{t.sortByFavorites}</option>
+                    <option value="playcount">{t.sortByPlaycount}</option>
+                  </select>
+                  <button
+                    onClick={() => setSortDirection(sortDirection === 'asc' ? 'desc' : 'asc')}
+                    className="p-2 border border-l-0 border-slate-300 dark:border-slate-700 rounded-r-md text-sm bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700 focus:border-osu-pink focus:ring-1 focus:ring-osu-pink outline-none transition-colors duration-150"
+                    title={sortDirection === 'asc' ? t.ascending : t.descending}
+                  >
+                    {sortDirection === 'asc' ? (
+                      <ChevronUp className="h-4 w-4 text-slate-600 dark:text-slate-300" />
+                    ) : (
+                      <ChevronDown className="h-4 w-4 text-slate-600 dark:text-slate-300" />
+                    )}
+                  </button>
+                </div>
               </div>
             </div>
 
-            {/* Second Row: Mode Filter and Status Filter */}
+            {/* Second Row: Mode Filter, Status Filter, and Year Filter */}
             <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
               {/* Mode Filter */}
               <div className="flex flex-col sm:flex-row sm:items-center gap-2">
-                <label className="text-sm font-medium text-gray-700 dark:text-gray-300 whitespace-nowrap">{t.filterByMode}:</label>
-                <div className="flex gap-2 flex-wrap">
+                <label className="text-sm font-medium text-slate-700 dark:text-slate-300 whitespace-nowrap">{t.filterByMode}:</label>
+                <div className="flex gap-1.5 flex-wrap">
                   {[
                     { mode: '0' },
                     { mode: '1' },
@@ -282,10 +284,10 @@ export default function AllMapsPage() {
                         }
                         setSelectedModes(newModes)
                       }}
-                      className={`px-3 py-2 rounded-lg text-sm font-medium transition-all duration-200 ease-in-out ${
+                      className={`px-3 py-1.5 rounded-md text-sm font-medium transition-colors duration-150 ${
                         selectedModes.has(mode)
-                          ? 'bg-osu-pink text-white'
-                          : 'bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-600'
+                          ? 'bg-osu-pink text-slate-950'
+                          : 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700'
                       }`}
                       title={getModeName(mode, language)}
                     >
@@ -297,9 +299,9 @@ export default function AllMapsPage() {
 
               {/* Status Filter */}
               <div className="flex flex-col sm:flex-row sm:items-center gap-4">
-                <label className="text-sm font-medium text-gray-700 dark:text-gray-300 whitespace-nowrap">{t.filterByStatus}:</label>
+                <label className="text-sm font-medium text-slate-700 dark:text-slate-300 whitespace-nowrap">{t.filterByStatus}:</label>
                 <div className="flex gap-3 flex-wrap">
-                  <label className="flex items-center gap-2 cursor-pointer">
+                  <label className="flex items-center gap-2 cursor-pointer text-sm text-slate-700 dark:text-slate-300">
                     <input
                       type="checkbox"
                       checked={selectedStatuses.has('1')}
@@ -312,11 +314,11 @@ export default function AllMapsPage() {
                         }
                         setSelectedStatuses(newStatuses)
                       }}
-                      className="rounded border-gray-300 text-osu-pink focus:ring-osu-pink"
+                      className="rounded border-slate-300 dark:border-slate-700 text-osu-pink focus:ring-osu-pink"
                     />
-                    <span className="text-sm text-gray-700 dark:text-gray-300 whitespace-nowrap">R {t.ranked}</span>
+                    <span className="whitespace-nowrap font-medium">R {t.ranked}</span>
                   </label>
-                  <label className="flex items-center gap-2 cursor-pointer">
+                  <label className="flex items-center gap-2 cursor-pointer text-sm text-slate-700 dark:text-slate-300">
                     <input
                       type="checkbox"
                       checked={selectedStatuses.has('4')}
@@ -329,20 +331,20 @@ export default function AllMapsPage() {
                         }
                         setSelectedStatuses(newStatuses)
                       }}
-                      className="rounded border-gray-300 text-osu-pink focus:ring-osu-pink"
+                      className="rounded border-slate-300 dark:border-slate-700 text-osu-pink focus:ring-osu-pink"
                     />
-                    <span className="text-sm text-gray-700 dark:text-gray-300 whitespace-nowrap">L {t.loved}</span>
+                    <span className="whitespace-nowrap font-medium">L {t.loved}</span>
                   </label>
                 </div>
               </div>
 
               {/* Year Filter */}
               <div className="flex flex-col sm:flex-row sm:items-center gap-2">
-                <label className="text-sm font-medium text-gray-700 dark:text-gray-300 whitespace-nowrap">{t.filterByYear}:</label>
+                <label className="text-sm font-medium text-slate-700 dark:text-slate-300 whitespace-nowrap">{t.filterByYear}:</label>
                 <select
                   value={selectedYear}
                   onChange={(event) => setSelectedYear(event.target.value)}
-                  className="px-3 py-2 border border-gray-300 rounded-lg text-sm bg-white dark:bg-gray-700 dark:border-gray-600 dark:text-white focus:ring-2 focus:ring-osu-pink focus:border-transparent transition-all duration-200 ease-in-out"
+                  className="px-3 py-1.5 border border-slate-300 dark:border-slate-700 rounded-md text-sm bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 focus:border-osu-pink focus:ring-1 focus:ring-osu-pink outline-none transition-colors duration-150"
                 >
                   <option value={ALL_YEARS}>{t.allYears}</option>
                   {availableYears.map(year => (
@@ -353,7 +355,7 @@ export default function AllMapsPage() {
             </div>
           </div>
 
-          <div className="mt-4 text-sm text-gray-600 dark:text-gray-400">
+          <div className="mt-4 font-mono text-xs text-slate-500 dark:text-slate-400">
             {formatTemplate(t.showingBeatmapsets, {
               shown: displayedBeatmapsets.length,
               total: allFilteredBeatmapsets.length
@@ -379,20 +381,20 @@ export default function AllMapsPage() {
 
         {/* Loading more indicator */}
         {isLoadingMore && (
-          <div className="text-center py-8 animate-fade-in">
-            <div className="animate-spin rounded-full h-8 w-8 border-b-2 border-osu-pink mx-auto mb-2"></div>
-            <p className="text-gray-600 dark:text-gray-400 animate-pulse">
+          <div className="text-center py-8">
+            <div className="animate-spin rounded-full h-8 w-8 border-2 border-osu-pink border-t-transparent mx-auto mb-2"></div>
+            <p className="text-sm font-medium text-slate-600 dark:text-slate-400">
               {t.loadingMoreBeatmapsets}
             </p>
           </div>
         )}
 
-        {/* Load more button (fallback for users who prefer clicking) */}
+        {/* Load more button */}
         {!isLoadingMore && hasMore && displayedBeatmapsets.length > 0 && (
           <div className="text-center py-8">
             <button
               onClick={loadMore}
-              className="px-6 py-3 bg-osu-pink text-white rounded-lg hover:bg-osu-pink-dark transition-colors duration-200 font-medium"
+              className="rounded-sm bg-osu-pink px-5 py-2.5 text-sm font-semibold text-slate-950 transition-colors duration-150 hover:bg-pink-400 focus:outline-none focus:ring-2 focus:ring-osu-pink focus:ring-offset-2 focus:ring-offset-slate-950"
             >
               {t.loadMore}
             </button>
@@ -402,7 +404,7 @@ export default function AllMapsPage() {
         {/* No results message */}
         {allFilteredBeatmapsets.length === 0 && !loading && (
           <div className="text-center py-12">
-            <p className="text-gray-600 dark:text-gray-400 text-lg">
+            <p className="text-slate-600 dark:text-slate-400 text-base">
               {t.noBeatmapsetsFound}
             </p>
           </div>
@@ -411,13 +413,13 @@ export default function AllMapsPage() {
         {/* End of results message */}
         {!hasMore && displayedBeatmapsets.length > 0 && (
           <div className="text-center py-8">
-            <p className="text-gray-500 dark:text-gray-400">
+            <p className="text-xs text-slate-500 dark:text-slate-400">
               {t.endOfResults}
             </p>
           </div>
         )}
       </div>
-      
+
       {/* Floating Display Toggle */}
       <FloatingDisplayToggle
         displayStyle={displayStyle}

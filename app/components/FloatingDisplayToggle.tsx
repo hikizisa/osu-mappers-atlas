@@ -39,22 +39,22 @@ export const FloatingDisplayToggle: React.FC<FloatingDisplayToggleProps> = ({
   ]
 
   return (
-    // Sit left of the fixed back-to-top button + above the floating footer
-    <div className={`fixed bottom-20 right-20 z-50 ${className}`}>
-      <div className="bg-white dark:bg-gray-800 rounded-full shadow-lg border border-gray-200 dark:border-gray-700 p-2 flex gap-1">
+    <div className={`fixed bottom-20 right-[4.5rem] z-50 ${className}`}>
+      <div className="flex gap-0 border border-slate-700 bg-slate-950 p-1">
         {displayOptions.map(({ value, icon: Icon, tooltip }) => (
           <button
             key={value}
             onClick={() => onDisplayStyleChange(value)}
-            className={`p-3 rounded-full transition-all duration-200 ease-in-out ${
+            aria-pressed={displayStyle === value}
+            className={`p-2.5 transition-colors duration-150 ${
               displayStyle === value
-                ? 'bg-osu-pink text-white shadow-md scale-110'
-                : 'text-gray-600 dark:text-gray-300 hover:text-gray-800 dark:hover:text-white hover:bg-gray-100 dark:hover:bg-gray-700'
+                ? 'bg-osu-pink text-slate-950'
+                : 'text-slate-400 hover:text-white hover:bg-slate-800'
             }`}
             title={tooltip}
             aria-label={tooltip}
           >
-            <Icon className="h-5 w-5" />
+            <Icon className="h-4 w-4" />
           </button>
         ))}
       </div>

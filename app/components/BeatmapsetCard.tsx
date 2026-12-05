@@ -31,6 +31,7 @@ export const BeatmapsetCard: React.FC<BeatmapsetCardProps> = ({
 
   if (filteredDifficulties.length === 0) return null
 
+
   const status = getApprovedStatus(beatmapset.approved)
   const statusLabel =
     status.text === 'Approved' ? t.approved :
@@ -61,9 +62,9 @@ export const BeatmapsetCard: React.FC<BeatmapsetCardProps> = ({
     }
     
     return (
-      <div className={`bg-slate-50/95 dark:bg-gray-800 rounded-lg border-2 border-slate-300 dark:border-gray-600 hover:border-osu-pink dark:hover:border-osu-pink hover:shadow-lg transition-all duration-200 ${className}`}>
+      <div className={`bg-slate-900 rounded-sm border border-slate-800 hover:border-slate-700 transition-colors duration-150 ${className}`}>
         <div 
-          className="p-3 cursor-pointer hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors duration-200"
+          className="p-3 cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors duration-150"
           onClick={handleCardClick}
         >
           <div className="flex items-center justify-between gap-4">
@@ -73,26 +74,26 @@ export const BeatmapsetCard: React.FC<BeatmapsetCardProps> = ({
                 <span className={`text-xs px-2 py-0.5 rounded font-medium ${status.color} flex-shrink-0`}>
                   {status.code} {statusLabel}
                 </span>
-                <h4 className="font-medium text-gray-900 dark:text-white truncate">
+                <h4 className="font-medium text-slate-900 dark:text-white truncate">
                   {beatmapset.title}
                 </h4>
-                <span className="text-sm text-gray-500 dark:text-gray-400 flex-shrink-0">{t.byArtist} {beatmapset.artist}</span>
+                <span className="text-sm text-slate-500 dark:text-slate-400 flex-shrink-0">{t.byArtist} {beatmapset.artist}</span>
                 {showMapperName && (
-                  <span className="text-xs text-gray-500 dark:text-gray-400 flex-shrink-0">• {beatmapset.creator}</span>
+                  <span className="text-xs text-slate-500 dark:text-slate-400 flex-shrink-0">• {beatmapset.creator}</span>
                 )}
               </div>
             </div>
             
             {/* Right section: Stats and modes */}
             <div className="flex items-center gap-4 flex-shrink-0">
-              <div className="flex items-center gap-3 text-sm">
-                <span className="text-red-500">❤️ {formatNumber(favoriteCount)}</span>
-                <span className="text-blue-500">▶️ {formatNumber(totalPlaycount)}</span>
+              <div className="flex items-center gap-3 font-mono text-xs text-slate-600 dark:text-slate-300">
+                <span className="text-rose-500 font-medium">❤️ {formatNumber(favoriteCount)}</span>
+                <span className="text-sky-600 dark:text-sky-400 font-medium">▶️ {formatNumber(totalPlaycount)}</span>
               </div>
               
               <div className="flex items-center gap-1">
                 {uniqueModes.map(mode => (
-                  <span key={mode} className="inline-flex h-7 w-7 items-center justify-center rounded bg-gray-100 text-slate-700 dark:bg-gray-700 dark:text-slate-100" title={getModeName(mode)}>
+                  <span key={mode} className="inline-flex h-7 w-7 items-center justify-center rounded bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-200" title={getModeName(mode)}>
                     <ModeIcon mode={mode} className="h-4 w-4" />
                   </span>
                 ))}
@@ -102,7 +103,7 @@ export const BeatmapsetCard: React.FC<BeatmapsetCardProps> = ({
                 href={`https://osu.ppy.sh/beatmapsets/${beatmapset.beatmapset_id}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="external-link text-gray-400 hover:text-osu-pink transition-colors"
+                className="external-link text-slate-400 hover:text-osu-pink transition-colors duration-150"
                 title={t.openOnOsu}
               >
                 <ExternalLink className="h-4 w-4" />
@@ -110,34 +111,25 @@ export const BeatmapsetCard: React.FC<BeatmapsetCardProps> = ({
             </div>
           </div>
           
-          {/* Expanded beatmaps section with smooth animations */}
-          <div className={`overflow-hidden transition-all duration-300 ease-in-out ${
-            isExpanded ? 'max-h-96 opacity-100 mt-3' : 'max-h-0 opacity-0 mt-0'
-          }`}>
-            <div className="pt-3 border-t border-gray-200 dark:border-gray-700">
+          {/* Expanded beatmaps section */}
+          {isExpanded && (
+            <div className="mt-3 border-t border-slate-700 pt-3">
               <div className="space-y-2">
-                {filteredDifficulties.map((difficulty, index) => (
+                {filteredDifficulties.map((difficulty) => (
                   <div 
                     key={difficulty.beatmap_id} 
-                    className={`flex items-center gap-3 text-sm text-gray-600 dark:text-gray-400 transform transition-all duration-200 ease-out ${
-                      isExpanded 
-                        ? 'translate-y-0 opacity-100' 
-                        : 'translate-y-2 opacity-0'
-                    }`}
-                    style={{
-                      transitionDelay: isExpanded ? `${index * 50}ms` : '0ms'
-                    }}
+                    className="flex items-center gap-3 text-sm text-slate-600 dark:text-slate-400"
                   >
-                    <span className="inline-flex h-6 w-6 items-center justify-center rounded bg-gray-100 text-slate-700 dark:bg-gray-700 dark:text-slate-100">
+                    <span className="inline-flex h-6 w-6 items-center justify-center rounded bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-200">
                       <ModeIcon mode={difficulty.mode} className="h-3.5 w-3.5" />
                     </span>
                     <span className="flex-1 truncate">{difficulty.version}</span>
-                    <span className="flex items-center gap-1 text-xs">
+                    <span className="flex items-center gap-1 font-mono text-xs text-slate-500 dark:text-slate-400">
                       <span>▶️</span>
-              <span>{formatNumber(parseInt(difficulty.playcount || '0'))}</span>
+                      <span>{formatNumber(parseInt(difficulty.playcount || '0'))}</span>
                     </span>
                     <span 
-                      className="px-2 py-1 rounded text-xs font-bold transition-all duration-200 hover:scale-105"
+                      className="px-2 py-0.5 rounded font-mono text-xs font-bold"
                       style={getDifficultyStyle(parseFloat(difficulty.difficultyrating))}
                     >
                       ★{formatStarRating(difficulty.difficultyrating)}
@@ -146,7 +138,7 @@ export const BeatmapsetCard: React.FC<BeatmapsetCardProps> = ({
                 ))}
               </div>
             </div>
-          </div>
+          )}
         </div>
       </div>
     )
@@ -164,10 +156,10 @@ export const BeatmapsetCard: React.FC<BeatmapsetCardProps> = ({
     }
     
     return (
-      <div className={`bg-slate-50/95 dark:bg-gray-800 rounded-lg border-2 border-slate-300 dark:border-gray-600 hover:border-osu-pink dark:hover:border-osu-pink shadow-sm hover:shadow-lg transition-all duration-200 ${isExpanded ? 'col-span-full' : ''} ${className}`}>
+      <div className={`bg-slate-900 rounded-sm border border-slate-800 hover:border-slate-700 transition-colors duration-150 ${isExpanded ? 'col-span-full' : ''} ${className}`}>
         <div className="p-3">
           <div 
-            className="flex gap-3 cursor-pointer hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors duration-200 rounded-lg p-2 -m-2"
+            className="flex gap-3 cursor-pointer hover:bg-slate-800/50 transition-colors duration-150 p-2 -m-2"
             onClick={handleCardClick}
           >
             <div className="relative flex-shrink-0">
@@ -180,7 +172,7 @@ export const BeatmapsetCard: React.FC<BeatmapsetCardProps> = ({
                 <img
                   src={`https://assets.ppy.sh/beatmaps/${beatmapset.beatmapset_id}/covers/list.jpg`}
                   alt={`${beatmapset.title} cover`}
-                  className="w-16 h-16 object-cover rounded transition-transform duration-200 hover:scale-105"
+                  className="w-16 h-16 object-cover rounded border border-slate-200 dark:border-slate-800 bg-slate-800"
                   loading="lazy"
                   onError={(e) => {
                     e.currentTarget.style.display = 'none'
@@ -188,28 +180,28 @@ export const BeatmapsetCard: React.FC<BeatmapsetCardProps> = ({
                 />
               </a>
               <div className="absolute -top-1 -left-1">
-                <span className={`text-xs px-1 py-0.5 rounded ${status.color}`}>
+                <span className={`text-xs px-1 py-0.5 rounded font-medium ${status.color}`}>
                   {status.code}
                 </span>
               </div>
             </div>
             <div className="flex-1 min-w-0">
-              <h4 className="font-medium text-gray-900 dark:text-white truncate mb-1">
+              <h4 className="font-medium text-slate-900 dark:text-white truncate mb-1">
                 {beatmapset.title}
               </h4>
-              <p className="text-sm text-gray-600 dark:text-gray-400 truncate mb-2">
+              <p className="text-sm text-slate-600 dark:text-slate-400 truncate mb-2">
                 {t.byArtist} {beatmapset.artist}
               </p>
-              <div className="flex items-center justify-between text-xs text-gray-500 dark:text-gray-400">
+              <div className="flex items-center justify-between text-xs text-slate-500 dark:text-slate-400">
                 <div className="flex items-center gap-3">
                   {showMapperName && <span>{beatmapset.creator}</span>}
                 </div>
-                <div className="flex items-center gap-3">
-                  <span>❤️ {formatNumber(favoriteCount)}</span>
-                  <span>▶️ {formatNumber(totalPlaycount)}</span>
+                <div className="flex items-center gap-3 font-mono">
+                  <span className="text-rose-500">❤️ {formatNumber(favoriteCount)}</span>
+                  <span className="text-sky-600 dark:text-sky-400">▶️ {formatNumber(totalPlaycount)}</span>
                   <div className="flex items-center gap-1">
                     {uniqueModes.map(mode => (
-                      <span key={mode} className="inline-flex h-6 w-6 items-center justify-center rounded bg-gray-100 text-slate-700 dark:bg-gray-700 dark:text-slate-100" title={getModeName(mode)}>
+                      <span key={mode} className="inline-flex h-6 w-6 items-center justify-center rounded bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-200" title={getModeName(mode)}>
                         <ModeIcon mode={mode} className="h-3.5 w-3.5" />
                       </span>
                     ))}
@@ -218,8 +210,8 @@ export const BeatmapsetCard: React.FC<BeatmapsetCardProps> = ({
                     href={`https://osu.ppy.sh/beatmapsets/${beatmapset.beatmapset_id}`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="external-link text-gray-400 hover:text-osu-pink transition-colors"
-                title={t.openOnOsu}
+                    className="external-link text-slate-400 hover:text-osu-pink transition-colors duration-150"
+                    title={t.openOnOsu}
                   >
                     <ExternalLink className="h-3 w-3" />
                   </a>
@@ -228,34 +220,25 @@ export const BeatmapsetCard: React.FC<BeatmapsetCardProps> = ({
             </div>
           </div>
           
-          {/* Expanded beatmaps section with smooth animations */}
-          <div className={`overflow-hidden transition-all duration-300 ease-in-out ${
-            isExpanded ? 'max-h-96 opacity-100 mt-3' : 'max-h-0 opacity-0 mt-0'
-          }`}>
-            <div className="pt-3 border-t border-gray-200 dark:border-gray-700">
+          {/* Expanded beatmaps section */}
+          {isExpanded && (
+            <div className="mt-3 border-t border-slate-700 pt-3">
               <div className="space-y-2">
-                {filteredDifficulties.map((difficulty, index) => (
+                {filteredDifficulties.map((difficulty) => (
                   <div 
                     key={difficulty.beatmap_id} 
-                    className={`flex items-center gap-3 text-sm text-gray-600 dark:text-gray-400 transform transition-all duration-200 ease-out ${
-                      isExpanded 
-                        ? 'translate-y-0 opacity-100' 
-                        : 'translate-y-2 opacity-0'
-                    }`}
-                    style={{
-                      transitionDelay: isExpanded ? `${index * 50}ms` : '0ms'
-                    }}
+                    className="flex items-center gap-3 text-sm text-slate-600 dark:text-slate-400"
                   >
-                    <span className="inline-flex h-6 w-6 items-center justify-center rounded bg-gray-100 text-slate-700 dark:bg-gray-700 dark:text-slate-100">
+                    <span className="inline-flex h-6 w-6 items-center justify-center rounded bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-200">
                       <ModeIcon mode={difficulty.mode} className="h-3.5 w-3.5" />
                     </span>
                     <span className="flex-1 truncate">{difficulty.version}</span>
-                    <span className="flex items-center gap-1 text-xs">
+                    <span className="flex items-center gap-1 font-mono text-xs text-slate-500 dark:text-slate-400">
                       <span>▶️</span>
                       <span>{formatNumber(parseInt(difficulty.playcount || '0'))}</span>
                     </span>
                     <span 
-                      className="px-2 py-1 rounded text-xs font-bold transition-all duration-200 hover:scale-105"
+                      className="px-2 py-0.5 rounded font-mono text-xs font-bold"
                       style={getDifficultyStyle(parseFloat(difficulty.difficultyrating))}
                     >
                       ★{formatStarRating(difficulty.difficultyrating)}
@@ -264,7 +247,7 @@ export const BeatmapsetCard: React.FC<BeatmapsetCardProps> = ({
                 ))}
               </div>
             </div>
-          </div>
+          )}
         </div>
       </div>
     )
@@ -272,9 +255,9 @@ export const BeatmapsetCard: React.FC<BeatmapsetCardProps> = ({
 
   // Card display style (default)
   return (
-    <div className={`bg-slate-50/95 dark:bg-gray-800 rounded-lg border-2 border-slate-300 dark:border-gray-600 hover:border-osu-pink dark:hover:border-osu-pink shadow-md hover:shadow-lg transition-all duration-200 overflow-hidden ${className}`}>
+      <div className={`bg-slate-900 rounded-sm border border-slate-800 hover:border-slate-700 transition-colors duration-150 overflow-hidden ${className}`}>
       {/* Cover Image */}
-      <div className="relative h-32 bg-gradient-to-r from-osu-pink to-purple-600">
+      <div className="relative h-32 bg-slate-800">
         <a
           href={`https://osu.ppy.sh/beatmapsets/${beatmapset.beatmapset_id}`}
           target="_blank"
@@ -284,7 +267,7 @@ export const BeatmapsetCard: React.FC<BeatmapsetCardProps> = ({
           <img
             src={`https://assets.ppy.sh/beatmaps/${beatmapset.beatmapset_id}/covers/cover.jpg`}
             alt={`${beatmapset.title} cover`}
-            className="w-full h-full object-cover hover:opacity-90 transition-opacity"
+            className="w-full h-full object-cover hover:opacity-90 transition-opacity duration-150"
             onError={(e) => {
               e.currentTarget.style.display = 'none'
             }}
@@ -293,7 +276,7 @@ export const BeatmapsetCard: React.FC<BeatmapsetCardProps> = ({
         
         {/* Status and Mode indicators */}
         <div className="absolute top-2 left-2 flex gap-1">
-          <span className={`bg-black/50 text-white px-2 py-1 rounded text-xs flex items-center gap-1 ${status.color}`}>
+          <span className={`bg-slate-950/80 backdrop-blur-sm text-white px-2 py-1 rounded text-xs flex items-center gap-1 font-medium ${status.color}`}>
             {status.code} {statusLabel}
           </span>
         </div>
@@ -302,7 +285,7 @@ export const BeatmapsetCard: React.FC<BeatmapsetCardProps> = ({
           {Array.from(new Set(filteredDifficulties.map(d => d.mode))).map(mode => (
             <span
               key={mode}
-              className="bg-black/50 text-white px-2 py-1 rounded text-xs flex items-center gap-1"
+              className="bg-slate-950/80 backdrop-blur-sm text-white px-2 py-1 rounded text-xs flex items-center gap-1"
               title={getModeName(mode)}
             >
               <ModeIcon mode={mode} className="h-3.5 w-3.5" />
@@ -314,34 +297,34 @@ export const BeatmapsetCard: React.FC<BeatmapsetCardProps> = ({
       {/* Content */}
       <div className="p-4">
         <div className="mb-2">
-          <h3 className="font-bold text-lg text-gray-800 dark:text-white truncate">
+          <h3 className="font-bold text-lg text-slate-900 dark:text-white truncate">
             {beatmapset.title}
           </h3>
-          <p className="text-gray-600 dark:text-gray-400 truncate">
+          <p className="text-sm text-slate-600 dark:text-slate-400 truncate">
             {t.byArtist} {beatmapset.artist}
           </p>
         </div>
 
-        <div className="flex items-center justify-between text-sm text-gray-600 dark:text-gray-400 mb-3">
+        <div className="flex items-center justify-between text-xs text-slate-600 dark:text-slate-400 mb-3">
           <span className="flex items-center gap-1">
-            <Calendar className="h-4 w-4" />
+            <Calendar className="h-3.5 w-3.5 text-slate-400" />
             {formatDate(beatmapset.approved_date)}
           </span>
           {showMapperName && (
-            <span>{t.mappedBy} {beatmapset.creator}</span>
+            <span className="truncate">{t.mappedBy} <strong className="text-slate-800 dark:text-slate-200 font-semibold">{beatmapset.creator}</strong></span>
           )}
         </div>
 
-        <div className="flex items-center justify-between text-sm text-gray-600 dark:text-gray-400 mb-2">
+        <div className="flex items-center justify-between text-xs text-slate-600 dark:text-slate-400 mb-2 border-t border-slate-100 dark:border-slate-800/80 pt-2.5">
           <span>
             {filteredDifficulties.length} {filteredDifficulties.length === 1 ? t.difficulty : t.difficulties}
           </span>
-          <div className="flex items-center gap-3">
-            <span className="flex items-center gap-1">
+          <div className="flex items-center gap-3 font-mono">
+            <span className="flex items-center gap-1 text-rose-500 font-medium">
               <span>❤️</span>
               <span>{formatNumber(favoriteCount)}</span>
             </span>
-            <span className="flex items-center gap-1">
+            <span className="flex items-center gap-1 text-sky-600 dark:text-sky-400 font-medium">
               <span>▶️</span>
               <span>{formatNumber(totalPlaycount)}</span>
             </span>
@@ -350,18 +333,18 @@ export const BeatmapsetCard: React.FC<BeatmapsetCardProps> = ({
 
         {/* Difficulties list */}
         <div className="mt-3 space-y-1">
-          {(showAllDifficulties ? filteredDifficulties : filteredDifficulties.slice(0, 3)).map((difficulty, index) => (
-            <div key={difficulty.beatmap_id} className="flex items-center gap-2 text-xs text-gray-500 dark:text-gray-400">
-              <span className="inline-flex h-5 w-5 items-center justify-center rounded bg-black/10 dark:bg-white/10">
+          {(showAllDifficulties ? filteredDifficulties : filteredDifficulties.slice(0, 3)).map((difficulty) => (
+            <div key={difficulty.beatmap_id} className="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400">
+              <span className="inline-flex h-5 w-5 items-center justify-center rounded bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
                 <ModeIcon mode={difficulty.mode} className="h-3 w-3" />
               </span>
-              <span className="truncate flex-1">{difficulty.version}</span>
-              <span className="flex items-center gap-1 text-gray-400">
+              <span className="truncate flex-1 text-slate-700 dark:text-slate-300">{difficulty.version}</span>
+              <span className="flex items-center gap-1 font-mono text-slate-400">
                 <span>▶️</span>
                 <span>{formatNumber(parseInt(difficulty.playcount || '0'))}</span>
               </span>
               <span 
-                className="px-1.5 py-0.5 rounded text-xs font-semibold bg-black/10 dark:bg-white/10"
+                className="px-1.5 py-0.5 rounded font-mono text-xs font-semibold"
                 style={getDifficultyStyle(parseFloat(difficulty.difficultyrating))}
               >
                 ★{formatStarRating(difficulty.difficultyrating)}
@@ -371,7 +354,7 @@ export const BeatmapsetCard: React.FC<BeatmapsetCardProps> = ({
           {filteredDifficulties.length > 3 && (
             <button
               onClick={() => setShowAllDifficulties(!showAllDifficulties)}
-              className="flex items-center gap-1 text-xs text-osu-pink hover:text-osu-purple transition-colors cursor-pointer"
+              className="flex items-center gap-1 text-xs font-semibold text-osu-pink hover:text-osu-pink/80 transition-colors cursor-pointer pt-1"
             >
               {showAllDifficulties ? (
                 <>

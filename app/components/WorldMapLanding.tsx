@@ -4,7 +4,7 @@ import React, { useMemo, useState } from 'react'
 import { ComposableMap, Geographies, Geography, Graticule, Sphere, ZoomableGroup } from 'react-simple-maps'
 import * as isoCountries from 'i18n-iso-countries'
 import worldCountries from 'world-atlas/countries-110m.json'
-import { Database, Globe2, LocateFixed, MapPinned, Minus, Plus, RotateCcw } from 'lucide-react'
+import { MapPinned, Minus, Plus, RotateCcw } from 'lucide-react'
 import { CountryOption, useCountry } from './CountryContext'
 import { CountryFlag, CountrySelector } from './CountrySelector'
 import { useLanguage } from './LanguageContext'
@@ -30,12 +30,12 @@ function getCountryCode(geography: GeographyDatum): string | null {
 }
 
 function mapperTone(mapperCount = 0): string {
-  if (mapperCount >= 250) return '#ff66aa'
-  if (mapperCount >= 100) return '#8866ee'
-  if (mapperCount >= 40) return '#0066cc'
-  if (mapperCount >= 10) return '#1f9fd6'
-  if (mapperCount > 0) return '#6bbf8f'
-  return '#d9e2ef'
+  if (mapperCount >= 250) return '#183955'
+  if (mapperCount >= 100) return '#23587b'
+  if (mapperCount >= 40) return '#377ca5'
+  if (mapperCount >= 10) return '#66a7ce'
+  if (mapperCount > 0) return '#a9cfe3'
+  return '#26384c'
 }
 
 function countryLabel(country: CountryOption): string {
@@ -61,7 +61,6 @@ export const WorldMapLanding: React.FC = () => {
   }, [countries])
 
   const focusedCountry = hoveredCountry || selectedCountry
-  const selectedTone = mapperTone(selectedCountry.mapperCount || 0)
   const setBoundedZoom = (nextZoom: number) => {
     setZoom(Math.min(MAX_ZOOM, Math.max(MIN_ZOOM, Number(nextZoom.toFixed(2)))))
   }
@@ -77,13 +76,11 @@ export const WorldMapLanding: React.FC = () => {
         <div className="atlas-map-stage">
           <div className="atlas-map-stage-header">
             <div>
-              <p className="atlas-kicker mb-1">{t.mapperSignalMap}</p>
               <h2 className="text-xl font-bold text-slate-950 md:text-2xl">
                 {countryLabel(selectedCountry)}
               </h2>
             </div>
-            <div className="atlas-map-status" style={{ borderColor: selectedTone }}>
-              <LocateFixed className="h-4 w-4" />
+            <div className="atlas-map-status text-osu-pink">
               {formatNumber(selectedCountry.mapperCount || 0)} {t.mappersIndexed}
             </div>
           </div>
@@ -122,15 +119,6 @@ export const WorldMapLanding: React.FC = () => {
               projectionConfig={{ scale: 158, center: DEFAULT_CENTER }}
               className="h-full w-full"
             >
-              <defs>
-                <filter id="atlas-country-glow" x="-35%" y="-35%" width="170%" height="170%">
-                  <feGaussianBlur stdDeviation="2.4" result="coloredBlur" />
-                  <feMerge>
-                    <feMergeNode in="coloredBlur" />
-                    <feMergeNode in="SourceGraphic" />
-                  </feMerge>
-                </filter>
-              </defs>
               <ZoomableGroup
                 center={center}
                 zoom={zoom}
@@ -172,9 +160,8 @@ export const WorldMapLanding: React.FC = () => {
                           onMouseEnter={() => setHoveredCountry(country || null)}
                           onMouseLeave={() => setHoveredCountry(null)}
                           fill={fill}
-                          stroke={isSelected ? '#334155' : 'rgba(255,255,255,0.74)'}
-                          strokeWidth={isSelected ? 0.85 : 0.35}
-                          filter={isSelected ? 'url(#atlas-country-glow)' : undefined}
+                          stroke={isSelected ? '#ff66aa' : 'rgba(255,255,255,0.74)'}
+                          strokeWidth={isSelected ? 1.35 : 0.35}
                           className={canSelect ? 'atlas-map-country atlas-map-country--selectable' : 'atlas-map-country'}
                           style={{
                             default: {
@@ -207,21 +194,19 @@ export const WorldMapLanding: React.FC = () => {
               <MapPinned className="h-5 w-5" />
             </span>
             <div className="min-w-0">
-              <p className="atlas-kicker mb-1">{t.selectedCountry}</p>
-              <h3 className="truncate text-2xl font-bold text-white">
+              <p className="text-xs text-slate-400">{t.selectedCountry}</p>
+              <h3 className="truncate font-display text-2xl font-semibold text-white">
                 {focusedCountry.name}
               </h3>
             </div>
           </div>
 
-          <div className="grid grid-cols-2 gap-3">
+          <div className="atlas-map-metrics">
             <div className="atlas-map-metric">
-              <Database className="h-4 w-4 text-osu-blue" />
               <span>{formatNumber(focusedCountry.mapperCount || 0)}</span>
               <small>{t.mappers}</small>
             </div>
             <div className="atlas-map-metric">
-              <Globe2 className="h-4 w-4 text-osu-pink" />
               <span>{focusedCountry.code}</span>
               <small>{t.country}</small>
             </div>
@@ -230,7 +215,7 @@ export const WorldMapLanding: React.FC = () => {
           <CountrySelector />
 
           <div className="atlas-map-rank">
-            <p className="atlas-kicker mb-3">{t.topCountriesByMappers}</p>
+            <p className="mb-2 text-sm font-semibold text-slate-200">{t.topCountriesByMappers}</p>
             <div className="space-y-2">
               {rankedCountries.map(country => (
                 <button

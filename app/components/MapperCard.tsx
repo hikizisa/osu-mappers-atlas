@@ -1,5 +1,5 @@
 import React from 'react'
-import { User, ChevronDown, ChevronUp, Sparkles, SortAsc } from 'lucide-react'
+import { User, ChevronDown, ChevronUp, SortAsc } from 'lucide-react'
 import { Mapper, MapperSortOption, SortOption, SortDirection } from './types'
 import { BeatmapsetCard } from './BeatmapsetCard'
 import { formatDate, formatNumber } from './utils'
@@ -148,81 +148,72 @@ export const MapperCard: React.FC<MapperCardProps> = ({
     : { value: formatNumber(filteredBeatmaps.length), label: t.beatmaps }
 
   return (
-    <div className="bg-slate-50/95 dark:bg-gray-800 rounded-lg border-2 border-slate-300 dark:border-gray-600 hover:border-osu-pink dark:hover:border-osu-pink shadow-md hover:shadow-lg transition-all duration-200">
-      <div 
-        className="p-6 cursor-pointer"
+    <article className="atlas-mapper-entry">
+      <button
+        type="button"
+        className="atlas-mapper-row"
         onClick={() => onToggle(mapper.user_id)}
+        aria-expanded={isExpanded}
+        aria-controls={`mapper-${mapper.user_id}-details`}
       >
-        <div className="flex items-center justify-between">
-          <div className="flex items-center space-x-4">
-            <img
-              src={`https://a.ppy.sh/${mapper.user_id}`}
-              alt={`${mapper.username} avatar`}
-              className="w-12 h-12 rounded-full object-cover"
-              onError={(e) => {
-                const target = e.target as HTMLImageElement;
-                target.style.display = 'none';
-                target.nextElementSibling?.classList.remove('hidden');
-              }}
-            />
-            <div className="w-12 h-12 bg-gradient-to-r from-osu-pink to-purple-600 rounded-full flex items-center justify-center hidden">
-              <User className="h-6 w-6 text-white" />
-            </div>
-            <div>
-              <div className="flex items-center gap-2">
-                <h3 className="text-xl font-bold text-gray-800 dark:text-white">
-                  {displayName}
-                </h3>
-                {isNewMapper && (
-                  <span 
-                    className="inline-flex items-center gap-1 px-2 py-1 rounded-full text-xs font-medium bg-green-100 text-green-800 dark:bg-green-800 dark:text-green-100"
-                    title={t.recentlyRankedMap}
-                  >
-                    <Sparkles className="h-3 w-3" />
-                    New
-                  </span>
-                )}
-              </div>
-              {aliases.length > 0 && (
-                <p className="text-sm text-gray-500 dark:text-gray-400">
-                  {t.alsoKnownAs}: {aliases.join(', ')}
-                </p>
-              )}
-            </div>
-          </div>
-          
-          <div className="flex items-center space-x-6">
-            <div className="text-center">
-              <div className={`${mapperSortBy === 'recent' || mapperSortBy === 'first' ? 'text-base' : 'text-2xl'} font-bold text-osu-pink`}>
-                {primaryMetric.value}
-              </div>
-              <div className="text-xs text-gray-500 dark:text-gray-400">{primaryMetric.label}</div>
-            </div>
-            <div className="text-center">
-              <div className="text-2xl font-bold text-blue-600">
-                {secondaryMetric.value}
-              </div>
-              <div className="text-xs text-gray-500 dark:text-gray-400">{secondaryMetric.label}</div>
-            </div>
-            <div className="ml-4">
-              {isExpanded ? (
-                <ChevronUp className="h-5 w-5 text-gray-400" />
-              ) : (
-                <ChevronDown className="h-5 w-5 text-gray-400" />
-              )}
-            </div>
-          </div>
-        </div>
-      </div>
+        <img
+          src={`https://a.ppy.sh/${mapper.user_id}`}
+          alt={`${mapper.username} avatar`}
+          className="atlas-mapper-avatar"
+          onError={(event) => {
+            const target = event.target as HTMLImageElement;
+            target.style.display = 'none';
+            target.nextElementSibling?.classList.remove('hidden');
+          }}
+        />
+        <span className="hidden h-10 w-10 shrink-0 items-center justify-center rounded-sm bg-slate-800 text-slate-400">
+          <User className="h-5 w-5" />
+        </span>
+        <span className="atlas-mapper-identity">
+          <span role="heading" aria-level={3} className="atlas-mapper-name">
+            {displayName}
+          </span>
+          {isNewMapper && (
+            <span className="atlas-new-label" title={t.recentlyRankedMap}>
+              New
+            </span>
+          )}
+        </span>
+        <span className="atlas-mapper-metrics">
+          <span className="atlas-mapper-metric">
+            <span className="atlas-mapper-metric-value">{primaryMetric.value}</span>
+            <span className="atlas-mapper-metric-label">{primaryMetric.label}</span>
+          </span>
+          <span className="atlas-mapper-metric">
+            <span className="atlas-mapper-metric-value atlas-mapper-metric-value--secondary">{secondaryMetric.value}</span>
+            <span className="atlas-mapper-metric-label">{secondaryMetric.label}</span>
+          </span>
+          {isExpanded ? (
+            <ChevronUp className="h-5 w-5 shrink-0 text-slate-500" />
+          ) : (
+            <ChevronDown className="h-5 w-5 shrink-0 text-slate-500" />
+          )}
+        </span>
+      </button>
 
-      {isExpanded && (
-        <div className="border-t border-gray-200 dark:border-gray-700 p-6">
+      <div
+        id={`mapper-${mapper.user_id}-details`}
+        className="atlas-mapper-details"
+        hidden={!isExpanded}
+      >
+        {isExpanded && (
+          <>
+          {aliases.length > 0 && (
+            <p className="mb-4 text-sm text-slate-400">
+              {t.alsoKnownAs}: {aliases.join(', ')}
+            </p>
+          )}
           {/* Beatmapset sorting info */}
           <div className="flex items-center justify-between mb-4">
-            <h4 className="text-lg font-semibold text-gray-800 dark:text-white">
+            <h4 className="text-base font-semibold text-slate-900 dark:text-white">
               {t.beatmapsets} ({finalBeatmapsets.length})
             </h4>
-            <div className="flex items-center gap-2 text-sm text-gray-500 dark:text-gray-400">
+            <div className="flex items-center gap-2 font-mono text-xs text-slate-500 dark:text-slate-400">
               <SortAsc className="h-4 w-4" />
               <span>{t.sortedBy}: {sortingLabel}</span>
             </div>
@@ -234,7 +225,7 @@ export const MapperCard: React.FC<MapperCardProps> = ({
                 key={beatmapset.beatmapset_id}
                 className="animate-fade-in"
                 style={{
-                  animationDelay: `${index * 50}ms`,
+                  animationDelay: `${index * 25}ms`,
                   animationFillMode: 'both'
                 }}
               >
@@ -248,8 +239,9 @@ export const MapperCard: React.FC<MapperCardProps> = ({
               </div>
             ))}
           </div>
-        </div>
-      )}
-    </div>
+          </>
+        )}
+      </div>
+    </article>
   )
 }

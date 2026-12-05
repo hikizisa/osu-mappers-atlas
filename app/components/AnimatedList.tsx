@@ -21,7 +21,7 @@ export function AnimatedList<T>({
   getKey,
   className = '',
   renderItem,
-  exitDuration = 300
+  exitDuration = 200
 }: AnimatedListProps<T>) {
   const containerRef = useRef<HTMLDivElement>(null)
   const previousPositions = useRef<Map<string | number, DOMRect>>(new Map())
@@ -164,14 +164,14 @@ export function AnimatedList<T>({
 
           // FLIP: Last (play)
           requestAnimationFrame(() => {
-            element.style.transition = 'transform 300ms cubic-bezier(0.4, 0, 0.2, 1)'
+            element.style.transition = 'transform 200ms cubic-bezier(0.4, 0, 0.2, 1)'
             element.style.transform = 'translate(0, 0)'
             
             setTimeout(() => {
               element.style.transition = ''
               element.style.transform = ''
               element.style.willChange = ''
-            }, 300)
+            }, 200)
           })
         }
       }
@@ -198,7 +198,7 @@ export function AnimatedList<T>({
           }`}
           style={{
             animationFillMode: 'both',
-            animationDelay: state.status === 'entering' ? `${index * 30}ms` : '0ms'
+            animationDelay: state.status === 'entering' ? `${Math.min(index * 20, 200)}ms` : '0ms'
           }}
         >
           {renderItem(state.item, index)}

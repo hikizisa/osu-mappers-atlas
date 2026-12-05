@@ -42,7 +42,7 @@ export function useFLIPAnimation(dependencies: any[]) {
         
         // Add appearing animation class
         element.classList.remove('animate-fade-in')
-        element.style.animationDelay = `${index * 50}ms`
+        element.style.animationDelay = `${Math.min(index * 20, 200)}ms`
         element.style.animationFillMode = 'both'
         
         // Force reflow and add animation
@@ -71,14 +71,14 @@ export function useFLIPAnimation(dependencies: any[]) {
 
             // Play: Animate to current position
             requestAnimationFrame(() => {
-              element.style.transition = 'transform 300ms cubic-bezier(0.4, 0, 0.2, 1)'
+              element.style.transition = 'transform 200ms cubic-bezier(0.4, 0, 0.2, 1)'
               element.style.transform = 'translate(0, 0)'
               
               // Clean up after animation
               setTimeout(() => {
                 element.style.transition = ''
                 element.style.transform = ''
-              }, 300)
+              }, 200)
             })
           }
         }
