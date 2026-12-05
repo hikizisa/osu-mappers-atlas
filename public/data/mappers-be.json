@@ -5,7 +5,7 @@
     "demonym": "Belgium",
     "nativeName": "Belgium"
   },
-  "lastUpdated": "2026-12-05T06:31:55.649Z",
+  "lastUpdated": "2026-12-05T10:26:32.871Z",
   "totalMappers": 6,
   "totalBeatmaps": 208,
   "totalBeatmapsets": 65,
@@ -13,7 +13,7 @@
   "totalGuestBeatmapsets": 0,
   "totalGuestDiffs": 0,
   "totalOwnDifficulties": 208,
-  "scanType": "full",
+  "scanType": "incremental",
   "mappers": [
     {
       "user_id": "27370842",
@@ -4870,44 +4870,154 @@
       ],
       "beatmapsets": [
         {
-          "beatmapset_id": "2323420",
-          "title": "Shionari",
-          "artist": "Shinji Orito",
+          "beatmapset_id": "2625873",
+          "title": "(^3^)chu * Dere * Rhapsody",
+          "artist": "Katakiri Rekka",
           "creator": "maikayuii",
-          "approved_date": "2025-03-23 19:21:52",
+          "approved_date": "2026-10-15 08:47:48",
           "difficulties": [
             {
-              "beatmap_id": "4979022",
-              "version": "Harumi's Roaring Tides",
-              "difficultyrating": "3.45773",
+              "beatmap_id": "5899788",
+              "version": "Maid",
+              "difficultyrating": "5.54419",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2421697",
+          "title": "sensitive 2001",
+          "artist": "Eiko Shimamiya",
+          "creator": "maikayuii",
+          "approved_date": "2026-10-10 22:42:34",
+          "difficulties": [
+            {
+              "beatmap_id": "5268596",
+              "version": "tsubasa",
+              "difficultyrating": "5.40132",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2549038",
+          "title": "Cusp (TV Size)",
+          "artist": "ASCA",
+          "creator": "maikayuii",
+          "approved_date": "2026-09-21 09:01:22",
+          "difficulties": [
+            {
+              "beatmap_id": "5651369",
+              "version": "Magical Rendez-vous",
+              "difficultyrating": "5.46441",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "4979023",
-              "version": "Jun Maeda's Normal",
-              "difficultyrating": "1.94026",
+              "beatmap_id": "5651370",
+              "version": "maikyumi's Easy",
+              "difficultyrating": "1.69338",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "4979024",
-              "version": "Kurboh's Easygoing",
-              "difficultyrating": "1.19509",
+              "beatmap_id": "5653906",
+              "version": "Harumi's Normal",
+              "difficultyrating": "2.24637",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "4979025",
-              "version": "Snowfield",
-              "difficultyrating": "3.30606",
+              "beatmap_id": "5656351",
+              "version": "chapter's Hard",
+              "difficultyrating": "3.32365",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5025786",
+              "beatmap_id": "5660456",
+              "version": "Laurier's Insane",
+              "difficultyrating": "4.56591",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2342634",
+          "title": "Fallen Angel (el poco maro Remix)",
+          "artist": "Mitsunori Ikeda feat. Aimee B",
+          "creator": "maikayuii",
+          "approved_date": "2026-08-27 16:44:21",
+          "difficulties": [
+            {
+              "beatmap_id": "5035120",
+              "version": "Gates to Heaven",
+              "difficultyrating": "6.12059",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2533953",
+          "title": "Extricate",
+          "artist": "GOETIA",
+          "creator": "maikayuii",
+          "approved_date": "2026-07-28 02:06:42",
+          "difficulties": [
+            {
+              "beatmap_id": "5602828",
+              "version": "Eternal Suffering",
+              "difficultyrating": "5.38971",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5602829",
+              "version": "Harumi's Normal",
+              "difficultyrating": "2.02486",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5602830",
               "version": "TheShadow's Hard",
-              "difficultyrating": "2.30202",
+              "difficultyrating": "3.54185",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5602926",
+              "version": "Collab Easy",
+              "difficultyrating": "1.67769",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5604780",
+              "version": "Collab Insane",
+              "difficultyrating": "4.72289",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5616732",
+              "version": "Radiownd's Extra",
+              "difficultyrating": "5.29773",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5763943",
+              "version": "Collab Advanced",
+              "difficultyrating": "2.68787",
               "mode": "0",
               "isGuestDiff": false
             }
@@ -4915,110 +5025,51 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "2332987",
-          "title": "Hamatte Sabotte Oh My God! (Game Ver.)",
-          "artist": "Hirano Aya, Katou Emiri, Fukuhara Kaori, Endou Aya",
+          "beatmapset_id": "2537229",
+          "title": "Wagamama Dormir (feat. Suzushiro) (Cut Ver.)",
+          "artist": "U-ske",
           "creator": "maikayuii",
-          "approved_date": "2025-04-29 18:46:02",
+          "approved_date": "2026-06-06 16:42:33",
           "difficulties": [
             {
-              "beatmap_id": "5006420",
-              "version": "Agony",
-              "difficultyrating": "5.4544",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5006649",
-              "version": "Easy-Peasy!",
-              "difficultyrating": "2.00484",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5007435",
-              "version": "Chicken's Uguu Normal",
-              "difficultyrating": "2.80066",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5010006",
-              "version": "Rhine's Moe Insane",
-              "difficultyrating": "3.89899",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5010500",
-              "version": "Myyrhyuii's Baka Hard",
-              "difficultyrating": "3.89361",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5061769",
-              "version": "Kawaii Advanced",
-              "difficultyrating": "3.17047",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2363360",
-          "title": "Knowing (Short Ver.)",
-          "artist": "Marika",
-          "creator": "maikayuii",
-          "approved_date": "2025-06-30 15:44:39",
-          "difficulties": [
-            {
-              "beatmap_id": "5095096",
-              "version": "Skill's Blossom",
-              "difficultyrating": "4.11102",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5095097",
-              "version": "Bloom",
-              "difficultyrating": "4.14716",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5096459",
+              "beatmap_id": "5614499",
               "version": "Easy",
-              "difficultyrating": "1.68559",
+              "difficultyrating": "1.59276",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5097462",
-              "version": "girls kissing's Hard",
-              "difficultyrating": "3.17772",
+              "beatmap_id": "5614698",
+              "version": "Harumi's Hard",
+              "difficultyrating": "2.80785",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5097617",
-              "version": "Ayumi's Happiness",
-              "difficultyrating": "4.23459",
+              "beatmap_id": "5615083",
+              "version": "Euphoria",
+              "difficultyrating": "4.25164",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5097663",
-              "version": "Buster's Normal",
-              "difficultyrating": "2.28881",
+              "beatmap_id": "5617556",
+              "version": "TheShadow's Normal",
+              "difficultyrating": "2.12523",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5102549",
-              "version": "TheShadow's Cute Insane",
-              "difficultyrating": "3.91337",
+              "beatmap_id": "5618024",
+              "version": "Laurier's Insane",
+              "difficultyrating": "3.70996",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5630842",
+              "version": "Kumocha's Insane",
+              "difficultyrating": "4.18429",
               "mode": "0",
               "isGuestDiff": false
             }
@@ -5026,51 +5077,491 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "2315614",
-          "title": "Spec dake Tsukaikitta Game-soft no You Desuu",
-          "artist": "Shiina Mafuyu (CV: Horinaka Yuki)",
+          "beatmapset_id": "2545509",
+          "title": "Thousandth Sky (Over Clouds Mix)",
+          "artist": "Hayakore Tatsumi",
           "creator": "maikayuii",
-          "approved_date": "2025-07-01 17:45:31",
+          "approved_date": "2026-05-25 10:01:46",
           "difficulties": [
             {
-              "beatmap_id": "4956344",
-              "version": "dasdwqdf's Insane",
-              "difficultyrating": "4.38366",
+              "beatmap_id": "5638683",
+              "version": "Tengoku",
+              "difficultyrating": "5.81143",
               "mode": "0",
               "isGuestDiff": false
-            },
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2499407",
+          "title": "Love with You (TV Size)",
+          "artist": "fripSide",
+          "creator": "maikayuii",
+          "approved_date": "2026-05-08 16:44:40",
+          "difficulties": [
             {
-              "beatmap_id": "4956345",
-              "version": "Nostalgia",
-              "difficultyrating": "3.93709",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4958038",
-              "version": "Rhine's Hard",
-              "difficultyrating": "2.83476",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5048081",
+              "beatmap_id": "5496886",
               "version": "Easy",
-              "difficultyrating": "1.6442",
+              "difficultyrating": "1.74555",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5048082",
-              "version": "RoseYoshino's Normal",
-              "difficultyrating": "2.32115",
+              "beatmap_id": "5498270",
+              "version": "Together, We Will Change this World!",
+              "difficultyrating": "5.52645",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5053836",
-              "version": "kowari's Moe Insane",
-              "difficultyrating": "4.56699",
+              "beatmap_id": "5501002",
+              "version": "Harumi's Hard",
+              "difficultyrating": "3.34253",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5502186",
+              "version": "bucky's Another",
+              "difficultyrating": "5.06308",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5502594",
+              "version": "Laurier's Insane",
+              "difficultyrating": "4.28041",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5503413",
+              "version": "TheShadow & Trinoline's Normal",
+              "difficultyrating": "2.18212",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5531044",
+              "version": "App's Expert",
+              "difficultyrating": "5.41558",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2512995",
+          "title": "Himawari no Kyoukai (Game Ver.)",
+          "artist": "Hana",
+          "creator": "maikayuii",
+          "approved_date": "2026-04-28 23:01:29",
+          "difficulties": [
+            {
+              "beatmap_id": "5539664",
+              "version": "Collab Easy",
+              "difficultyrating": "1.47037",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5539731",
+              "version": "tomatas' Light Insane",
+              "difficultyrating": "3.48936",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5540290",
+              "version": "Skill's Insane",
+              "difficultyrating": "4.17081",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5542336",
+              "version": "Hill of Sunflowers",
+              "difficultyrating": "4.30105",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5544911",
+              "version": "Harumi's Hard",
+              "difficultyrating": "2.74538",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5546098",
+              "version": "TheShadow & Alethea's Normal",
+              "difficultyrating": "1.92391",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2470970",
+          "title": "DAYS of DASH (TV Size)",
+          "artist": "Suzuki Konomi",
+          "creator": "maikayuii",
+          "approved_date": "2026-04-16 09:23:04",
+          "difficulties": [
+            {
+              "beatmap_id": "5412818",
+              "version": "Easy",
+              "difficultyrating": "1.65018",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5416381",
+              "version": "Blossom",
+              "difficultyrating": "4.86055",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5416382",
+              "version": "Harumi's Hard",
+              "difficultyrating": "3.20597",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5416383",
+              "version": "Myyrh's Normal",
+              "difficultyrating": "2.1503",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5416796",
+              "version": "kowari's Insane",
+              "difficultyrating": "4.53254",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2524724",
+          "title": "System Sun",
+          "artist": "-45",
+          "creator": "maikayuii",
+          "approved_date": "2026-04-01 18:27:42",
+          "difficulties": [
+            {
+              "beatmap_id": "5576251",
+              "version": "Systematic Phantasm",
+              "difficultyrating": "4.95059",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5583194",
+              "version": "Systematic Collab Hard",
+              "difficultyrating": "3.53802",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2466732",
+          "title": "Yume",
+          "artist": "UNDEAD CORPORATION",
+          "creator": "maikayuii",
+          "approved_date": "2026-04-01 06:02:51",
+          "difficulties": [
+            {
+              "beatmap_id": "5400715",
+              "version": "Easy",
+              "difficultyrating": "0.96543",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5400722",
+              "version": "Harumi's Normal",
+              "difficultyrating": "1.61801",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5400801",
+              "version": "477's Beginner",
+              "difficultyrating": "0.665979",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5400802",
+              "version": "Serenity",
+              "difficultyrating": "2.54874",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5400899",
+              "version": "Myyrh's Advanced",
+              "difficultyrating": "1.84879",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5401214",
+              "version": "TheShadow's Hard",
+              "difficultyrating": "2.42659",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5580114",
+              "version": "Zonda's Cup",
+              "difficultyrating": "1.19905",
+              "mode": "2",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5580115",
+              "version": "Zonda's Salad",
+              "difficultyrating": "1.91278",
+              "mode": "2",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2476799",
+          "title": "gemini (Game Ver.)",
+          "artist": "Denkishiki Karen Ongaku Shuudan",
+          "creator": "maikayuii",
+          "approved_date": "2026-03-23 02:05:01",
+          "difficulties": [
+            {
+              "beatmap_id": "5430799",
+              "version": "Easy",
+              "difficultyrating": "1.78802",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5436120",
+              "version": "Harumi's Normal",
+              "difficultyrating": "2.35368",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5436121",
+              "version": "Silky's Extra",
+              "difficultyrating": "5.79131",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5439269",
+              "version": "OVERKILL!",
+              "difficultyrating": "6.31485",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5440861",
+              "version": "Laurier's Expert",
+              "difficultyrating": "5.29877",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5444762",
+              "version": "Karcher's Extra",
+              "difficultyrating": "6.24174",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5446766",
+              "version": "Insane",
+              "difficultyrating": "4.81215",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5451178",
+              "version": "TheShadow's Hard",
+              "difficultyrating": "3.48664",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5486848",
+              "version": "kowari's Insanity",
+              "difficultyrating": "6.70111",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2465971",
+          "title": "SilentNight",
+          "artist": "JEM777",
+          "creator": "maikayuii",
+          "approved_date": "2025-12-24 01:00:58",
+          "difficulties": [
+            {
+              "beatmap_id": "5398496",
+              "version": "Easy",
+              "difficultyrating": "1.48102",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5398509",
+              "version": "Harumi's Beginner",
+              "difficultyrating": "0.757459",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5399103",
+              "version": "A Beautiful Christmas Night Full of Stars!",
+              "difficultyrating": "2.63778",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5399104",
+              "version": "TheShadow's Normal",
+              "difficultyrating": "1.60969",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5399651",
+              "version": "Arnold24x24's Hard",
+              "difficultyrating": "2.06348",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2425271",
+          "title": "Cheer! ~Makka na Kimochi~ (TV Size)",
+          "artist": "Onda Aka (CV: Kanako Sakai)",
+          "creator": "maikayuii",
+          "approved_date": "2025-11-13 10:22:12",
+          "difficulties": [
+            {
+              "beatmap_id": "5279178",
+              "version": "Maika Mix",
+              "difficultyrating": "4.53294",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5279498",
+              "version": "TheShadow's Insanity",
+              "difficultyrating": "5.1194",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5279562",
+              "version": "Easy",
+              "difficultyrating": "1.7123",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5281027",
+              "version": "molneya's Hard",
+              "difficultyrating": "3.87831",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5303997",
+              "version": "Shameimaru's Advanced",
+              "difficultyrating": "2.97918",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5304035",
+              "version": "Harumi's Normal",
+              "difficultyrating": "2.10821",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2443488",
+          "title": "Come Home! Princess (Game Ver.)",
+          "artist": "Electro.muster feat. Chiyoko",
+          "creator": "maikayuii",
+          "approved_date": "2025-11-01 18:46:19",
+          "difficulties": [
+            {
+              "beatmap_id": "5331812",
+              "version": "My Beautiful Princess",
+              "difficultyrating": "5.26068",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5331838",
+              "version": "Easy",
+              "difficultyrating": "1.67648",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5332604",
+              "version": "C.S.A.O.H's Collab Normal",
+              "difficultyrating": "2.08877",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5333205",
+              "version": "Harumi's Insane",
+              "difficultyrating": "3.99124",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5334001",
+              "version": "AMieur's Insane",
+              "difficultyrating": "4.62574",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5341689",
+              "version": "TheShadow & Curren's Hard",
+              "difficultyrating": "3.32631",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5356217",
+              "version": "kowari's Adorable Expert",
+              "difficultyrating": "4.96444",
               "mode": "0",
               "isGuestDiff": false
             }
@@ -5151,58 +5642,51 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "2443488",
-          "title": "Come Home! Princess (Game Ver.)",
-          "artist": "Electro.muster feat. Chiyoko",
+          "beatmapset_id": "2315614",
+          "title": "Spec dake Tsukaikitta Game-soft no You Desuu",
+          "artist": "Shiina Mafuyu (CV: Horinaka Yuki)",
           "creator": "maikayuii",
-          "approved_date": "2025-11-01 18:46:19",
+          "approved_date": "2025-07-01 17:45:31",
           "difficulties": [
             {
-              "beatmap_id": "5331812",
-              "version": "My Beautiful Princess",
-              "difficultyrating": "5.26068",
+              "beatmap_id": "4956344",
+              "version": "dasdwqdf's Insane",
+              "difficultyrating": "4.38366",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5331838",
+              "beatmap_id": "4956345",
+              "version": "Nostalgia",
+              "difficultyrating": "3.93709",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4958038",
+              "version": "Rhine's Hard",
+              "difficultyrating": "2.83476",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5048081",
               "version": "Easy",
-              "difficultyrating": "1.67648",
+              "difficultyrating": "1.6442",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5332604",
-              "version": "C.S.A.O.H's Collab Normal",
-              "difficultyrating": "2.08877",
+              "beatmap_id": "5048082",
+              "version": "RoseYoshino's Normal",
+              "difficultyrating": "2.32115",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5333205",
-              "version": "Harumi's Insane",
-              "difficultyrating": "3.99124",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5334001",
-              "version": "AMieur's Insane",
-              "difficultyrating": "4.62574",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5341689",
-              "version": "TheShadow & Curren's Hard",
-              "difficultyrating": "3.32631",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5356217",
-              "version": "kowari's Adorable Expert",
-              "difficultyrating": "4.96444",
+              "beatmap_id": "5053836",
+              "version": "kowari's Moe Insane",
+              "difficultyrating": "4.56699",
               "mode": "0",
               "isGuestDiff": false
             }
@@ -5210,51 +5694,58 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "2425271",
-          "title": "Cheer! ~Makka na Kimochi~ (TV Size)",
-          "artist": "Onda Aka (CV: Kanako Sakai)",
+          "beatmapset_id": "2363360",
+          "title": "Knowing (Short Ver.)",
+          "artist": "Marika",
           "creator": "maikayuii",
-          "approved_date": "2025-11-13 10:22:12",
+          "approved_date": "2025-06-30 15:44:39",
           "difficulties": [
             {
-              "beatmap_id": "5279178",
-              "version": "Maika Mix",
-              "difficultyrating": "4.53294",
+              "beatmap_id": "5095096",
+              "version": "Skill's Blossom",
+              "difficultyrating": "4.11102",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5279498",
-              "version": "TheShadow's Insanity",
-              "difficultyrating": "5.1194",
+              "beatmap_id": "5095097",
+              "version": "Bloom",
+              "difficultyrating": "4.14716",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5279562",
+              "beatmap_id": "5096459",
               "version": "Easy",
-              "difficultyrating": "1.7123",
+              "difficultyrating": "1.68559",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5281027",
-              "version": "molneya's Hard",
-              "difficultyrating": "3.87831",
+              "beatmap_id": "5097462",
+              "version": "girls kissing's Hard",
+              "difficultyrating": "3.17772",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5303997",
-              "version": "Shameimaru's Advanced",
-              "difficultyrating": "2.97918",
+              "beatmap_id": "5097617",
+              "version": "Ayumi's Happiness",
+              "difficultyrating": "4.23459",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5304035",
-              "version": "Harumi's Normal",
-              "difficultyrating": "2.10821",
+              "beatmap_id": "5097663",
+              "version": "Buster's Normal",
+              "difficultyrating": "2.28881",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5102549",
+              "version": "TheShadow's Cute Insane",
+              "difficultyrating": "3.91337",
               "mode": "0",
               "isGuestDiff": false
             }
@@ -5262,44 +5753,51 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "2465971",
-          "title": "SilentNight",
-          "artist": "JEM777",
+          "beatmapset_id": "2332987",
+          "title": "Hamatte Sabotte Oh My God! (Game Ver.)",
+          "artist": "Hirano Aya, Katou Emiri, Fukuhara Kaori, Endou Aya",
           "creator": "maikayuii",
-          "approved_date": "2025-12-24 01:00:58",
+          "approved_date": "2025-04-29 18:46:02",
           "difficulties": [
             {
-              "beatmap_id": "5398496",
-              "version": "Easy",
-              "difficultyrating": "1.48102",
+              "beatmap_id": "5006420",
+              "version": "Agony",
+              "difficultyrating": "5.4544",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5398509",
-              "version": "Harumi's Beginner",
-              "difficultyrating": "0.757459",
+              "beatmap_id": "5006649",
+              "version": "Easy-Peasy!",
+              "difficultyrating": "2.00484",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5399103",
-              "version": "A Beautiful Christmas Night Full of Stars!",
-              "difficultyrating": "2.63778",
+              "beatmap_id": "5007435",
+              "version": "Chicken's Uguu Normal",
+              "difficultyrating": "2.80066",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5399104",
-              "version": "TheShadow's Normal",
-              "difficultyrating": "1.60969",
+              "beatmap_id": "5010006",
+              "version": "Rhine's Moe Insane",
+              "difficultyrating": "3.89899",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5399651",
-              "version": "Arnold24x24's Hard",
-              "difficultyrating": "2.06348",
+              "beatmap_id": "5010500",
+              "version": "Myyrhyuii's Baka Hard",
+              "difficultyrating": "3.89361",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5061769",
+              "version": "Kawaii Advanced",
+              "difficultyrating": "3.17047",
               "mode": "0",
               "isGuestDiff": false
             }
@@ -5307,542 +5805,44 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "2476799",
-          "title": "gemini (Game Ver.)",
-          "artist": "Denkishiki Karen Ongaku Shuudan",
+          "beatmapset_id": "2323420",
+          "title": "Shionari",
+          "artist": "Shinji Orito",
           "creator": "maikayuii",
-          "approved_date": "2026-03-23 02:05:01",
+          "approved_date": "2025-03-23 19:21:52",
           "difficulties": [
             {
-              "beatmap_id": "5430799",
-              "version": "Easy",
-              "difficultyrating": "1.78802",
+              "beatmap_id": "4979022",
+              "version": "Harumi's Roaring Tides",
+              "difficultyrating": "3.45773",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5436120",
-              "version": "Harumi's Normal",
-              "difficultyrating": "2.35368",
+              "beatmap_id": "4979023",
+              "version": "Jun Maeda's Normal",
+              "difficultyrating": "1.94026",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5436121",
-              "version": "Silky's Extra",
-              "difficultyrating": "5.79131",
+              "beatmap_id": "4979024",
+              "version": "Kurboh's Easygoing",
+              "difficultyrating": "1.19509",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5439269",
-              "version": "OVERKILL!",
-              "difficultyrating": "6.31485",
+              "beatmap_id": "4979025",
+              "version": "Snowfield",
+              "difficultyrating": "3.30606",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5440861",
-              "version": "Laurier's Expert",
-              "difficultyrating": "5.29877",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5444762",
-              "version": "Karcher's Extra",
-              "difficultyrating": "6.24174",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5446766",
-              "version": "Insane",
-              "difficultyrating": "4.81215",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5451178",
+              "beatmap_id": "5025786",
               "version": "TheShadow's Hard",
-              "difficultyrating": "3.48664",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5486848",
-              "version": "kowari's Insanity",
-              "difficultyrating": "6.70111",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2466732",
-          "title": "Yume",
-          "artist": "UNDEAD CORPORATION",
-          "creator": "maikayuii",
-          "approved_date": "2026-04-01 06:02:51",
-          "difficulties": [
-            {
-              "beatmap_id": "5400715",
-              "version": "Easy",
-              "difficultyrating": "0.96543",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5400722",
-              "version": "Harumi's Normal",
-              "difficultyrating": "1.61801",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5400801",
-              "version": "477's Beginner",
-              "difficultyrating": "0.665979",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5400802",
-              "version": "Serenity",
-              "difficultyrating": "2.54874",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5400899",
-              "version": "Myyrh's Advanced",
-              "difficultyrating": "1.84879",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5401214",
-              "version": "TheShadow's Hard",
-              "difficultyrating": "2.42659",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5580114",
-              "version": "Zonda's Cup",
-              "difficultyrating": "1.19905",
-              "mode": "2",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5580115",
-              "version": "Zonda's Salad",
-              "difficultyrating": "1.91278",
-              "mode": "2",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2524724",
-          "title": "System Sun",
-          "artist": "-45",
-          "creator": "maikayuii",
-          "approved_date": "2026-04-01 18:27:42",
-          "difficulties": [
-            {
-              "beatmap_id": "5576251",
-              "version": "Systematic Phantasm",
-              "difficultyrating": "4.95059",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5583194",
-              "version": "Systematic Collab Hard",
-              "difficultyrating": "3.53802",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2470970",
-          "title": "DAYS of DASH (TV Size)",
-          "artist": "Suzuki Konomi",
-          "creator": "maikayuii",
-          "approved_date": "2026-04-16 09:23:04",
-          "difficulties": [
-            {
-              "beatmap_id": "5412818",
-              "version": "Easy",
-              "difficultyrating": "1.65018",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5416381",
-              "version": "Blossom",
-              "difficultyrating": "4.86055",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5416382",
-              "version": "Harumi's Hard",
-              "difficultyrating": "3.20597",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5416383",
-              "version": "Myyrh's Normal",
-              "difficultyrating": "2.1503",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5416796",
-              "version": "kowari's Insane",
-              "difficultyrating": "4.53254",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2512995",
-          "title": "Himawari no Kyoukai (Game Ver.)",
-          "artist": "Hana",
-          "creator": "maikayuii",
-          "approved_date": "2026-04-28 23:01:29",
-          "difficulties": [
-            {
-              "beatmap_id": "5539664",
-              "version": "Collab Easy",
-              "difficultyrating": "1.47037",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5539731",
-              "version": "tomatas' Light Insane",
-              "difficultyrating": "3.48936",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5540290",
-              "version": "Skill's Insane",
-              "difficultyrating": "4.17081",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5542336",
-              "version": "Hill of Sunflowers",
-              "difficultyrating": "4.30105",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5544911",
-              "version": "Harumi's Hard",
-              "difficultyrating": "2.74538",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5546098",
-              "version": "TheShadow & Alethea's Normal",
-              "difficultyrating": "1.92391",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2499407",
-          "title": "Love with You (TV Size)",
-          "artist": "fripSide",
-          "creator": "maikayuii",
-          "approved_date": "2026-05-08 16:44:40",
-          "difficulties": [
-            {
-              "beatmap_id": "5496886",
-              "version": "Easy",
-              "difficultyrating": "1.74555",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5498270",
-              "version": "Together, We Will Change this World!",
-              "difficultyrating": "5.52645",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5501002",
-              "version": "Harumi's Hard",
-              "difficultyrating": "3.34253",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5502186",
-              "version": "bucky's Another",
-              "difficultyrating": "5.06308",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5502594",
-              "version": "Laurier's Insane",
-              "difficultyrating": "4.28041",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5503413",
-              "version": "TheShadow & Trinoline's Normal",
-              "difficultyrating": "2.18212",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5531044",
-              "version": "App's Expert",
-              "difficultyrating": "5.41558",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2545509",
-          "title": "Thousandth Sky (Over Clouds Mix)",
-          "artist": "Hayakore Tatsumi",
-          "creator": "maikayuii",
-          "approved_date": "2026-05-25 10:01:46",
-          "difficulties": [
-            {
-              "beatmap_id": "5638683",
-              "version": "Tengoku",
-              "difficultyrating": "5.81143",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2537229",
-          "title": "Wagamama Dormir (feat. Suzushiro) (Cut Ver.)",
-          "artist": "U-ske",
-          "creator": "maikayuii",
-          "approved_date": "2026-06-06 16:42:33",
-          "difficulties": [
-            {
-              "beatmap_id": "5614499",
-              "version": "Easy",
-              "difficultyrating": "1.59276",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5614698",
-              "version": "Harumi's Hard",
-              "difficultyrating": "2.80785",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5615083",
-              "version": "Euphoria",
-              "difficultyrating": "4.25164",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5617556",
-              "version": "TheShadow's Normal",
-              "difficultyrating": "2.12523",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5618024",
-              "version": "Laurier's Insane",
-              "difficultyrating": "3.70996",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5630842",
-              "version": "Kumocha's Insane",
-              "difficultyrating": "4.18429",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2533953",
-          "title": "Extricate",
-          "artist": "GOETIA",
-          "creator": "maikayuii",
-          "approved_date": "2026-07-28 02:06:42",
-          "difficulties": [
-            {
-              "beatmap_id": "5602828",
-              "version": "Eternal Suffering",
-              "difficultyrating": "5.38971",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5602829",
-              "version": "Harumi's Normal",
-              "difficultyrating": "2.02486",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5602830",
-              "version": "TheShadow's Hard",
-              "difficultyrating": "3.54185",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5602926",
-              "version": "Collab Easy",
-              "difficultyrating": "1.67769",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5604780",
-              "version": "Collab Insane",
-              "difficultyrating": "4.72289",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5616732",
-              "version": "Radiownd's Extra",
-              "difficultyrating": "5.29773",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5763943",
-              "version": "Collab Advanced",
-              "difficultyrating": "2.68787",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2342634",
-          "title": "Fallen Angel (el poco maro Remix)",
-          "artist": "Mitsunori Ikeda feat. Aimee B",
-          "creator": "maikayuii",
-          "approved_date": "2026-08-27 16:44:21",
-          "difficulties": [
-            {
-              "beatmap_id": "5035120",
-              "version": "Gates to Heaven",
-              "difficultyrating": "6.12059",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2549038",
-          "title": "Cusp (TV Size)",
-          "artist": "ASCA",
-          "creator": "maikayuii",
-          "approved_date": "2026-09-21 09:01:22",
-          "difficulties": [
-            {
-              "beatmap_id": "5651369",
-              "version": "Magical Rendez-vous",
-              "difficultyrating": "5.46441",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5651370",
-              "version": "maikyumi's Easy",
-              "difficultyrating": "1.69338",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5653906",
-              "version": "Harumi's Normal",
-              "difficultyrating": "2.24637",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5656351",
-              "version": "chapter's Hard",
-              "difficultyrating": "3.32365",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5660456",
-              "version": "Laurier's Insane",
-              "difficultyrating": "4.56591",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2421697",
-          "title": "sensitive 2001",
-          "artist": "Eiko Shimamiya",
-          "creator": "maikayuii",
-          "approved_date": "2026-10-10 22:42:34",
-          "difficulties": [
-            {
-              "beatmap_id": "5268596",
-              "version": "tsubasa",
-              "difficultyrating": "5.40132",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2625873",
-          "title": "(^3^)chu * Dere * Rhapsody",
-          "artist": "Katakiri Rekka",
-          "creator": "maikayuii",
-          "approved_date": "2026-10-15 08:47:48",
-          "difficulties": [
-            {
-              "beatmap_id": "5899788",
-              "version": "Maid",
-              "difficultyrating": "5.54419",
+              "difficultyrating": "2.30202",
               "mode": "0",
               "isGuestDiff": false
             }
@@ -5859,7 +5859,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 110
       },
-      "lastUpdated": "2026-12-05T06:31:55.649Z"
+      "lastUpdated": "2026-12-05T10:26:32.871Z"
     },
     {
       "user_id": "593215",
@@ -8321,7 +8321,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 46
       },
-      "lastUpdated": "2026-12-05T06:31:55.649Z"
+      "lastUpdated": "2026-12-05T10:26:32.871Z"
     },
     {
       "user_id": "1612624",
@@ -10320,7 +10320,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 33
       },
-      "lastUpdated": "2026-12-05T06:31:55.649Z"
+      "lastUpdated": "2026-12-05T10:26:32.871Z"
     },
     {
       "user_id": "2558570",
@@ -10876,7 +10876,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 10
       },
-      "lastUpdated": "2026-12-05T06:31:55.649Z"
+      "lastUpdated": "2026-12-05T10:26:32.871Z"
     },
     {
       "user_id": "32856",
@@ -11340,7 +11340,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 8
       },
-      "lastUpdated": "2026-12-05T06:31:55.649Z"
+      "lastUpdated": "2026-12-05T10:26:32.871Z"
     },
     {
       "user_id": "24278853",
@@ -11429,7 +11429,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 1
       },
-      "lastUpdated": "2026-12-05T06:31:55.649Z"
+      "lastUpdated": "2026-12-05T10:26:32.871Z"
     }
   ]
 }

@@ -5,7 +5,7 @@
     "demonym": "Serbia",
     "nativeName": "Serbia"
   },
-  "lastUpdated": "2026-12-05T06:32:53.283Z",
+  "lastUpdated": "2026-12-05T10:27:31.882Z",
   "totalMappers": 2,
   "totalBeatmaps": 151,
   "totalBeatmapsets": 40,
@@ -13,7 +13,7 @@
   "totalGuestBeatmapsets": 0,
   "totalGuestDiffs": 0,
   "totalOwnDifficulties": 151,
-  "scanType": "full",
+  "scanType": "incremental",
   "mappers": [
     {
       "user_id": "6495550",
@@ -3462,16 +3462,23 @@
       ],
       "beatmapsets": [
         {
-          "beatmapset_id": "1650136",
-          "title": "horizon effect",
-          "artist": "zts",
+          "beatmapset_id": "2510772",
+          "title": "Aprel'skoye utro",
+          "artist": "Fleur",
           "creator": "Florescence",
-          "approved_date": "2022-03-10 21:46:13",
+          "approved_date": "2026-08-12 21:42:44",
           "difficulties": [
             {
-              "beatmap_id": "3368054",
+              "beatmap_id": "5577801",
+              "version": "Hard",
+              "difficultyrating": "3.14719",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5587328",
               "version": "Insane",
-              "difficultyrating": "4.17635",
+              "difficultyrating": "5.06655",
               "mode": "0",
               "isGuestDiff": false
             }
@@ -3479,545 +3486,44 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "1783652",
-          "title": "Mig neprochen",
-          "artist": "Marto",
+          "beatmapset_id": "2286441",
+          "title": "Hit The Road Jack",
+          "artist": "Ray Charles",
           "creator": "Florescence",
-          "approved_date": "2022-07-27 04:24:03",
+          "approved_date": "2026-08-02 08:08:35",
           "difficulties": [
             {
-              "beatmap_id": "3652832",
+              "beatmap_id": "5135798",
+              "version": "Normal",
+              "difficultyrating": "2.47879",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5398057",
               "version": "Insane",
-              "difficultyrating": "4.37823",
+              "difficultyrating": "4.29605",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "3693811",
+              "beatmap_id": "5447398",
+              "version": "jfiu's Extra",
+              "difficultyrating": "5.02599",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5720211",
+              "version": "Extreme",
+              "difficultyrating": "6.11615",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5748714",
               "version": "Hard",
-              "difficultyrating": "3.25487",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "3693913",
-              "version": "Normal",
-              "difficultyrating": "1.81427",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "1845476",
-          "title": "On the Way Across the Rainbow",
-          "artist": "Anrietta",
-          "creator": "Florescence",
-          "approved_date": "2023-01-06 20:42:37",
-          "difficulties": [
-            {
-              "beatmap_id": "3790955",
-              "version": "Collab Insane",
-              "difficultyrating": "4.8936",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "3790956",
-              "version": "Hard",
-              "difficultyrating": "3.36524",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "3797859",
-              "version": "Normal",
-              "difficultyrating": "2.11953",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "1865665",
-          "title": "Chto podelat'?",
-          "artist": "Marto",
-          "creator": "Florescence",
-          "approved_date": "2023-07-20 08:44:47",
-          "difficulties": [
-            {
-              "beatmap_id": "3837575",
-              "version": "Insane",
-              "difficultyrating": "5.03809",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "3876312",
-              "version": "Easy",
-              "difficultyrating": "1.89491",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "3880727",
-              "version": "Hard",
-              "difficultyrating": "3.61014",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "3881866",
-              "version": "Normal",
-              "difficultyrating": "2.34682",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "3895286",
-              "version": "aishiteiru's Hyper",
-              "difficultyrating": "4.45124",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "1968929",
-          "title": "Let Go",
-          "artist": "OLIVIA inspi' REIRA(TRAPNEST)",
-          "creator": "Florescence",
-          "approved_date": "2023-07-21 21:03:43",
-          "difficulties": [
-            {
-              "beatmap_id": "4083990",
-              "version": "Collab Insane",
-              "difficultyrating": "4.878",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4083991",
-              "version": "Hard",
-              "difficultyrating": "3.61206",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4083992",
-              "version": "Normal",
-              "difficultyrating": "2.08828",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "1866237",
-          "title": "Starless Night",
-          "artist": "OLIVIA inspi' REIRA(TRAPNEST)",
-          "creator": "Florescence",
-          "approved_date": "2023-10-04 14:43:02",
-          "difficulties": [
-            {
-              "beatmap_id": "3915889",
-              "version": "Hard",
-              "difficultyrating": "3.65898",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "3915890",
-              "version": "Normal",
-              "difficultyrating": "2.53502",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4220745",
-              "version": "Insane",
-              "difficultyrating": "5.19935",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2086569",
-          "title": "Excuse",
-          "artist": "Parannoul",
-          "creator": "Florescence",
-          "approved_date": "2024-02-07 01:43:30",
-          "difficulties": [
-            {
-              "beatmap_id": "4371968",
-              "version": "Bramzeil",
-              "difficultyrating": "7.73185",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "1992491",
-          "title": "Time and again",
-          "artist": "FELT",
-          "creator": "Florescence",
-          "approved_date": "2024-02-12 21:44:28",
-          "difficulties": [
-            {
-              "beatmap_id": "4140212",
-              "version": "Flying Fantastica",
-              "difficultyrating": "6.35433",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4163550",
-              "version": "app's Special",
-              "difficultyrating": "6.65136",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4163551",
-              "version": "Collab Lunatic",
-              "difficultyrating": "5.3975",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4163552",
-              "version": "Hard",
-              "difficultyrating": "3.91591",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4163553",
-              "version": "Jounzan's Extra Stage",
-              "difficultyrating": "6.57264",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4163554",
-              "version": "Normal",
-              "difficultyrating": "2.78035",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4263127",
-              "version": "sainoo's Insane",
-              "difficultyrating": "4.62322",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2141127",
-          "title": "Solar Wave",
-          "artist": "LAAVU",
-          "creator": "Florescence",
-          "approved_date": "2024-05-05 00:24:12",
-          "difficulties": [
-            {
-              "beatmap_id": "4506546",
-              "version": "inti jalsu tuqiri",
-              "difficultyrating": "5.24259",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4518345",
-              "version": "hard",
-              "difficultyrating": "3.63607",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4573257",
-              "version": "insane",
-              "difficultyrating": "4.61901",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4573258",
-              "version": "normal",
-              "difficultyrating": "2.76185",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4580905",
-              "version": "easy",
-              "difficultyrating": "1.96476",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2016629",
-          "title": "Wish",
-          "artist": "OLIVIA inspi' REIRA(TRAPNEST)",
-          "creator": "Florescence",
-          "approved_date": "2024-08-31 13:23:55",
-          "difficulties": [
-            {
-              "beatmap_id": "4198382",
-              "version": "Extra",
-              "difficultyrating": "5.58393",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4206099",
-              "version": "Hard",
-              "difficultyrating": "3.59428",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4206100",
-              "version": "Normal",
-              "difficultyrating": "2.78856",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4206101",
-              "version": "PandaHero's Insane",
-              "difficultyrating": "4.80435",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4666573",
-              "version": "aishiteiru's Insane",
-              "difficultyrating": "4.91896",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4691499",
-              "version": "Damnae's Insane",
-              "difficultyrating": "4.98714",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2129332",
-          "title": "texas instruments",
-          "artist": "they are gutting a body of water",
-          "creator": "Florescence",
-          "approved_date": "2024-11-27 00:22:18",
-          "difficulties": [
-            {
-              "beatmap_id": "4477454",
-              "version": "wuya",
-              "difficultyrating": "5.97365",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4516599",
-              "version": "hard",
-              "difficultyrating": "3.79083",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4517542",
-              "version": "normal",
-              "difficultyrating": "2.4765",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4517845",
-              "version": "insane",
-              "difficultyrating": "4.8002",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4638286",
-              "version": "advanced",
-              "difficultyrating": "3.39042",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "1918459",
-          "title": "Pole chudes",
-          "artist": "Derevyannyye kity",
-          "creator": "Florescence",
-          "approved_date": "2024-11-27 13:03:19",
-          "difficulties": [
-            {
-              "beatmap_id": "3958889",
-              "version": "Swish",
-              "difficultyrating": "4.83985",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2096396",
-          "title": "Rain In My Heart",
-          "artist": "Frank Sinatra",
-          "creator": "Florescence",
-          "approved_date": "2025-04-13 00:43:08",
-          "difficulties": [
-            {
-              "beatmap_id": "4396012",
-              "version": "Extra",
-              "difficultyrating": "4.87288",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4397797",
-              "version": "Normal",
-              "difficultyrating": "2.34013",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4401394",
-              "version": "Hyper",
-              "difficultyrating": "3.9158",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4417512",
-              "version": "Hard",
-              "difficultyrating": "3.28394",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5022142",
-              "version": "Insane",
-              "difficultyrating": "4.53931",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2109180",
-          "title": "Recorded Butterflies -Studio Live-",
-          "artist": "OLIVIA inspi' REIRA (TRAPNEST)",
-          "creator": "Florescence",
-          "approved_date": "2025-06-03 17:40:25",
-          "difficulties": [
-            {
-              "beatmap_id": "4427103",
-              "version": "Extra",
-              "difficultyrating": "5.99044",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4439106",
-              "version": "Collab Another",
-              "difficultyrating": "5.30561",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4787094",
-              "version": "Hard",
-              "difficultyrating": "3.85025",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4787095",
-              "version": "Normal",
-              "difficultyrating": "2.82164",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4818358",
-              "version": "Insane",
-              "difficultyrating": "4.68213",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2121345",
-          "title": "Sudan",
-          "artist": "Sitzpinker",
-          "creator": "Florescence",
-          "approved_date": "2025-06-18 14:06:56",
-          "difficulties": [
-            {
-              "beatmap_id": "4457525",
-              "version": "#",
-              "difficultyrating": "6.22517",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4482593",
-              "version": "Hard",
-              "difficultyrating": "3.39608",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4485061",
-              "version": "Normal",
-              "difficultyrating": "1.7891",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4506021",
-              "version": "Another",
-              "difficultyrating": "5.33884",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4534804",
-              "version": "Tesla's Insane",
-              "difficultyrating": "4.67273",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5149485",
-              "version": "Collab Hyper",
-              "difficultyrating": "4.25958",
+              "difficultyrating": "3.63257",
               "mode": "0",
               "isGuestDiff": false
             }
@@ -4119,44 +3625,51 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "2286441",
-          "title": "Hit The Road Jack",
-          "artist": "Ray Charles",
+          "beatmapset_id": "2121345",
+          "title": "Sudan",
+          "artist": "Sitzpinker",
           "creator": "Florescence",
-          "approved_date": "2026-08-02 08:08:35",
+          "approved_date": "2025-06-18 14:06:56",
           "difficulties": [
             {
-              "beatmap_id": "5135798",
-              "version": "Normal",
-              "difficultyrating": "2.47879",
+              "beatmap_id": "4457525",
+              "version": "#",
+              "difficultyrating": "6.22517",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5398057",
-              "version": "Insane",
-              "difficultyrating": "4.29605",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5447398",
-              "version": "jfiu's Extra",
-              "difficultyrating": "5.02599",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5720211",
-              "version": "Extreme",
-              "difficultyrating": "6.11615",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5748714",
+              "beatmap_id": "4482593",
               "version": "Hard",
-              "difficultyrating": "3.63257",
+              "difficultyrating": "3.39608",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4485061",
+              "version": "Normal",
+              "difficultyrating": "1.7891",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4506021",
+              "version": "Another",
+              "difficultyrating": "5.33884",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4534804",
+              "version": "Tesla's Insane",
+              "difficultyrating": "4.67273",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5149485",
+              "version": "Collab Hyper",
+              "difficultyrating": "4.25958",
               "mode": "0",
               "isGuestDiff": false
             }
@@ -4164,23 +3677,510 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "2510772",
-          "title": "Aprel'skoye utro",
-          "artist": "Fleur",
+          "beatmapset_id": "2109180",
+          "title": "Recorded Butterflies -Studio Live-",
+          "artist": "OLIVIA inspi' REIRA (TRAPNEST)",
           "creator": "Florescence",
-          "approved_date": "2026-08-12 21:42:44",
+          "approved_date": "2025-06-03 17:40:25",
           "difficulties": [
             {
-              "beatmap_id": "5577801",
-              "version": "Hard",
-              "difficultyrating": "3.14719",
+              "beatmap_id": "4427103",
+              "version": "Extra",
+              "difficultyrating": "5.99044",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5587328",
+              "beatmap_id": "4439106",
+              "version": "Collab Another",
+              "difficultyrating": "5.30561",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4787094",
+              "version": "Hard",
+              "difficultyrating": "3.85025",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4787095",
+              "version": "Normal",
+              "difficultyrating": "2.82164",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4818358",
               "version": "Insane",
-              "difficultyrating": "5.06655",
+              "difficultyrating": "4.68213",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2096396",
+          "title": "Rain In My Heart",
+          "artist": "Frank Sinatra",
+          "creator": "Florescence",
+          "approved_date": "2025-04-13 00:43:08",
+          "difficulties": [
+            {
+              "beatmap_id": "4396012",
+              "version": "Extra",
+              "difficultyrating": "4.87288",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4397797",
+              "version": "Normal",
+              "difficultyrating": "2.34013",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4401394",
+              "version": "Hyper",
+              "difficultyrating": "3.9158",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4417512",
+              "version": "Hard",
+              "difficultyrating": "3.28394",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5022142",
+              "version": "Insane",
+              "difficultyrating": "4.53931",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "1918459",
+          "title": "Pole chudes",
+          "artist": "Derevyannyye kity",
+          "creator": "Florescence",
+          "approved_date": "2024-11-27 13:03:19",
+          "difficulties": [
+            {
+              "beatmap_id": "3958889",
+              "version": "Swish",
+              "difficultyrating": "4.83985",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2129332",
+          "title": "texas instruments",
+          "artist": "they are gutting a body of water",
+          "creator": "Florescence",
+          "approved_date": "2024-11-27 00:22:18",
+          "difficulties": [
+            {
+              "beatmap_id": "4477454",
+              "version": "wuya",
+              "difficultyrating": "5.97365",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4516599",
+              "version": "hard",
+              "difficultyrating": "3.79083",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4517542",
+              "version": "normal",
+              "difficultyrating": "2.4765",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4517845",
+              "version": "insane",
+              "difficultyrating": "4.8002",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4638286",
+              "version": "advanced",
+              "difficultyrating": "3.39042",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2016629",
+          "title": "Wish",
+          "artist": "OLIVIA inspi' REIRA(TRAPNEST)",
+          "creator": "Florescence",
+          "approved_date": "2024-08-31 13:23:55",
+          "difficulties": [
+            {
+              "beatmap_id": "4198382",
+              "version": "Extra",
+              "difficultyrating": "5.58393",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4206099",
+              "version": "Hard",
+              "difficultyrating": "3.59428",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4206100",
+              "version": "Normal",
+              "difficultyrating": "2.78856",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4206101",
+              "version": "PandaHero's Insane",
+              "difficultyrating": "4.80435",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4666573",
+              "version": "aishiteiru's Insane",
+              "difficultyrating": "4.91896",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4691499",
+              "version": "Damnae's Insane",
+              "difficultyrating": "4.98714",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2141127",
+          "title": "Solar Wave",
+          "artist": "LAAVU",
+          "creator": "Florescence",
+          "approved_date": "2024-05-05 00:24:12",
+          "difficulties": [
+            {
+              "beatmap_id": "4506546",
+              "version": "inti jalsu tuqiri",
+              "difficultyrating": "5.24259",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4518345",
+              "version": "hard",
+              "difficultyrating": "3.63607",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4573257",
+              "version": "insane",
+              "difficultyrating": "4.61901",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4573258",
+              "version": "normal",
+              "difficultyrating": "2.76185",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4580905",
+              "version": "easy",
+              "difficultyrating": "1.96476",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "1992491",
+          "title": "Time and again",
+          "artist": "FELT",
+          "creator": "Florescence",
+          "approved_date": "2024-02-12 21:44:28",
+          "difficulties": [
+            {
+              "beatmap_id": "4140212",
+              "version": "Flying Fantastica",
+              "difficultyrating": "6.35433",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4163550",
+              "version": "app's Special",
+              "difficultyrating": "6.65136",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4163551",
+              "version": "Collab Lunatic",
+              "difficultyrating": "5.3975",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4163552",
+              "version": "Hard",
+              "difficultyrating": "3.91591",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4163553",
+              "version": "Jounzan's Extra Stage",
+              "difficultyrating": "6.57264",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4163554",
+              "version": "Normal",
+              "difficultyrating": "2.78035",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4263127",
+              "version": "sainoo's Insane",
+              "difficultyrating": "4.62322",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2086569",
+          "title": "Excuse",
+          "artist": "Parannoul",
+          "creator": "Florescence",
+          "approved_date": "2024-02-07 01:43:30",
+          "difficulties": [
+            {
+              "beatmap_id": "4371968",
+              "version": "Bramzeil",
+              "difficultyrating": "7.73185",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "1866237",
+          "title": "Starless Night",
+          "artist": "OLIVIA inspi' REIRA(TRAPNEST)",
+          "creator": "Florescence",
+          "approved_date": "2023-10-04 14:43:02",
+          "difficulties": [
+            {
+              "beatmap_id": "3915889",
+              "version": "Hard",
+              "difficultyrating": "3.65898",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "3915890",
+              "version": "Normal",
+              "difficultyrating": "2.53502",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4220745",
+              "version": "Insane",
+              "difficultyrating": "5.19935",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "1968929",
+          "title": "Let Go",
+          "artist": "OLIVIA inspi' REIRA(TRAPNEST)",
+          "creator": "Florescence",
+          "approved_date": "2023-07-21 21:03:43",
+          "difficulties": [
+            {
+              "beatmap_id": "4083990",
+              "version": "Collab Insane",
+              "difficultyrating": "4.878",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4083991",
+              "version": "Hard",
+              "difficultyrating": "3.61206",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4083992",
+              "version": "Normal",
+              "difficultyrating": "2.08828",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "1865665",
+          "title": "Chto podelat'?",
+          "artist": "Marto",
+          "creator": "Florescence",
+          "approved_date": "2023-07-20 08:44:47",
+          "difficulties": [
+            {
+              "beatmap_id": "3837575",
+              "version": "Insane",
+              "difficultyrating": "5.03809",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "3876312",
+              "version": "Easy",
+              "difficultyrating": "1.89491",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "3880727",
+              "version": "Hard",
+              "difficultyrating": "3.61014",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "3881866",
+              "version": "Normal",
+              "difficultyrating": "2.34682",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "3895286",
+              "version": "aishiteiru's Hyper",
+              "difficultyrating": "4.45124",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "1845476",
+          "title": "On the Way Across the Rainbow",
+          "artist": "Anrietta",
+          "creator": "Florescence",
+          "approved_date": "2023-01-06 20:42:37",
+          "difficulties": [
+            {
+              "beatmap_id": "3790955",
+              "version": "Collab Insane",
+              "difficultyrating": "4.8936",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "3790956",
+              "version": "Hard",
+              "difficultyrating": "3.36524",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "3797859",
+              "version": "Normal",
+              "difficultyrating": "2.11953",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "1783652",
+          "title": "Mig neprochen",
+          "artist": "Marto",
+          "creator": "Florescence",
+          "approved_date": "2022-07-27 04:24:03",
+          "difficulties": [
+            {
+              "beatmap_id": "3652832",
+              "version": "Insane",
+              "difficultyrating": "4.37823",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "3693811",
+              "version": "Hard",
+              "difficultyrating": "3.25487",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "3693913",
+              "version": "Normal",
+              "difficultyrating": "1.81427",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "1650136",
+          "title": "horizon effect",
+          "artist": "zts",
+          "creator": "Florescence",
+          "approved_date": "2022-03-10 21:46:13",
+          "difficulties": [
+            {
+              "beatmap_id": "3368054",
+              "version": "Insane",
+              "difficultyrating": "4.17635",
               "mode": "0",
               "isGuestDiff": false
             }
@@ -4197,7 +4197,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 78
       },
-      "lastUpdated": "2026-12-05T06:32:53.283Z"
+      "lastUpdated": "2026-12-05T10:27:31.882Z"
     },
     {
       "user_id": "4673089",
@@ -8168,7 +8168,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 73
       },
-      "lastUpdated": "2026-12-05T06:32:53.283Z"
+      "lastUpdated": "2026-12-05T10:27:31.882Z"
     }
   ]
 }
