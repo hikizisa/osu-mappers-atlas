@@ -57,13 +57,13 @@
           "tags": "seirei tsukai no blade dance opening linden iuchi maiko i’ve sound 井内舞子 extended marathon anime rock japanese",
           "genre_id": "3",
           "language_id": "3",
-          "favourite_count": "174",
+          "favourite_count": "176",
           "rating": "9.5",
           "storyboard": "0",
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "18235",
+          "playcount": "18406",
           "passcount": "2069",
           "packs": "LR84",
           "max_combo": "2080",
@@ -15448,7 +15448,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "176",
+          "playcount": "18406"
         }
       ],
       "guestDifficulties": [],

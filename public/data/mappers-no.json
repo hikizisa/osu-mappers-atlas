@@ -5203,7 +5203,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "804",
+          "playcount": "914",
           "passcount": "27",
           "packs": null,
           "max_combo": "1593",
@@ -8518,7 +8518,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "6",
+          "playcount": "914"
         },
         {
           "beatmapset_id": "2129116",

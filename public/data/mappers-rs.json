@@ -63,7 +63,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "3214",
+          "playcount": "3232",
           "passcount": "1387",
           "packs": "S1856",
           "max_combo": "1113",
@@ -107,7 +107,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "3151",
+          "playcount": "3187",
           "passcount": "414",
           "packs": "S1856",
           "max_combo": "1486",
@@ -151,7 +151,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "11125",
+          "playcount": "11143",
           "passcount": "4973",
           "packs": "S1851",
           "max_combo": "356",
@@ -195,7 +195,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "7210",
+          "playcount": "7237",
           "passcount": "1684",
           "packs": "S1851",
           "max_combo": "567",
@@ -239,7 +239,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "7453",
+          "playcount": "7471",
           "passcount": "1144",
           "packs": "S1851",
           "max_combo": "569",
@@ -327,7 +327,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "25894",
+          "playcount": "25975",
           "passcount": "7793",
           "packs": "S1851",
           "max_combo": "508",
@@ -3483,7 +3483,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "85",
+          "playcount": "6419"
         },
         {
           "beatmapset_id": "2286441",
@@ -3528,7 +3530,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "209",
+          "playcount": "61736"
         },
         {
           "beatmapset_id": "2424147",

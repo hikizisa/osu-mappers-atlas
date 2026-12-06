@@ -16010,13 +16010,13 @@
           "tags": "fa featured artist mcx004-9 monstercat - best of 2016 dnb & drumstep 5 year anniversary english electronic rap drum and bass d&b neurofunk",
           "genre_id": "10",
           "language_id": "2",
-          "favourite_count": "335",
+          "favourite_count": "340",
           "rating": "9.14286",
           "storyboard": "0",
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "19855",
+          "playcount": "21772",
           "passcount": "2172",
           "packs": "LR88",
           "max_combo": "1716",
@@ -18857,7 +18857,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "340",
+          "playcount": "21772"
         },
         {
           "beatmapset_id": "785235",
