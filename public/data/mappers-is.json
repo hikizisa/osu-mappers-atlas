@@ -5,7 +5,7 @@
     "demonym": "Iceland",
     "nativeName": "Iceland"
   },
-  "lastUpdated": "2026-11-23T10:32:51.294Z",
+  "lastUpdated": "2026-12-07T11:15:20.147Z",
   "totalMappers": 1,
   "totalBeatmaps": 88,
   "totalBeatmapsets": 19,
@@ -3944,9 +3944,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "50",
-          "playcount": "42323"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "2346838",
@@ -3998,9 +3996,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "184",
-          "playcount": "37761"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "2292835",
@@ -4721,7 +4717,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 88
       },
-      "lastUpdated": "2026-11-23T10:32:51.294Z"
+      "lastUpdated": "2026-12-07T11:15:20.147Z"
     }
   ]
 }

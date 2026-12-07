@@ -1,6 +1,6 @@
 {
   "defaultCountry": "KR",
-  "generatedAt": "2026-12-06T10:08:18.193Z",
+  "generatedAt": "2026-12-07T11:15:31.375Z",
   "source": "https://osu.ppy.sh/rankings/osu/country",
   "countries": [
     {
@@ -198,8 +198,8 @@
       "demonym": "Belarus",
       "nativeName": "Belarus",
       "hasData": true,
-      "mapperCount": 2,
-      "lastUpdated": "2026-11-23T10:32:50.315Z"
+      "mapperCount": 5,
+      "lastUpdated": "2026-12-07T11:15:18.136Z"
     },
     {
       "code": "BE",
@@ -892,7 +892,7 @@
       "nativeName": "Iceland",
       "hasData": true,
       "mapperCount": 1,
-      "lastUpdated": "2026-11-23T10:32:51.294Z"
+      "lastUpdated": "2026-12-07T11:15:20.147Z"
     },
     {
       "code": "IN",
@@ -1836,8 +1836,8 @@
       "demonym": "Sweden",
       "nativeName": "Sweden",
       "hasData": true,
-      "mapperCount": 25,
-      "lastUpdated": "2026-11-23T10:32:51.805Z"
+      "mapperCount": 27,
+      "lastUpdated": "2026-12-07T11:15:20.627Z"
     },
     {
       "code": "CH",
