@@ -1,6 +1,6 @@
 {
   "defaultCountry": "KR",
-  "generatedAt": "2026-12-07T11:15:31.375Z",
+  "generatedAt": "2026-12-08T13:01:13.045Z",
   "source": "https://osu.ppy.sh/rankings/osu/country",
   "countries": [
     {
@@ -360,8 +360,8 @@
       "demonym": "Canada",
       "nativeName": "Canada",
       "hasData": true,
-      "mapperCount": 88,
-      "lastUpdated": "2026-12-01T20:37:35.591Z"
+      "mapperCount": 100,
+      "lastUpdated": "2026-12-08T13:00:00.819Z"
     },
     {
       "code": "BQ",
@@ -963,8 +963,8 @@
       "demonym": "Italy",
       "nativeName": "Italy",
       "hasData": true,
-      "mapperCount": 39,
-      "lastUpdated": "2026-11-24T12:15:42.390Z"
+      "mapperCount": 45,
+      "lastUpdated": "2026-12-08T13:00:44.196Z"
     },
     {
       "code": "JM",
@@ -1701,8 +1701,8 @@
       "demonym": "Singapore",
       "nativeName": "Singapore",
       "hasData": true,
-      "mapperCount": 15,
-      "lastUpdated": "2026-11-24T12:15:53.867Z"
+      "mapperCount": 21,
+      "lastUpdated": "2026-12-08T13:01:02.223Z"
     },
     {
       "code": "SX",
