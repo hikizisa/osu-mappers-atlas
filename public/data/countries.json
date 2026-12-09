@@ -1,6 +1,6 @@
 {
   "defaultCountry": "KR",
-  "generatedAt": "2026-12-08T13:01:13.045Z",
+  "generatedAt": "2026-12-09T14:35:07.659Z",
   "source": "https://osu.ppy.sh/rankings/osu/country",
   "countries": [
     {
@@ -396,8 +396,8 @@
       "demonym": "Chile",
       "nativeName": "Chile",
       "hasData": true,
-      "mapperCount": 10,
-      "lastUpdated": "2026-11-25T11:02:11.323Z"
+      "mapperCount": 20,
+      "lastUpdated": "2026-12-09T14:33:45.151Z"
     },
     {
       "code": "CN",
@@ -981,8 +981,8 @@
       "demonym": "Japan",
       "nativeName": "Japan",
       "hasData": true,
-      "mapperCount": 147,
-      "lastUpdated": "2026-11-25T11:02:15.192Z"
+      "mapperCount": 184,
+      "lastUpdated": "2026-12-09T14:33:52.776Z"
     },
     {
       "code": "JE",
@@ -1881,8 +1881,8 @@
       "demonym": "Thailand",
       "nativeName": "Thailand",
       "hasData": true,
-      "mapperCount": 34,
-      "lastUpdated": "2026-11-25T11:03:04.283Z"
+      "mapperCount": 47,
+      "lastUpdated": "2026-12-09T14:34:49.546Z"
     },
     {
       "code": "CD",
