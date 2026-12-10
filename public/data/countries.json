@@ -1,6 +1,6 @@
 {
   "defaultCountry": "KR",
-  "generatedAt": "2026-12-09T14:35:07.659Z",
+  "generatedAt": "2026-12-10T16:43:22.266Z",
   "source": "https://osu.ppy.sh/rankings/osu/country",
   "countries": [
     {
@@ -405,8 +405,8 @@
       "demonym": "China",
       "nativeName": "China",
       "hasData": true,
-      "mapperCount": 244,
-      "lastUpdated": "2026-11-26T10:40:51.739Z"
+      "mapperCount": 275,
+      "lastUpdated": "2026-12-10T16:39:21.630Z"
     },
     {
       "code": "CX",
@@ -1764,8 +1764,8 @@
       "demonym": "South Korea",
       "nativeName": "South Korea",
       "hasData": true,
-      "mapperCount": 291,
-      "lastUpdated": "2026-11-26T10:41:56.972Z"
+      "mapperCount": 295,
+      "lastUpdated": "2026-12-10T16:41:16.410Z"
     },
     {
       "code": "SS",
@@ -1944,8 +1944,8 @@
       "demonym": "Türkiye",
       "nativeName": "Türkiye",
       "hasData": true,
-      "mapperCount": 7,
-      "lastUpdated": "2026-12-01T20:38:15.432Z"
+      "mapperCount": 12,
+      "lastUpdated": "2026-12-10T16:43:15.937Z"
     },
     {
       "code": "TM",
