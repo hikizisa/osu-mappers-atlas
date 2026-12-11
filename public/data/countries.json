@@ -1,6 +1,6 @@
 {
   "defaultCountry": "KR",
-  "generatedAt": "2026-12-10T16:43:22.266Z",
+  "generatedAt": "2026-12-11T17:55:07.901Z",
   "source": "https://osu.ppy.sh/rankings/osu/country",
   "countries": [
     {
@@ -738,8 +738,8 @@
       "demonym": "Germany",
       "nativeName": "Germany",
       "hasData": true,
-      "mapperCount": 81,
-      "lastUpdated": "2026-11-27T10:42:41.994Z"
+      "mapperCount": 97,
+      "lastUpdated": "2026-12-11T17:54:16.407Z"
     },
     {
       "code": "GH",
@@ -1242,8 +1242,8 @@
       "demonym": "Mexico",
       "nativeName": "Mexico",
       "hasData": true,
-      "mapperCount": 14,
-      "lastUpdated": "2026-11-27T10:43:12.973Z"
+      "mapperCount": 16,
+      "lastUpdated": "2026-12-11T17:54:49.130Z"
     },
     {
       "code": "MD",
@@ -1863,8 +1863,8 @@
       "demonym": "Taiwan",
       "nativeName": "Taiwan",
       "hasData": true,
-      "mapperCount": 20,
-      "lastUpdated": "2026-11-27T10:43:18.461Z"
+      "mapperCount": 36,
+      "lastUpdated": "2026-12-11T17:54:54.414Z"
     },
     {
       "code": "TJ",
