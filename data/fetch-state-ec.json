@@ -1,22 +1,25 @@
 {
-  "lastChecked": "2026-11-28T10:01:49.430Z",
+  "lastChecked": "2026-12-12T16:44:31.743Z",
   "mapperStates": {
     "39872": {
-      "lastBeatmapCheck": "2026-11-28T10:01:49.430Z"
+      "lastBeatmapCheck": "2026-12-12T16:44:31.743Z"
     },
     "61466": {
-      "lastBeatmapCheck": "2026-11-28T10:01:49.430Z"
+      "lastBeatmapCheck": "2026-12-12T16:44:31.743Z"
     },
     "2317431": {
-      "lastBeatmapCheck": "2026-11-28T10:01:49.430Z"
+      "lastBeatmapCheck": "2026-12-12T16:44:31.743Z"
     },
     "3442319": {
-      "lastBeatmapCheck": "2026-11-28T10:01:49.430Z"
+      "lastBeatmapCheck": "2026-12-12T16:44:31.743Z"
     },
     "9856910": {
-      "lastBeatmapCheck": "2026-11-28T10:01:49.430Z"
+      "lastBeatmapCheck": "2026-12-12T16:44:31.743Z"
+    },
+    "10022433": {
+      "lastBeatmapCheck": "2026-12-12T16:44:31.743Z"
     }
   },
-  "totalBeatmaps": 181,
-  "lastFullScan": "2026-11-28T10:01:49.430Z"
+  "totalBeatmaps": 212,
+  "lastFullScan": "2026-12-12T16:44:31.743Z"
 }

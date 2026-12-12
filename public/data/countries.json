@@ -1,6 +1,6 @@
 {
   "defaultCountry": "KR",
-  "generatedAt": "2026-12-11T17:55:07.901Z",
+  "generatedAt": "2026-12-12T16:46:56.279Z",
   "source": "https://osu.ppy.sh/rankings/osu/country",
   "countries": [
     {
@@ -558,8 +558,8 @@
       "demonym": "Ecuador",
       "nativeName": "Ecuador",
       "hasData": true,
-      "mapperCount": 5,
-      "lastUpdated": "2026-11-28T10:01:49.430Z"
+      "mapperCount": 6,
+      "lastUpdated": "2026-12-12T16:44:31.743Z"
     },
     {
       "code": "EG",
@@ -1161,8 +1161,8 @@
       "demonym": "Malaysia",
       "nativeName": "Malaysia",
       "hasData": true,
-      "mapperCount": 31,
-      "lastUpdated": "2026-12-01T20:38:04.396Z"
+      "mapperCount": 40,
+      "lastUpdated": "2026-12-12T16:44:34.026Z"
     },
     {
       "code": "MV",
@@ -2025,8 +2025,8 @@
       "demonym": "United States",
       "nativeName": "United States",
       "hasData": true,
-      "mapperCount": 240,
-      "lastUpdated": "2026-11-28T10:01:53.588Z"
+      "mapperCount": 306,
+      "lastUpdated": "2026-12-12T16:44:46.961Z"
     },
     {
       "code": "UY",
