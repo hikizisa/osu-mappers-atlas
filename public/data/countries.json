@@ -1,6 +1,6 @@
 {
   "defaultCountry": "KR",
-  "generatedAt": "2026-12-12T16:46:56.279Z",
+  "generatedAt": "2026-12-13T15:47:15.398Z",
   "source": "https://osu.ppy.sh/rankings/osu/country",
   "countries": [
     {
@@ -1422,8 +1422,8 @@
       "demonym": "Norway",
       "nativeName": "Norway",
       "hasData": true,
-      "mapperCount": 5,
-      "lastUpdated": "2026-11-29T10:04:21.190Z"
+      "mapperCount": 11,
+      "lastUpdated": "2026-12-13T15:47:06.742Z"
     },
     {
       "code": "OM",
@@ -1782,8 +1782,8 @@
       "demonym": "Spain",
       "nativeName": "Spain",
       "hasData": true,
-      "mapperCount": 10,
-      "lastUpdated": "2026-11-29T10:04:16.843Z"
+      "mapperCount": 14,
+      "lastUpdated": "2026-12-13T15:47:00.982Z"
     },
     {
       "code": "LK",
@@ -2034,8 +2034,8 @@
       "demonym": "Uruguay",
       "nativeName": "Uruguay",
       "hasData": true,
-      "mapperCount": 6,
-      "lastUpdated": "2026-11-29T10:04:23.336Z"
+      "mapperCount": 7,
+      "lastUpdated": "2026-12-13T15:47:11.036Z"
     },
     {
       "code": "UZ",
