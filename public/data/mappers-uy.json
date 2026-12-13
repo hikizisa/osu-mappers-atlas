@@ -18226,7 +18226,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "5",
+          "playcount": "159"
         },
         {
           "beatmapset_id": "2422356",
@@ -18243,7 +18245,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "57",
+          "playcount": "3727"
         }
       ],
       "guestDifficulties": [],

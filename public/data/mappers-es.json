@@ -33706,7 +33706,7 @@
           "video": "1",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "1144",
+          "playcount": "1243",
           "passcount": "102",
           "packs": null,
           "max_combo": "705",
@@ -33750,7 +33750,7 @@
           "video": "1",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "683",
+          "playcount": "752",
           "passcount": "220",
           "packs": null,
           "max_combo": "503",
@@ -33794,7 +33794,7 @@
           "video": "1",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "1189",
+          "playcount": "1270",
           "passcount": "116",
           "packs": null,
           "max_combo": "675",
@@ -33838,7 +33838,7 @@
           "video": "1",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "1585",
+          "playcount": "1738",
           "passcount": "249",
           "packs": null,
           "max_combo": "700",
@@ -33882,7 +33882,7 @@
           "video": "1",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "596",
+          "playcount": "643",
           "passcount": "204",
           "packs": null,
           "max_combo": "310",
@@ -33926,7 +33926,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "921",
+          "playcount": "946",
           "passcount": "188",
           "packs": null,
           "max_combo": "1285",
@@ -33970,7 +33970,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "627",
+          "playcount": "658",
           "passcount": "209",
           "packs": null,
           "max_combo": "1172",
@@ -34014,7 +34014,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "709",
+          "playcount": "717",
           "passcount": "244",
           "packs": null,
           "max_combo": "972",
@@ -34234,7 +34234,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "3529",
+          "playcount": "3538",
           "passcount": "1331",
           "packs": "S1884",
           "max_combo": "1018",
@@ -38609,7 +38609,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "83",
+          "playcount": "9677"
         },
         {
           "beatmapset_id": "2635919",
@@ -38647,7 +38649,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "29",
+          "playcount": "11641"
         },
         {
           "beatmapset_id": "2630922",
@@ -38678,7 +38682,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "25",
+          "playcount": "2321"
         },
         {
           "beatmapset_id": "2651862",
@@ -38723,7 +38729,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "26",
+          "playcount": "5646"
         }
       ],
       "guestDifficulties": [],
@@ -43249,7 +43257,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "2278",
+          "playcount": "2287",
           "passcount": "655",
           "packs": "S1896",
           "max_combo": "854",
@@ -44105,7 +44113,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "29",
+          "playcount": "4240"
         }
       ],
       "guestDifficulties": [],
@@ -45492,7 +45502,7 @@
           "video": "1",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "2323",
+          "playcount": "2359",
           "passcount": "904",
           "packs": null,
           "max_combo": "391",
@@ -45580,7 +45590,7 @@
           "video": "1",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "714",
+          "playcount": "719",
           "passcount": "408",
           "packs": null,
           "max_combo": "257",
@@ -45624,7 +45634,7 @@
           "video": "1",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "1486",
+          "playcount": "1504",
           "passcount": "436",
           "packs": null,
           "max_combo": "445",
@@ -45668,7 +45678,7 @@
           "video": "1",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "1927",
+          "playcount": "1945",
           "passcount": "797",
           "packs": null,
           "max_combo": "323",
@@ -45935,7 +45945,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "28",
+          "playcount": "7779"
         }
       ],
       "guestDifficulties": [],
@@ -46547,7 +46559,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "21",
+          "playcount": "1774"
         }
       ],
       "guestDifficulties": [],

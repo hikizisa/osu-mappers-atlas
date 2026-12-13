@@ -6449,7 +6449,7 @@
           "video": "1",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "2170",
+          "playcount": "2206",
           "passcount": "378",
           "packs": "S1900",
           "max_combo": "1226",
@@ -6493,7 +6493,7 @@
           "video": "1",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "1909",
+          "playcount": "1972",
           "passcount": "589",
           "packs": "S1900",
           "max_combo": "906",
@@ -6537,7 +6537,7 @@
           "video": "1",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "2215",
+          "playcount": "2278",
           "passcount": "468",
           "packs": "S1900",
           "max_combo": "1171",
@@ -6581,7 +6581,7 @@
           "video": "1",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "1000",
+          "playcount": "1036",
           "passcount": "437",
           "packs": "S1900",
           "max_combo": "613",
@@ -6625,7 +6625,7 @@
           "video": "1",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "1927",
+          "playcount": "2026",
           "passcount": "753",
           "packs": "S1900",
           "max_combo": "853",
@@ -6663,13 +6663,13 @@
           "tags": "daitai kiki japanese virtual singer kafu kamitsubaki studio 神椿スタジオ 寓話 fable oomori seiko 大森靖子 kaoru okubo 大久保薫 jpop j-pop pop rock jrock j-rock millesimale nyarue",
           "genre_id": "4",
           "language_id": "3",
-          "favourite_count": "26",
+          "favourite_count": "25",
           "rating": "8.875",
           "storyboard": "0",
           "video": "1",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "6049",
+          "playcount": "6121",
           "passcount": "720",
           "packs": "S1897",
           "max_combo": "1680",
@@ -6713,7 +6713,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "8065",
+          "playcount": "8119",
           "passcount": "1685",
           "packs": "S1885",
           "max_combo": "1393",
@@ -6757,7 +6757,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "1414",
+          "playcount": "1432",
           "passcount": "617",
           "packs": "S1885",
           "max_combo": "624",
@@ -6801,7 +6801,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "5581",
+          "playcount": "5617",
           "passcount": "1395",
           "packs": "S1885",
           "max_combo": "1359",
@@ -6845,7 +6845,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "3457",
+          "playcount": "3484",
           "passcount": "1151",
           "packs": "S1885",
           "max_combo": "971",
@@ -6889,7 +6889,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "4663",
+          "playcount": "4699",
           "passcount": "951",
           "packs": "S1885",
           "max_combo": "1440",
@@ -6933,7 +6933,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "4807",
+          "playcount": "4825",
           "passcount": "1125",
           "packs": "S1878",
           "max_combo": "1067",
@@ -7997,7 +7997,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "46",
+          "playcount": "4825"
         },
         {
           "beatmapset_id": "2554294",
@@ -8042,7 +8044,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "135",
+          "playcount": "23351"
         },
         {
           "beatmapset_id": "2422978",
@@ -8059,7 +8063,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "25",
+          "playcount": "6121"
         },
         {
           "beatmapset_id": "2543053",
@@ -8104,7 +8110,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "71",
+          "playcount": "9518"
         }
       ],
       "guestDifficulties": [],

@@ -20050,7 +20050,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "42",
+          "playcount": "72",
           "passcount": "3",
           "packs": null,
           "max_combo": "1241",
@@ -20094,7 +20094,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "82",
+          "playcount": "102",
           "passcount": "9",
           "packs": null,
           "max_combo": "1568",
@@ -22722,7 +22722,7 @@
           ],
           "isOwnMapset": true,
           "favourite_count": "14",
-          "playcount": "124"
+          "playcount": "174"
         }
       ],
       "guestDifficulties": [],
