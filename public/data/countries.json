@@ -1,6 +1,6 @@
 {
   "defaultCountry": "KR",
-  "generatedAt": "2026-12-18T07:57:04.702Z",
+  "generatedAt": "2026-12-19T07:40:43.013Z",
   "source": "https://osu.ppy.sh/rankings/osu/country",
   "countries": [
     {
@@ -207,8 +207,8 @@
       "demonym": "Belgium",
       "nativeName": "Belgium",
       "hasData": true,
-      "mapperCount": 6,
-      "lastUpdated": "2026-12-05T10:26:32.871Z"
+      "mapperCount": 8,
+      "lastUpdated": "2026-12-19T07:39:39.918Z"
     },
     {
       "code": "BZ",
@@ -909,8 +909,8 @@
       "demonym": "Indonesia",
       "nativeName": "Indonesia",
       "hasData": true,
-      "mapperCount": 139,
-      "lastUpdated": "2026-12-05T10:26:35.406Z"
+      "mapperCount": 142,
+      "lastUpdated": "2026-12-19T07:39:43.566Z"
     },
     {
       "code": "IQ",
@@ -1674,8 +1674,8 @@
       "demonym": "Serbia",
       "nativeName": "Serbia",
       "hasData": true,
-      "mapperCount": 2,
-      "lastUpdated": "2026-12-05T10:27:31.882Z"
+      "mapperCount": 4,
+      "lastUpdated": "2026-12-19T07:40:39.808Z"
     },
     {
       "code": "SC",
