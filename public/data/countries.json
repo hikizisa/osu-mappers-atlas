@@ -1,6 +1,6 @@
 {
   "defaultCountry": "KR",
-  "generatedAt": "2026-12-19T07:40:43.013Z",
+  "generatedAt": "2026-12-20T07:49:51.927Z",
   "source": "https://osu.ppy.sh/rankings/osu/country",
   "countries": [
     {
@@ -279,8 +279,8 @@
       "demonym": "Brazil",
       "nativeName": "Brazil",
       "hasData": true,
-      "mapperCount": 45,
-      "lastUpdated": "2026-12-06T10:07:31.062Z"
+      "mapperCount": 50,
+      "lastUpdated": "2026-12-20T07:48:59.209Z"
     },
     {
       "code": "IO",
@@ -928,7 +928,7 @@
       "nativeName": "Ireland",
       "hasData": true,
       "mapperCount": 3,
-      "lastUpdated": "2026-12-06T10:07:43.973Z"
+      "lastUpdated": "2026-12-20T07:49:14.553Z"
     },
     {
       "code": "IR",
@@ -1557,8 +1557,8 @@
       "demonym": "Russian Federation",
       "nativeName": "Russian Federation",
       "hasData": true,
-      "mapperCount": 97,
-      "lastUpdated": "2026-12-06T10:07:44.951Z"
+      "mapperCount": 104,
+      "lastUpdated": "2026-12-20T07:49:15.587Z"
     },
     {
       "code": "RW",
