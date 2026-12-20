@@ -61573,13 +61573,13 @@
           "tags": "岩里祐穂 yuho iwasato 真部 裕 yuma nabe flyingdog pop jpop j-pop animation theme op opening magic of stella sutera no mahou japanese anime kz livetune full version tassedethe take",
           "genre_id": "3",
           "language_id": "3",
-          "favourite_count": "56",
+          "favourite_count": "55",
           "rating": "9.26316",
           "storyboard": "0",
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "6076",
+          "playcount": "6247",
           "passcount": "1256",
           "packs": "S1870",
           "max_combo": "1361",
@@ -61617,13 +61617,13 @@
           "tags": "岩里祐穂 yuho iwasato 真部 裕 yuma nabe flyingdog pop jpop j-pop animation theme op opening magic of stella sutera no mahou japanese anime kz livetune full version tassedethe take",
           "genre_id": "3",
           "language_id": "3",
-          "favourite_count": "56",
+          "favourite_count": "55",
           "rating": "9.26316",
           "storyboard": "0",
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "3520",
+          "playcount": "3646",
           "passcount": "927",
           "packs": "S1870",
           "max_combo": "1259",
@@ -61661,13 +61661,13 @@
           "tags": "岩里祐穂 yuho iwasato 真部 裕 yuma nabe flyingdog pop jpop j-pop animation theme op opening magic of stella sutera no mahou japanese anime kz livetune full version tassedethe take",
           "genre_id": "3",
           "language_id": "3",
-          "favourite_count": "56",
+          "favourite_count": "55",
           "rating": "9.26316",
           "storyboard": "0",
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "3088",
+          "playcount": "3142",
           "passcount": "1237",
           "packs": "S1870",
           "max_combo": "1147",
@@ -61711,7 +61711,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "5563",
+          "playcount": "5770",
           "passcount": "1135",
           "packs": "S1867",
           "max_combo": "1431",
@@ -61755,7 +61755,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "1765",
+          "playcount": "1792",
           "passcount": "399",
           "packs": "S1867",
           "max_combo": "1197",
@@ -61799,7 +61799,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "3250",
+          "playcount": "3349",
           "passcount": "711",
           "packs": "S1867",
           "max_combo": "1307",
@@ -61843,7 +61843,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "2044",
+          "playcount": "2098",
           "passcount": "597",
           "packs": "S1867",
           "max_combo": "1406",
@@ -65191,7 +65191,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "40",
+          "playcount": "13009"
         },
         {
           "beatmapset_id": "2551588",
@@ -65222,7 +65224,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "55",
+          "playcount": "13035"
         },
         {
           "beatmapset_id": "2565790",
@@ -92871,13 +92875,13 @@
           "tags": "japanese pop electronic jpop j-pop r906 神城めう kamishiro meu 初音ミク hatsune miku 狐子 星界 coko sekai vocaloid ボーカロイド ボカロ",
           "genre_id": "10",
           "language_id": "3",
-          "favourite_count": "69",
+          "favourite_count": "73",
           "rating": "9.95652",
           "storyboard": "0",
           "video": "1",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "12376",
+          "playcount": "12934",
           "passcount": "2118",
           "packs": "S1874",
           "max_combo": "1381",
@@ -94543,7 +94547,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "73",
+          "playcount": "12934"
         },
         {
           "beatmapset_id": "2193037",

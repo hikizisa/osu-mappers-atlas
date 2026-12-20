@@ -8214,13 +8214,13 @@
           "tags": "instrumental electronic parousia tarantemo gay girls feet tachibanasherry ktgster fa featured artist mappers' guild mg mpg",
           "genre_id": "10",
           "language_id": "5",
-          "favourite_count": "68",
+          "favourite_count": "69",
           "rating": "7.8",
           "storyboard": "0",
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "3061",
+          "playcount": "3079",
           "passcount": "818",
           "packs": "S1887",
           "max_combo": "640",
@@ -8258,7 +8258,7 @@
           "tags": "instrumental electronic parousia tarantemo gay girls feet tachibanasherry ktgster fa featured artist mappers' guild mg mpg",
           "genre_id": "10",
           "language_id": "5",
-          "favourite_count": "68",
+          "favourite_count": "69",
           "rating": "7.8",
           "storyboard": "0",
           "video": "0",
@@ -8302,13 +8302,13 @@
           "tags": "j-pop pop japanese ripple revi pira sekia えれっと aqui yuri jamie wright gay girls feet tarantemo harumiii therealced noa himesaka",
           "genre_id": "5",
           "language_id": "3",
-          "favourite_count": "91",
+          "favourite_count": "92",
           "rating": "9.04651",
           "storyboard": "0",
           "video": "1",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "10018",
+          "playcount": "10126",
           "passcount": "2691",
           "packs": "S1883",
           "max_combo": "723",
@@ -8346,13 +8346,13 @@
           "tags": "j-pop pop japanese ripple revi pira sekia えれっと aqui yuri jamie wright gay girls feet tarantemo harumiii therealced noa himesaka",
           "genre_id": "5",
           "language_id": "3",
-          "favourite_count": "91",
+          "favourite_count": "92",
           "rating": "9.04651",
           "storyboard": "0",
           "video": "1",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "6112",
+          "playcount": "6139",
           "passcount": "1891",
           "packs": "S1883",
           "max_combo": "584",
@@ -8390,7 +8390,7 @@
           "tags": "j-pop pop japanese ripple revi pira sekia えれっと aqui yuri jamie wright gay girls feet tarantemo harumiii therealced noa himesaka",
           "genre_id": "5",
           "language_id": "3",
-          "favourite_count": "91",
+          "favourite_count": "92",
           "rating": "9.04651",
           "storyboard": "0",
           "video": "1",
@@ -8434,13 +8434,13 @@
           "tags": "j-pop pop japanese ripple revi pira sekia えれっと aqui yuri jamie wright gay girls feet tarantemo harumiii therealced noa himesaka",
           "genre_id": "5",
           "language_id": "3",
-          "favourite_count": "91",
+          "favourite_count": "92",
           "rating": "9.04651",
           "storyboard": "0",
           "video": "1",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "3115",
+          "playcount": "3124",
           "passcount": "1386",
           "packs": "S1883",
           "max_combo": "561",
@@ -10698,7 +10698,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "92",
+          "playcount": "20668"
         },
         {
           "beatmapset_id": "2598943",
@@ -10722,7 +10724,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "69",
+          "playcount": "4979"
         }
       ],
       "guestDifficulties": [],
@@ -10784,7 +10788,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "176",
+          "playcount": "180",
           "passcount": "40",
           "packs": null,
           "max_combo": "1062",
@@ -10809,7 +10813,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "7",
+          "playcount": "180"
         }
       ],
       "guestDifficulties": [],

@@ -6977,7 +6977,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "4501",
+          "playcount": "4609",
           "passcount": "1592",
           "packs": "S1857",
           "max_combo": "941",
@@ -7021,7 +7021,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "2332",
+          "playcount": "2341",
           "passcount": "1105",
           "packs": "S1857",
           "max_combo": "678",
@@ -7065,7 +7065,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "972",
+          "playcount": "975",
           "passcount": "437",
           "packs": "S1857",
           "max_combo": "408",
@@ -7109,7 +7109,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "2890",
+          "playcount": "2908",
           "passcount": "1271",
           "packs": "S1857",
           "max_combo": "870",
@@ -7153,7 +7153,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "1036",
+          "playcount": "1063",
           "passcount": "500",
           "packs": "S1857",
           "max_combo": "561",
@@ -7980,7 +7980,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "58",
+          "playcount": "11896"
         },
         {
           "beatmapset_id": "2611462",

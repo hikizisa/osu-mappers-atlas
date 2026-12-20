@@ -73540,13 +73540,13 @@
           "tags": "soaring mahou shojo pretty cure series 20th anniversary anime japanese op opening full version ver j pop j-pop jpop bandai namco toei animation 東映アニメーション株式会社 株式会社バンダイナムコホールディングス 青木久美子 aoki kumiko 森いづみ izumi mori female vocal poyoyo kohno marika",
           "genre_id": "3",
           "language_id": "3",
-          "favourite_count": "42",
+          "favourite_count": "43",
           "rating": "10",
           "storyboard": "0",
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "9433",
+          "playcount": "9757",
           "passcount": "1441",
           "packs": "S1877",
           "max_combo": "1602",
@@ -77148,7 +77148,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "43",
+          "playcount": "9757"
         },
         {
           "beatmapset_id": "2634150",
@@ -90356,13 +90358,13 @@
           "tags": "japanese pop jpop j-pop electronic すずみしろ suzumishiro ネコハッカー 誕生日ライブ birthday roria muchin",
           "genre_id": "10",
           "language_id": "3",
-          "favourite_count": "118",
+          "favourite_count": "119",
           "rating": "9.16667",
           "storyboard": "0",
           "video": "1",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "8902",
+          "playcount": "9217",
           "passcount": "1960",
           "packs": "S1870",
           "max_combo": "1244",
@@ -90400,13 +90402,13 @@
           "tags": "japanese pop jpop j-pop electronic すずみしろ suzumishiro ネコハッカー 誕生日ライブ birthday roria muchin",
           "genre_id": "10",
           "language_id": "3",
-          "favourite_count": "118",
+          "favourite_count": "119",
           "rating": "9.16667",
           "storyboard": "0",
           "video": "1",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "6148",
+          "playcount": "6265",
           "passcount": "1382",
           "packs": "S1870",
           "max_combo": "1038",
@@ -93301,7 +93303,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "119",
+          "playcount": "15482"
         }
       ],
       "guestDifficulties": [],
@@ -107623,13 +107627,13 @@
           "tags": "electronic japanese luminaria ルミナリア m3-2021 spring yzrs-0003 réplique replique リサユズキ 柚木梨沙 yuzurisa electropop pop jpop j-pop j pop female vocals vocalist mappers' guild mpg mg featured artist fa",
           "genre_id": "5",
           "language_id": "3",
-          "favourite_count": "189",
+          "favourite_count": "193",
           "rating": "9.35294",
           "storyboard": "0",
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "17632",
+          "playcount": "18568",
           "passcount": "6112",
           "packs": "SM383",
           "max_combo": "3559",
@@ -108836,7 +108840,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "193",
+          "playcount": "18568"
         },
         {
           "beatmapset_id": "2502199",

@@ -11415,13 +11415,13 @@
           "tags": "artcore tnshi electronic piano instrumental kaze no saigo no inori dnb drum and bass winds",
           "genre_id": "10",
           "language_id": "5",
-          "favourite_count": "73",
+          "favourite_count": "79",
           "rating": "8.71429",
           "storyboard": "0",
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "1774",
+          "playcount": "2386",
           "passcount": "372",
           "packs": null,
           "max_combo": "2652",
@@ -11459,13 +11459,13 @@
           "tags": "artcore tnshi electronic piano instrumental kaze no saigo no inori dnb drum and bass winds",
           "genre_id": "10",
           "language_id": "5",
-          "favourite_count": "73",
+          "favourite_count": "79",
           "rating": "8.71429",
           "storyboard": "0",
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "1171",
+          "playcount": "1369",
           "passcount": "182",
           "packs": null,
           "max_combo": "2796",
@@ -14310,7 +14310,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "79",
+          "playcount": "3755"
         }
       ],
       "guestDifficulties": [],

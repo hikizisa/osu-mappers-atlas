@@ -8806,7 +8806,7 @@
           "video": "1",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "373",
+          "playcount": "443",
           "passcount": "52",
           "packs": "P329",
           "max_combo": "3094",
@@ -12018,7 +12018,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "42",
+          "playcount": "443"
         }
       ],
       "guestDifficulties": [],
@@ -14111,13 +14113,13 @@
           "tags": "dr manhattan ldnz nekichu instrumental blithe! bossa nova jazz mappers' mappers guild mg mpg featured artist fa",
           "genre_id": "14",
           "language_id": "5",
-          "favourite_count": "69",
+          "favourite_count": "95",
           "rating": "8.88889",
           "storyboard": "0",
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "1162",
+          "playcount": "1882",
           "passcount": "385",
           "packs": null,
           "max_combo": "810",
@@ -14155,13 +14157,13 @@
           "tags": "dr manhattan ldnz nekichu instrumental blithe! bossa nova jazz mappers' mappers guild mg mpg featured artist fa",
           "genre_id": "14",
           "language_id": "5",
-          "favourite_count": "69",
+          "favourite_count": "95",
           "rating": "8.88889",
           "storyboard": "0",
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "1243",
+          "playcount": "2188",
           "passcount": "397",
           "packs": null,
           "max_combo": "565",
@@ -14199,13 +14201,13 @@
           "tags": "dr manhattan ldnz nekichu instrumental blithe! bossa nova jazz mappers' mappers guild mg mpg featured artist fa",
           "genre_id": "14",
           "language_id": "5",
-          "favourite_count": "69",
+          "favourite_count": "95",
           "rating": "8.88889",
           "storyboard": "0",
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "2341",
+          "playcount": "3826",
           "passcount": "701",
           "packs": null,
           "max_combo": "405",
@@ -15294,7 +15296,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "95",
+          "playcount": "7896"
         }
       ],
       "guestDifficulties": [],

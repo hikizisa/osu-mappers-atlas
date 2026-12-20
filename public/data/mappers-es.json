@@ -43339,13 +43339,13 @@
           "tags": "fa featured artist japanese electronic pop vocaloid",
           "genre_id": "5",
           "language_id": "3",
-          "favourite_count": "121",
+          "favourite_count": "123",
           "rating": "9.54545",
           "storyboard": "0",
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "6490",
+          "playcount": "6715",
           "passcount": "782",
           "packs": "S1878",
           "max_combo": "1543",
@@ -43383,13 +43383,13 @@
           "tags": "sanch-kk electronic instrumental ss2f dt3 energetic trance presents stripe collection energize jp records kosuke saito 斎藤広祐 さいとうこうすけ saitou kousuke s2tb files - disconation hard house sweet heart showdown 2 shs2 aye1337 228",
           "genre_id": "10",
           "language_id": "5",
-          "favourite_count": "40",
+          "favourite_count": "38",
           "rating": "10",
           "storyboard": "0",
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "5689",
+          "playcount": "5761",
           "passcount": "526",
           "packs": "S1866",
           "max_combo": "1687",
@@ -44065,7 +44065,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "38",
+          "playcount": "5761"
         },
         {
           "beatmapset_id": "2592548",
@@ -44082,7 +44084,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "123",
+          "playcount": "6715"
         },
         {
           "beatmapset_id": "2633866",
@@ -46517,7 +46521,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "1054",
+          "playcount": "1063",
           "passcount": "145",
           "packs": "SC168",
           "max_combo": "3569",
@@ -46542,7 +46546,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "36",
+          "playcount": "1063"
         },
         {
           "beatmapset_id": "2641052",

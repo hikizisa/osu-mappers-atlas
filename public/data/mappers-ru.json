@@ -88357,7 +88357,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "6",
+          "playcount": "93"
         },
         {
           "beatmapset_id": "2491924",
@@ -88402,7 +88404,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "40",
+          "playcount": "1132"
         }
       ],
       "guestDifficulties": [],
@@ -102148,7 +102152,7 @@
           "video": "1",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "404",
+          "playcount": "412",
           "passcount": "56",
           "packs": "P326",
           "max_combo": "699",
@@ -102192,7 +102196,7 @@
           "video": "1",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "899",
+          "playcount": "908",
           "passcount": "254",
           "packs": "P326",
           "max_combo": "270",
@@ -102236,7 +102240,7 @@
           "video": "1",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "270",
+          "playcount": "273",
           "passcount": "89",
           "packs": "P326",
           "max_combo": "291",
@@ -115799,7 +115803,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "40",
+          "playcount": "805"
         },
         {
           "beatmapset_id": "2562739",
@@ -115837,7 +115843,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "36",
+          "playcount": "1970"
         }
       ],
       "guestDifficulties": [],
@@ -155468,7 +155476,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "2422",
+          "playcount": "2431",
           "passcount": "278",
           "packs": null,
           "max_combo": "1611",
@@ -163470,7 +163478,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "41",
+          "playcount": "3656"
         }
       ],
       "guestDifficulties": [],
@@ -178881,7 +178891,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "6562",
+          "playcount": "6634",
           "passcount": "989",
           "packs": null,
           "max_combo": "1529",
@@ -178925,7 +178935,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "6103",
+          "playcount": "6130",
           "passcount": "1300",
           "packs": null,
           "max_combo": "1482",
@@ -185877,7 +185887,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "59",
+          "playcount": "12764"
         }
       ],
       "guestDifficulties": [],
@@ -185940,13 +185952,13 @@
           "tags": "evilelvis jounzan natteke desu pregnant_man goodelvis osu mapman wowaka rock japanese j-rock jrock j-pop jpop pop vocaloid hitorie ヒトリエ シノダ shinoda イガラシ ygarshy ゆーまお yumao re:start ヲワカ genjitsutouhi-p 現実逃避p utaite",
           "genre_id": "4",
           "language_id": "3",
-          "favourite_count": "45",
+          "favourite_count": "47",
           "rating": "10",
           "storyboard": "0",
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "4456",
+          "playcount": "5221",
           "passcount": "132",
           "packs": null,
           "max_combo": "1813",
@@ -185984,13 +185996,13 @@
           "tags": "f-style ノースフライト north flight maria sashide 指出毬亜 <3 ラヴズオンリーユー loves only you miyu kubota 久保田未夢 oryza オリィザ rice shower ライスシャワー manaka iwami 石見舞菜香 ata mahane アタ・マハネ nakayama festa ナカヤマフェスタ shino shimoji 下地紫野 queen v ヴィルシーナ verxina kaya okuno 奥野香耶 marine.c マリン・c cheval grand シュヴァルグラン yuko natsuyoshi 夏吉ゆうこ lilv lil♡v vivlos ヴィブロス ayasa ito 伊藤彩沙 winning live 26 pop jpop j-pop japanese videogame full version evilelvis jounzan natteke desu pregnant_man goodelvis osu mapman",
           "genre_id": "5",
           "language_id": "3",
-          "favourite_count": "48",
+          "favourite_count": "47",
           "rating": "5.5",
           "storyboard": "0",
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "6598",
+          "playcount": "8119",
           "passcount": "337",
           "packs": "S1871",
           "max_combo": "1661",
@@ -191163,7 +191175,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "47",
+          "playcount": "5221"
         },
         {
           "beatmapset_id": "2610200",
@@ -191180,7 +191194,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "47",
+          "playcount": "8119"
         },
         {
           "beatmapset_id": "2173462",
@@ -203853,7 +203869,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "1666",
+          "playcount": "1675",
           "passcount": "134",
           "packs": null,
           "max_combo": "618",
@@ -203985,7 +204001,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "1666",
+          "playcount": "1675",
           "passcount": "642",
           "packs": null,
           "max_combo": "721",
@@ -209065,7 +209081,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "62",
+          "playcount": "5584"
         }
       ],
       "guestDifficulties": [],
@@ -232303,7 +232321,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "1882",
+          "playcount": "1900",
           "passcount": "461",
           "packs": null,
           "max_combo": "1094",
@@ -232347,7 +232365,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "914",
+          "playcount": "915",
           "passcount": "225",
           "packs": null,
           "max_combo": "975",
@@ -236313,7 +236331,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "28",
+          "playcount": "2815"
         }
       ],
       "guestDifficulties": [],
@@ -255770,13 +255790,13 @@
           "tags": "drumstep mpg mg firepower electronic dubstep short version edm mappers' guild daycore english featured artist fa instrumental dance music",
           "genre_id": "10",
           "language_id": "2",
-          "favourite_count": "285",
+          "favourite_count": "298",
           "rating": "9.28125",
           "storyboard": "0",
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "9757",
+          "playcount": "11980",
           "passcount": "1756",
           "packs": "S1869",
           "max_combo": "520",
@@ -255814,13 +255834,13 @@
           "tags": "drumstep mpg mg firepower electronic dubstep short version edm mappers' guild daycore english featured artist fa instrumental dance music",
           "genre_id": "10",
           "language_id": "2",
-          "favourite_count": "285",
+          "favourite_count": "298",
           "rating": "9.28125",
           "storyboard": "0",
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "12511",
+          "playcount": "14032",
           "passcount": "2899",
           "packs": "S1869",
           "max_combo": "456",
@@ -255858,13 +255878,13 @@
           "tags": "drumstep mpg mg firepower electronic dubstep short version edm mappers' guild daycore english featured artist fa instrumental dance music",
           "genre_id": "10",
           "language_id": "2",
-          "favourite_count": "285",
+          "favourite_count": "298",
           "rating": "9.28125",
           "storyboard": "0",
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "6625",
+          "playcount": "7480",
           "passcount": "2193",
           "packs": "S1869",
           "max_combo": "240",
@@ -255902,13 +255922,13 @@
           "tags": "drumstep mpg mg firepower electronic dubstep short version edm mappers' guild daycore english featured artist fa instrumental dance music",
           "genre_id": "10",
           "language_id": "2",
-          "favourite_count": "285",
+          "favourite_count": "298",
           "rating": "9.28125",
           "storyboard": "0",
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "7813",
+          "playcount": "8938",
           "passcount": "1940",
           "packs": "S1869",
           "max_combo": "321",
@@ -255946,13 +255966,13 @@
           "tags": "drumstep mpg mg firepower electronic dubstep short version edm mappers' guild daycore english featured artist fa instrumental dance music",
           "genre_id": "10",
           "language_id": "2",
-          "favourite_count": "285",
+          "favourite_count": "298",
           "rating": "9.28125",
           "storyboard": "0",
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "9343",
+          "playcount": "11350",
           "passcount": "1319",
           "packs": "S1869",
           "max_combo": "424",
@@ -255990,13 +256010,13 @@
           "tags": "drumstep mpg mg firepower electronic dubstep short version edm mappers' guild daycore english featured artist fa instrumental dance music",
           "genre_id": "10",
           "language_id": "2",
-          "favourite_count": "285",
+          "favourite_count": "298",
           "rating": "9.28125",
           "storyboard": "0",
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "10711",
+          "playcount": "13267",
           "passcount": "1848",
           "packs": "S1869",
           "max_combo": "631",
@@ -258264,7 +258284,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "298",
+          "playcount": "67047"
         },
         {
           "beatmapset_id": "925679",
@@ -281826,7 +281848,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "730",
+          "playcount": "736",
           "passcount": "216",
           "packs": null,
           "max_combo": "212",
@@ -281870,7 +281892,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "812",
+          "playcount": "814",
           "passcount": "302",
           "packs": null,
           "max_combo": "100",
@@ -284144,7 +284166,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "61",
+          "playcount": "3370"
         },
         {
           "beatmapset_id": "2658485",
@@ -284161,7 +284185,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "4",
+          "playcount": "52"
         }
       ],
       "guestDifficulties": [],
@@ -323922,13 +323948,13 @@
           "tags": "速核巽研究所 速核巽 tamolarm japanese j-core jcore hardcore electronic remix bootleg bokura no bokurano アンインストール uninstall anime chiaki ishikawa 石川智晶 opening op owc2026 quals hr1 qualifiers osu world cup",
           "genre_id": "10",
           "language_id": "3",
-          "favourite_count": "332",
+          "favourite_count": "333",
           "rating": "9.625",
           "storyboard": "0",
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "19081",
+          "playcount": "19135",
           "passcount": "2694",
           "packs": "P339",
           "max_combo": "2113",
@@ -325105,7 +325131,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "333",
+          "playcount": "19135"
         }
       ],
       "guestDifficulties": [],
@@ -335339,13 +335367,13 @@
           "tags": "fa featured artist かめるかめりあ hardcore techno electronic instrumental japanese dnb drum and future bass cametek kamelcamellia heart of android d'n'b drum 'n' bass mappers' guild mpg mg v0x 9ami didnt couldnt not",
           "genre_id": "10",
           "language_id": "3",
-          "favourite_count": "35",
+          "favourite_count": "37",
           "rating": "10",
           "storyboard": "0",
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "466",
+          "playcount": "509",
           "passcount": "77",
           "packs": null,
           "max_combo": "1954",
@@ -335383,13 +335411,13 @@
           "tags": "fa featured artist かめるかめりあ hardcore techno electronic instrumental japanese dnb drum and future bass cametek kamelcamellia heart of android d'n'b drum 'n' bass mappers' guild mpg mg v0x 9ami didnt couldnt not",
           "genre_id": "10",
           "language_id": "3",
-          "favourite_count": "35",
+          "favourite_count": "37",
           "rating": "10",
           "storyboard": "0",
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "352",
+          "playcount": "394",
           "passcount": "139",
           "packs": null,
           "max_combo": "1228",
@@ -335427,13 +335455,13 @@
           "tags": "fa featured artist かめるかめりあ hardcore techno electronic instrumental japanese dnb drum and future bass cametek kamelcamellia heart of android d'n'b drum 'n' bass mappers' guild mpg mg v0x 9ami didnt couldnt not",
           "genre_id": "10",
           "language_id": "3",
-          "favourite_count": "35",
+          "favourite_count": "37",
           "rating": "10",
           "storyboard": "0",
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "423",
+          "playcount": "451",
           "passcount": "117",
           "packs": null,
           "max_combo": "1819",
@@ -335471,13 +335499,13 @@
           "tags": "fa featured artist かめるかめりあ hardcore techno electronic instrumental japanese dnb drum and future bass cametek kamelcamellia heart of android d'n'b drum 'n' bass mappers' guild mpg mg v0x 9ami didnt couldnt not",
           "genre_id": "10",
           "language_id": "3",
-          "favourite_count": "35",
+          "favourite_count": "37",
           "rating": "10",
           "storyboard": "0",
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "401",
+          "playcount": "437",
           "passcount": "78",
           "packs": null,
           "max_combo": "1875",
@@ -335515,13 +335543,13 @@
           "tags": "fa featured artist かめるかめりあ hardcore techno electronic instrumental japanese dnb drum and future bass cametek kamelcamellia heart of android d'n'b drum 'n' bass mappers' guild mpg mg v0x 9ami didnt couldnt not",
           "genre_id": "10",
           "language_id": "3",
-          "favourite_count": "35",
+          "favourite_count": "37",
           "rating": "10",
           "storyboard": "0",
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "440",
+          "playcount": "489",
           "passcount": "123",
           "packs": null,
           "max_combo": "1625",
@@ -335849,7 +335877,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "37",
+          "playcount": "2280"
         }
       ],
       "guestDifficulties": [],
@@ -340605,7 +340635,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "5653",
+          "playcount": "5680",
           "passcount": "2129",
           "packs": null,
           "max_combo": "355",
@@ -340649,7 +340679,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "2980",
+          "playcount": "3043",
           "passcount": "1225",
           "packs": null,
           "max_combo": "346",
@@ -340693,7 +340723,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "2647",
+          "playcount": "2656",
           "passcount": "1202",
           "packs": null,
           "max_combo": "327",
@@ -340737,7 +340767,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "5257",
+          "playcount": "5302",
           "passcount": "1889",
           "packs": null,
           "max_combo": "311",
@@ -340781,7 +340811,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "1522",
+          "playcount": "1531",
           "passcount": "868",
           "packs": null,
           "max_combo": "193",
@@ -340825,7 +340855,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "2341",
+          "playcount": "2368",
           "passcount": "1072",
           "packs": null,
           "max_combo": "339",
@@ -340885,7 +340915,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "59",
+          "playcount": "20580"
         }
       ],
       "guestDifficulties": [],
@@ -343862,7 +343894,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "24",
+          "playcount": "619"
         }
       ],
       "guestDifficulties": [],

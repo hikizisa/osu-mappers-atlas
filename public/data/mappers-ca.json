@@ -151046,13 +151046,13 @@
           "tags": "noah existruth larca head-on clash zun team shanghai alice yukari yakumo 八雲 紫 touhou th7 youyoumu 東方project instrumental metal",
           "genre_id": "11",
           "language_id": "5",
-          "favourite_count": "110",
+          "favourite_count": "123",
           "rating": "9.84615",
           "storyboard": "0",
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "24076",
+          "playcount": "28945",
           "passcount": "1678",
           "packs": "S1870",
           "max_combo": "1715",
@@ -157219,7 +157219,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "123",
+          "playcount": "28945"
         },
         {
           "beatmapset_id": "2470966",
@@ -238253,7 +238255,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "843",
+          "playcount": "903",
           "passcount": "80",
           "packs": "ST428",
           "max_combo": "6057",
@@ -241260,7 +241262,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "61",
+          "playcount": "903"
         },
         {
           "beatmapset_id": "2411954",
@@ -269764,7 +269768,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "6580",
+          "playcount": "6940",
           "passcount": "897",
           "packs": "S1875",
           "max_combo": "1625",
@@ -269808,7 +269812,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "4447",
+          "playcount": "4690",
           "passcount": "1050",
           "packs": "S1875",
           "max_combo": "1571",
@@ -269846,13 +269850,13 @@
           "tags": "badge kana arima puppy 13oy boy japanese pop jpop j-pop rock jrock j-rock cover utaite female vocalist vocals vocaloid hatsune miku 初音ミク scop すこっぷ mahoro まほろ",
           "genre_id": "4",
           "language_id": "3",
-          "favourite_count": "19",
+          "favourite_count": "20",
           "rating": "8.8",
           "storyboard": "0",
           "video": "1",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "3124",
+          "playcount": "3223",
           "passcount": "721",
           "packs": "S1867",
           "max_combo": "1108",
@@ -269896,7 +269900,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "7867",
+          "playcount": "8227",
           "passcount": "1726",
           "packs": "S1859",
           "max_combo": "1240",
@@ -269940,7 +269944,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "1747",
+          "playcount": "1792",
           "passcount": "416",
           "packs": "S1859",
           "max_combo": "1023",
@@ -269984,7 +269988,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "4807",
+          "playcount": "5158",
           "passcount": "933",
           "packs": "S1859",
           "max_combo": "1127",
@@ -270028,7 +270032,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "1000",
+          "playcount": "1009",
           "passcount": "412",
           "packs": "S1859",
           "max_combo": "807",
@@ -270072,7 +270076,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "4735",
+          "playcount": "4888",
           "passcount": "1014",
           "packs": "S1859",
           "max_combo": "1187",
@@ -271185,7 +271189,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "35",
+          "playcount": "21074"
         },
         {
           "beatmapset_id": "2609795",
@@ -271202,7 +271208,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "20",
+          "playcount": "3223"
         },
         {
           "beatmapset_id": "2595749",
@@ -271226,7 +271234,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "52",
+          "playcount": "11630"
         },
         {
           "beatmapset_id": "2331762",
