@@ -1,115 +1,139 @@
 {
-  "lastChecked": "2026-12-11T17:54:54.414Z",
+  "lastChecked": "2026-12-25T08:49:46.798Z",
   "mapperStates": {
     "7824": {
-      "lastBeatmapCheck": "2026-12-11T17:54:54.414Z"
+      "lastBeatmapCheck": "2026-12-25T08:49:46.798Z"
     },
     "11556": {
-      "lastBeatmapCheck": "2026-12-11T17:54:54.414Z"
+      "lastBeatmapCheck": "2026-12-25T08:49:46.798Z"
     },
     "11648": {
-      "lastBeatmapCheck": "2026-12-11T17:54:54.414Z"
+      "lastBeatmapCheck": "2026-12-25T08:49:46.798Z"
     },
     "11866": {
-      "lastBeatmapCheck": "2026-12-11T17:54:54.414Z"
+      "lastBeatmapCheck": "2026-12-25T08:49:46.798Z"
     },
     "12143": {
-      "lastBeatmapCheck": "2026-12-11T17:54:54.414Z"
+      "lastBeatmapCheck": "2026-12-25T08:49:46.798Z"
     },
     "12217": {
-      "lastBeatmapCheck": "2026-12-11T17:54:54.414Z"
+      "lastBeatmapCheck": "2026-12-25T08:49:46.798Z"
     },
     "12248": {
-      "lastBeatmapCheck": "2026-12-11T17:54:54.414Z"
+      "lastBeatmapCheck": "2026-12-25T08:49:46.798Z"
     },
     "14583": {
-      "lastBeatmapCheck": "2026-12-11T17:54:54.414Z"
+      "lastBeatmapCheck": "2026-12-25T08:49:46.798Z"
     },
     "16040": {
-      "lastBeatmapCheck": "2026-12-11T17:54:54.414Z"
+      "lastBeatmapCheck": "2026-12-25T08:49:46.798Z"
     },
     "24269": {
-      "lastBeatmapCheck": "2026-12-11T17:54:54.414Z"
+      "lastBeatmapCheck": "2026-12-25T08:49:46.798Z"
     },
     "24334": {
-      "lastBeatmapCheck": "2026-12-11T17:54:54.414Z"
+      "lastBeatmapCheck": "2026-12-25T08:49:46.798Z"
     },
     "25993": {
-      "lastBeatmapCheck": "2026-12-11T17:54:54.414Z"
+      "lastBeatmapCheck": "2026-12-25T08:49:46.798Z"
     },
     "38408": {
-      "lastBeatmapCheck": "2026-12-11T17:54:54.414Z"
+      "lastBeatmapCheck": "2026-12-25T08:49:46.798Z"
     },
     "41278": {
-      "lastBeatmapCheck": "2026-12-11T17:54:54.414Z"
+      "lastBeatmapCheck": "2026-12-25T08:49:46.798Z"
     },
     "50265": {
-      "lastBeatmapCheck": "2026-12-11T17:54:54.414Z"
+      "lastBeatmapCheck": "2026-12-25T08:49:46.798Z"
     },
     "98768": {
-      "lastBeatmapCheck": "2026-12-11T17:54:54.414Z"
+      "lastBeatmapCheck": "2026-12-25T08:49:46.798Z"
     },
     "103929": {
-      "lastBeatmapCheck": "2026-12-11T17:54:54.414Z"
+      "lastBeatmapCheck": "2026-12-25T08:49:46.798Z"
     },
     "147515": {
-      "lastBeatmapCheck": "2026-12-11T17:54:54.414Z"
+      "lastBeatmapCheck": "2026-12-25T08:49:46.798Z"
+    },
+    "197974": {
+      "lastBeatmapCheck": "2026-12-25T08:49:46.798Z"
     },
     "352804": {
-      "lastBeatmapCheck": "2026-12-11T17:54:54.414Z"
+      "lastBeatmapCheck": "2026-12-25T08:49:46.798Z"
     },
     "663131": {
-      "lastBeatmapCheck": "2026-12-11T17:54:54.414Z"
+      "lastBeatmapCheck": "2026-12-25T08:49:46.798Z"
     },
     "959763": {
-      "lastBeatmapCheck": "2026-12-11T17:54:54.414Z"
+      "lastBeatmapCheck": "2026-12-25T08:49:46.798Z"
+    },
+    "1557955": {
+      "lastBeatmapCheck": "2026-12-25T08:49:46.798Z"
     },
     "4086497": {
-      "lastBeatmapCheck": "2026-12-11T17:54:54.414Z"
+      "lastBeatmapCheck": "2026-12-25T08:49:46.798Z"
+    },
+    "4470854": {
+      "lastBeatmapCheck": "2026-12-25T08:49:46.798Z"
+    },
+    "4958376": {
+      "lastBeatmapCheck": "2026-12-25T08:49:46.798Z"
     },
     "6232458": {
-      "lastBeatmapCheck": "2026-12-11T17:54:54.414Z"
+      "lastBeatmapCheck": "2026-12-25T08:49:46.798Z"
     },
     "7557489": {
-      "lastBeatmapCheck": "2026-12-11T17:54:54.414Z"
+      "lastBeatmapCheck": "2026-12-25T08:49:46.798Z"
     },
     "7633130": {
-      "lastBeatmapCheck": "2026-12-11T17:54:54.414Z"
+      "lastBeatmapCheck": "2026-12-25T08:49:46.798Z"
+    },
+    "8957119": {
+      "lastBeatmapCheck": "2026-12-25T08:49:46.798Z"
     },
     "9502522": {
-      "lastBeatmapCheck": "2026-12-11T17:54:54.414Z"
+      "lastBeatmapCheck": "2026-12-25T08:49:46.798Z"
     },
     "9834516": {
-      "lastBeatmapCheck": "2026-12-11T17:54:54.414Z"
+      "lastBeatmapCheck": "2026-12-25T08:49:46.798Z"
     },
     "12763959": {
-      "lastBeatmapCheck": "2026-12-11T17:54:54.414Z"
+      "lastBeatmapCheck": "2026-12-25T08:49:46.798Z"
+    },
+    "12764229": {
+      "lastBeatmapCheck": "2026-12-25T08:49:46.798Z"
+    },
+    "13997282": {
+      "lastBeatmapCheck": "2026-12-25T08:49:46.798Z"
     },
     "15095654": {
-      "lastBeatmapCheck": "2026-12-11T17:54:54.414Z"
+      "lastBeatmapCheck": "2026-12-25T08:49:46.798Z"
     },
     "15275662": {
-      "lastBeatmapCheck": "2026-12-11T17:54:54.414Z"
+      "lastBeatmapCheck": "2026-12-25T08:49:46.798Z"
     },
     "15409186": {
-      "lastBeatmapCheck": "2026-12-11T17:54:54.414Z"
+      "lastBeatmapCheck": "2026-12-25T08:49:46.798Z"
     },
     "16080485": {
-      "lastBeatmapCheck": "2026-12-11T17:54:54.414Z"
+      "lastBeatmapCheck": "2026-12-25T08:49:46.798Z"
+    },
+    "16130896": {
+      "lastBeatmapCheck": "2026-12-25T08:49:46.798Z"
     },
     "19821902": {
-      "lastBeatmapCheck": "2026-12-11T17:54:54.414Z"
+      "lastBeatmapCheck": "2026-12-25T08:49:46.798Z"
     },
     "23633474": {
-      "lastBeatmapCheck": "2026-12-11T17:54:54.414Z"
+      "lastBeatmapCheck": "2026-12-25T08:49:46.798Z"
     },
     "24227143": {
-      "lastBeatmapCheck": "2026-12-11T17:54:54.414Z"
+      "lastBeatmapCheck": "2026-12-25T08:49:46.798Z"
     },
     "27190988": {
-      "lastBeatmapCheck": "2026-12-11T17:54:54.414Z"
+      "lastBeatmapCheck": "2026-12-25T08:49:46.798Z"
     }
   },
-  "totalBeatmaps": 2132,
-  "lastFullScan": "2026-12-11T17:54:54.414Z"
+  "totalBeatmaps": 2564,
+  "lastFullScan": "2026-12-25T08:49:46.798Z"
 }

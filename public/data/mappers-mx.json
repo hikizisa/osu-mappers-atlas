@@ -5,11 +5,11 @@
     "demonym": "Mexico",
     "nativeName": "Mexico"
   },
-  "lastUpdated": "2026-12-11T17:54:49.130Z",
+  "lastUpdated": "2026-12-25T08:49:40.470Z",
   "totalMappers": 16,
-  "totalBeatmaps": 697,
-  "totalBeatmapsets": 181,
-  "totalOwnBeatmapsets": 181,
+  "totalBeatmaps": 698,
+  "totalBeatmapsets": 182,
+  "totalOwnBeatmapsets": 182,
   "totalGuestBeatmapsets": 0,
   "totalGuestDiffs": 0,
   "totalOwnDifficulties": 684,
@@ -7151,7 +7151,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 132
       },
-      "lastUpdated": "2026-12-11T17:54:49.130Z"
+      "lastUpdated": "2026-12-25T08:49:40.470Z"
     },
     {
       "user_id": "1467715",
@@ -12456,7 +12456,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 99
       },
-      "lastUpdated": "2026-12-11T17:54:49.130Z"
+      "lastUpdated": "2026-12-25T08:49:40.470Z"
     },
     {
       "user_id": "167050",
@@ -17416,7 +17416,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 92
       },
-      "lastUpdated": "2026-12-11T17:54:49.130Z"
+      "lastUpdated": "2026-12-25T08:49:40.470Z"
     },
     {
       "user_id": "1425253",
@@ -21886,7 +21886,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 84
       },
-      "lastUpdated": "2026-12-11T17:54:49.130Z"
+      "lastUpdated": "2026-12-25T08:49:40.470Z"
     },
     {
       "user_id": "6753180",
@@ -25265,7 +25265,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 63
       },
-      "lastUpdated": "2026-12-11T17:54:49.130Z"
+      "lastUpdated": "2026-12-25T08:49:40.470Z"
     },
     {
       "user_id": "2279351",
@@ -28371,7 +28371,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 58
       },
-      "lastUpdated": "2026-12-11T17:54:49.130Z"
+      "lastUpdated": "2026-12-25T08:49:40.470Z"
     },
     {
       "user_id": "136385",
@@ -30047,7 +30047,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 30
       },
-      "lastUpdated": "2026-12-11T17:54:49.130Z"
+      "lastUpdated": "2026-12-25T08:49:40.470Z"
     },
     {
       "user_id": "9137627",
@@ -31384,241 +31384,6 @@
       ],
       "beatmapsets": [
         {
-          "beatmapset_id": "2133228",
-          "title": "Raccoon City (feat. Veela)",
-          "artist": "Aether & Sizzlebird",
-          "creator": "MILK_16",
-          "approved_date": "2024-09-17 17:04:45",
-          "difficulties": [
-            {
-              "beatmap_id": "4487519",
-              "version": "MILK & Cowboy's Isolation",
-              "difficultyrating": "4.13451",
-              "mode": "2",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4754443",
-              "version": "MILK & Cowboy's Rain",
-              "difficultyrating": "3.72561",
-              "mode": "2",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2289287",
-          "title": "MERRY MERRY MERRY MENU... ne!",
-          "artist": "Tamura Yukari",
-          "creator": "MILK_16",
-          "approved_date": "2025-01-06 03:22:36",
-          "difficulties": [
-            {
-              "beatmap_id": "4885409",
-              "version": "Gift",
-              "difficultyrating": "5.30158",
-              "mode": "2",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4904177",
-              "version": "Cowboy's Rain",
-              "difficultyrating": "4.11192",
-              "mode": "2",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2265243",
-          "title": "Gamushara (TV Size)",
-          "artist": "CHiCO with HoneyWorks",
-          "creator": "MILK_16",
-          "approved_date": "2025-08-04 04:23:36",
-          "difficulties": [
-            {
-              "beatmap_id": "4822599",
-              "version": "Overdose",
-              "difficultyrating": "4.96371",
-              "mode": "2",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5045267",
-              "version": "Dizzy's Cup",
-              "difficultyrating": "1.7129",
-              "mode": "2",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5083776",
-              "version": "Nene's Salad",
-              "difficultyrating": "2.19499",
-              "mode": "2",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5134039",
-              "version": "Azu's Platter",
-              "difficultyrating": "2.93892",
-              "mode": "2",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5135672",
-              "version": "Misti's Rain",
-              "difficultyrating": "4.37821",
-              "mode": "2",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2441627",
-          "title": "5150",
-          "artist": "THE ORAL CIGARETTES",
-          "creator": "MILK_16",
-          "approved_date": "2025-11-10 14:04:14",
-          "difficulties": [
-            {
-              "beatmap_id": "5327108",
-              "version": "Crowley's Overdose",
-              "difficultyrating": "5.57026",
-              "mode": "2",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5327109",
-              "version": "Reflection",
-              "difficultyrating": "6.22523",
-              "mode": "2",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2507275",
-          "title": "Reimei",
-          "artist": "Sayuri x MY FIRST STORY",
-          "creator": "MILK_16",
-          "approved_date": "2026-06-28 20:44:52",
-          "difficulties": [
-            {
-              "beatmap_id": "5521803",
-              "version": "Des9 & MILK's Even If It's a Lie, We'll Get It Done!",
-              "difficultyrating": "6.11614",
-              "mode": "2",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2534767",
-          "title": "UNDERVEIL IS REAL!!!",
-          "artist": "AAAA + Silentroom",
-          "creator": "MILK_16",
-          "approved_date": "2026-09-03 20:03:41",
-          "difficulties": [
-            {
-              "beatmap_id": "5605083",
-              "version": "DETERMINATION!!!",
-              "difficultyrating": "4.28147",
-              "mode": "2",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5606175",
-              "version": "RAIN!!!",
-              "difficultyrating": "3.56057",
-              "mode": "2",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5618541",
-              "version": "LECHU'S CUP!!!",
-              "difficultyrating": "1.42669",
-              "mode": "2",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5717804",
-              "version": "AEDIKOVICH'S PLATTER!!!",
-              "difficultyrating": "2.72065",
-              "mode": "2",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5764300",
-              "version": "DES9'S SALAD!!!",
-              "difficultyrating": "1.86552",
-              "mode": "2",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true,
-          "favourite_count": "14",
-          "playcount": "8390"
-        },
-        {
-          "beatmapset_id": "2244915",
-          "title": "Historia (Cut Ver.)",
-          "artist": "CHiCO with HoneyWorks",
-          "creator": "MILK_16",
-          "approved_date": "2026-10-10 15:04:27",
-          "difficulties": [
-            {
-              "beatmap_id": "4772506",
-              "version": "Overdose",
-              "difficultyrating": "5.1469",
-              "mode": "2",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4772507",
-              "version": "Nene's Platter",
-              "difficultyrating": "3.07148",
-              "mode": "2",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4772508",
-              "version": "Rain",
-              "difficultyrating": "4.29365",
-              "mode": "2",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5323543",
-              "version": "Zonda's Salad",
-              "difficultyrating": "1.99668",
-              "mode": "2",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5344759",
-              "version": "Des9's Cup",
-              "difficultyrating": "1.31661",
-              "mode": "2",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5895885",
-              "version": "Misti's Pain",
-              "difficultyrating": "5.73645",
-              "mode": "2",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true,
-          "favourite_count": "12",
-          "playcount": "5505"
-        },
-        {
           "beatmapset_id": "2600146",
           "title": "Marshmary (Cut Ver.)",
           "artist": "MIMI",
@@ -31675,9 +31440,238 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "47",
-          "playcount": "7392"
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2244915",
+          "title": "Historia (Cut Ver.)",
+          "artist": "CHiCO with HoneyWorks",
+          "creator": "MILK_16",
+          "approved_date": "2026-10-10 15:04:27",
+          "difficulties": [
+            {
+              "beatmap_id": "4772506",
+              "version": "Overdose",
+              "difficultyrating": "5.1469",
+              "mode": "2",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4772507",
+              "version": "Nene's Platter",
+              "difficultyrating": "3.07148",
+              "mode": "2",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4772508",
+              "version": "Rain",
+              "difficultyrating": "4.29365",
+              "mode": "2",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5323543",
+              "version": "Zonda's Salad",
+              "difficultyrating": "1.99668",
+              "mode": "2",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5344759",
+              "version": "Des9's Cup",
+              "difficultyrating": "1.31661",
+              "mode": "2",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5895885",
+              "version": "Misti's Pain",
+              "difficultyrating": "5.73645",
+              "mode": "2",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2534767",
+          "title": "UNDERVEIL IS REAL!!!",
+          "artist": "AAAA + Silentroom",
+          "creator": "MILK_16",
+          "approved_date": "2026-09-03 20:03:41",
+          "difficulties": [
+            {
+              "beatmap_id": "5605083",
+              "version": "DETERMINATION!!!",
+              "difficultyrating": "4.28147",
+              "mode": "2",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5606175",
+              "version": "RAIN!!!",
+              "difficultyrating": "3.56057",
+              "mode": "2",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5618541",
+              "version": "LECHU'S CUP!!!",
+              "difficultyrating": "1.42669",
+              "mode": "2",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5717804",
+              "version": "AEDIKOVICH'S PLATTER!!!",
+              "difficultyrating": "2.72065",
+              "mode": "2",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5764300",
+              "version": "DES9'S SALAD!!!",
+              "difficultyrating": "1.86552",
+              "mode": "2",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2507275",
+          "title": "Reimei",
+          "artist": "Sayuri x MY FIRST STORY",
+          "creator": "MILK_16",
+          "approved_date": "2026-06-28 20:44:52",
+          "difficulties": [
+            {
+              "beatmap_id": "5521803",
+              "version": "Des9 & MILK's Even If It's a Lie, We'll Get It Done!",
+              "difficultyrating": "6.11614",
+              "mode": "2",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2441627",
+          "title": "5150",
+          "artist": "THE ORAL CIGARETTES",
+          "creator": "MILK_16",
+          "approved_date": "2025-11-10 14:04:14",
+          "difficulties": [
+            {
+              "beatmap_id": "5327108",
+              "version": "Crowley's Overdose",
+              "difficultyrating": "5.57026",
+              "mode": "2",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5327109",
+              "version": "Reflection",
+              "difficultyrating": "6.22523",
+              "mode": "2",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2265243",
+          "title": "Gamushara (TV Size)",
+          "artist": "CHiCO with HoneyWorks",
+          "creator": "MILK_16",
+          "approved_date": "2025-08-04 04:23:36",
+          "difficulties": [
+            {
+              "beatmap_id": "4822599",
+              "version": "Overdose",
+              "difficultyrating": "4.96371",
+              "mode": "2",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5045267",
+              "version": "Dizzy's Cup",
+              "difficultyrating": "1.7129",
+              "mode": "2",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5083776",
+              "version": "Nene's Salad",
+              "difficultyrating": "2.19499",
+              "mode": "2",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5134039",
+              "version": "Azu's Platter",
+              "difficultyrating": "2.93892",
+              "mode": "2",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5135672",
+              "version": "Misti's Rain",
+              "difficultyrating": "4.37821",
+              "mode": "2",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2289287",
+          "title": "MERRY MERRY MERRY MENU... ne!",
+          "artist": "Tamura Yukari",
+          "creator": "MILK_16",
+          "approved_date": "2025-01-06 03:22:36",
+          "difficulties": [
+            {
+              "beatmap_id": "4885409",
+              "version": "Gift",
+              "difficultyrating": "5.30158",
+              "mode": "2",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4904177",
+              "version": "Cowboy's Rain",
+              "difficultyrating": "4.11192",
+              "mode": "2",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2133228",
+          "title": "Raccoon City (feat. Veela)",
+          "artist": "Aether & Sizzlebird",
+          "creator": "MILK_16",
+          "approved_date": "2024-09-17 17:04:45",
+          "difficulties": [
+            {
+              "beatmap_id": "4487519",
+              "version": "MILK & Cowboy's Isolation",
+              "difficultyrating": "4.13451",
+              "mode": "2",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4754443",
+              "version": "MILK & Cowboy's Rain",
+              "difficultyrating": "3.72561",
+              "mode": "2",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
         }
       ],
       "guestDifficulties": [],
@@ -31689,7 +31683,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 30
       },
-      "lastUpdated": "2026-12-11T17:54:49.130Z"
+      "lastUpdated": "2026-12-25T08:49:40.470Z"
     },
     {
       "user_id": "4537",
@@ -33264,7 +33258,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 29
       },
-      "lastUpdated": "2026-12-11T17:54:49.130Z"
+      "lastUpdated": "2026-12-25T08:49:40.470Z"
     },
     {
       "user_id": "3442339",
@@ -34625,7 +34619,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 25
       },
-      "lastUpdated": "2026-12-11T17:54:49.130Z"
+      "lastUpdated": "2026-12-25T08:49:40.470Z"
     },
     {
       "user_id": "805629",
@@ -35764,7 +35758,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 21
       },
-      "lastUpdated": "2026-12-11T17:54:49.130Z"
+      "lastUpdated": "2026-12-25T08:49:40.470Z"
     },
     {
       "user_id": "1703474",
@@ -36536,20 +36530,64 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 14
       },
-      "lastUpdated": "2026-12-11T17:54:49.130Z"
+      "lastUpdated": "2026-12-25T08:49:40.470Z"
     },
     {
       "user_id": "25396679",
       "username": "reisen91937",
       "aliases": [],
       "country": "MX",
-      "rankedBeatmaps": 12,
-      "rankedBeatmapsets": 11,
-      "ownBeatmapsets": 11,
+      "rankedBeatmaps": 13,
+      "rankedBeatmapsets": 12,
+      "ownBeatmapsets": 12,
       "guestBeatmapsets": 0,
       "totalGuestDiffs": 0,
       "ownDifficulties": 12,
       "beatmaps": [
+        {
+          "beatmapset_id": "2662928",
+          "beatmap_id": "6032598",
+          "approved": "1",
+          "total_length": "469",
+          "hit_length": "446",
+          "version": "Shinbatsu no Kage",
+          "file_md5": "7272b8157e954beff132f234efc1d0c8",
+          "diff_size": "5",
+          "diff_overall": "8.5",
+          "diff_approach": "5",
+          "diff_drain": "3.5",
+          "mode": "1",
+          "count_normal": "5002",
+          "count_slider": "0",
+          "count_spinner": "6",
+          "submit_date": "2026-12-01 06:13:15",
+          "approved_date": "2026-12-20 00:03:16",
+          "last_update": "2026-12-13 02:44:49",
+          "artist": "Imperial Circus Dead Decadence",
+          "artist_unicode": "Imperial Circus Dead Decadence",
+          "title": "Yuuaku no Inori - Anima immortalis est. -",
+          "title_unicode": "黝堊の祈り - Anima immortalis est. -",
+          "creator": "reisen91937",
+          "creator_id": "25396679",
+          "bpm": "270",
+          "source": "osu! World Cup 2025",
+          "tags": "aaron91937 mappers' guild mpg mg icdd owc2025 grand finals tiebreaker gf tb original featured artist fa japanese latin jmetal j metal j-metal melodic symphonic black death metal deathcore melodeath rib:y(uhki) rib:yuhki rib yuhki リブユウキ kim hull akira natsuki 奈槻 晃 hisayuki motoishi 本石久幸 iyoda kohei tome shuhei kamada 鎌田修平 jens bogren 天聲 tensei mohca zeth [zeth] z419",
+          "genre_id": "11",
+          "language_id": "3",
+          "favourite_count": "26",
+          "rating": "0",
+          "storyboard": "0",
+          "video": "0",
+          "download_unavailable": "0",
+          "audio_unavailable": "0",
+          "playcount": "537",
+          "passcount": "32",
+          "packs": null,
+          "max_combo": "5002",
+          "diff_aim": null,
+          "diff_speed": null,
+          "difficultyrating": "9.08154"
+        },
         {
           "beatmapset_id": "2483354",
           "beatmap_id": "5449441",
@@ -37081,16 +37119,152 @@
       ],
       "beatmapsets": [
         {
-          "beatmapset_id": "2275573",
-          "title": "On the Edge of Paradise",
-          "artist": "ArmpitMaiden",
+          "beatmapset_id": "2483354",
+          "title": "Create to Destroy",
+          "artist": "Holmgang Ov Gensokyo",
           "creator": "reisen91937",
-          "approved_date": "2026-01-13 22:43:44",
+          "approved_date": "2026-12-06 06:05:28",
           "difficulties": [
             {
-              "beatmap_id": "4849307",
+              "beatmap_id": "5449441",
+              "version": "End of the World",
+              "difficultyrating": "7.76658",
+              "mode": "1",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2584229",
+          "title": "Fighting For Freedom Again",
+          "artist": "ryu5150",
+          "creator": "reisen91937",
+          "approved_date": "2026-11-18 14:07:34",
+          "difficulties": [
+            {
+              "beatmap_id": "5763142",
+              "version": "Revolution",
+              "difficultyrating": "6.57289",
+              "mode": "1",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2308818",
+          "title": "Apocalypse teller",
+          "artist": "Noah",
+          "creator": "reisen91937",
+          "approved_date": "2026-09-02 05:43:38",
+          "difficulties": [
+            {
+              "beatmap_id": "4938901",
+              "version": "Prophet of the End",
+              "difficultyrating": "7.15496",
+              "mode": "1",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2586381",
+          "title": "Extend Ash",
+          "artist": "ryu5150",
+          "creator": "reisen91937",
+          "approved_date": "2026-08-27 16:21:10",
+          "difficulties": [
+            {
+              "beatmap_id": "5769023",
+              "version": "aaron & 1208's Phoenix Rebirth",
+              "difficultyrating": "6.46348",
+              "mode": "1",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2415871",
+          "title": "My spirit lives on",
+          "artist": "ryu5150",
+          "creator": "reisen91937",
+          "approved_date": "2026-07-27 07:44:41",
+          "difficulties": [
+            {
+              "beatmap_id": "5250867",
               "version": "Tatsujin",
-              "difficultyrating": "6.79389",
+              "difficultyrating": "7.23125",
+              "mode": "1",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2564142",
+          "title": "Shinkou wa Hakanaki Ningen no Tame ni ~ Jehovah's YaHVeH",
+          "artist": "Demetori",
+          "creator": "reisen91937",
+          "approved_date": "2026-07-16 04:02:54",
+          "difficulties": [
+            {
+              "beatmap_id": "5701660",
+              "version": "Lost Faith",
+              "difficultyrating": "6.95695",
+              "mode": "1",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2559071",
+          "title": "Mighty Red",
+          "artist": "ryu5150",
+          "creator": "reisen91937",
+          "approved_date": "2026-06-27 17:23:57",
+          "difficulties": [
+            {
+              "beatmap_id": "5686416",
+              "version": "Scarlet Fury",
+              "difficultyrating": "6.53757",
+              "mode": "1",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2539285",
+          "title": "Mela Mela Senorita",
+          "artist": "Broken By The Scream",
+          "creator": "reisen91937",
+          "approved_date": "2026-05-31 00:43:49",
+          "difficulties": [
+            {
+              "beatmap_id": "5620065",
+              "version": "Tatsujin",
+              "difficultyrating": "6.97885",
+              "mode": "1",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2472186",
+          "title": "Battle Warrior!!",
+          "artist": "ryu5150",
+          "creator": "reisen91937",
+          "approved_date": "2026-05-31 00:42:16",
+          "difficulties": [
+            {
+              "beatmap_id": "5416611",
+              "version": "aaron & bernard's Fantasy Seal",
+              "difficultyrating": "7.25912",
               "mode": "1",
               "isGuestDiff": false
             }
@@ -37122,33 +37296,16 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "2472186",
-          "title": "Battle Warrior!!",
-          "artist": "ryu5150",
+          "beatmapset_id": "2275573",
+          "title": "On the Edge of Paradise",
+          "artist": "ArmpitMaiden",
           "creator": "reisen91937",
-          "approved_date": "2026-05-31 00:42:16",
+          "approved_date": "2026-01-13 22:43:44",
           "difficulties": [
             {
-              "beatmap_id": "5416611",
-              "version": "aaron & bernard's Fantasy Seal",
-              "difficultyrating": "7.25912",
-              "mode": "1",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2539285",
-          "title": "Mela Mela Senorita",
-          "artist": "Broken By The Scream",
-          "creator": "reisen91937",
-          "approved_date": "2026-05-31 00:43:49",
-          "difficulties": [
-            {
-              "beatmap_id": "5620065",
+              "beatmap_id": "4849307",
               "version": "Tatsujin",
-              "difficultyrating": "6.97885",
+              "difficultyrating": "6.79389",
               "mode": "1",
               "isGuestDiff": false
             }
@@ -37156,143 +37313,33 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "2559071",
-          "title": "Mighty Red",
-          "artist": "ryu5150",
+          "beatmapset_id": "2662928",
+          "title": "Yuuaku no Inori - Anima immortalis est. -",
+          "artist": "Imperial Circus Dead Decadence",
           "creator": "reisen91937",
-          "approved_date": "2026-06-27 17:23:57",
+          "approved_date": "2026-12-20 00:03:16",
           "difficulties": [
             {
-              "beatmap_id": "5686416",
-              "version": "Scarlet Fury",
-              "difficultyrating": "6.53757",
+              "beatmap_id": "6032598",
+              "version": "Shinbatsu no Kage",
+              "difficultyrating": "9.08154",
               "mode": "1",
               "isGuestDiff": false
             }
           ],
           "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2564142",
-          "title": "Shinkou wa Hakanaki Ningen no Tame ni ~ Jehovah's YaHVeH",
-          "artist": "Demetori",
-          "creator": "reisen91937",
-          "approved_date": "2026-07-16 04:02:54",
-          "difficulties": [
-            {
-              "beatmap_id": "5701660",
-              "version": "Lost Faith",
-              "difficultyrating": "6.95695",
-              "mode": "1",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2415871",
-          "title": "My spirit lives on",
-          "artist": "ryu5150",
-          "creator": "reisen91937",
-          "approved_date": "2026-07-27 07:44:41",
-          "difficulties": [
-            {
-              "beatmap_id": "5250867",
-              "version": "Tatsujin",
-              "difficultyrating": "7.23125",
-              "mode": "1",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2586381",
-          "title": "Extend Ash",
-          "artist": "ryu5150",
-          "creator": "reisen91937",
-          "approved_date": "2026-08-27 16:21:10",
-          "difficulties": [
-            {
-              "beatmap_id": "5769023",
-              "version": "aaron & 1208's Phoenix Rebirth",
-              "difficultyrating": "6.46348",
-              "mode": "1",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true,
-          "favourite_count": "7",
-          "playcount": "1081"
-        },
-        {
-          "beatmapset_id": "2308818",
-          "title": "Apocalypse teller",
-          "artist": "Noah",
-          "creator": "reisen91937",
-          "approved_date": "2026-09-02 05:43:38",
-          "difficulties": [
-            {
-              "beatmap_id": "4938901",
-              "version": "Prophet of the End",
-              "difficultyrating": "7.15496",
-              "mode": "1",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true,
-          "favourite_count": "13",
-          "playcount": "743"
-        },
-        {
-          "beatmapset_id": "2584229",
-          "title": "Fighting For Freedom Again",
-          "artist": "ryu5150",
-          "creator": "reisen91937",
-          "approved_date": "2026-11-18 14:07:34",
-          "difficulties": [
-            {
-              "beatmap_id": "5763142",
-              "version": "Revolution",
-              "difficultyrating": "6.57289",
-              "mode": "1",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true,
-          "favourite_count": "7",
-          "playcount": "839"
-        },
-        {
-          "beatmapset_id": "2483354",
-          "title": "Create to Destroy",
-          "artist": "Holmgang Ov Gensokyo",
-          "creator": "reisen91937",
-          "approved_date": "2026-12-06 06:05:28",
-          "difficulties": [
-            {
-              "beatmap_id": "5449441",
-              "version": "End of the World",
-              "difficultyrating": "7.76658",
-              "mode": "1",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true,
-          "favourite_count": "7",
-          "playcount": "182"
         }
       ],
       "guestDifficulties": [],
       "stats": {
-        "totalBeatmaps": 12,
-        "totalBeatmapsets": 11,
-        "ownBeatmapsets": 11,
+        "totalBeatmaps": 13,
+        "totalBeatmapsets": 12,
+        "ownBeatmapsets": 12,
         "guestBeatmapsets": 0,
         "totalGuestDiffs": 0,
-        "ownDifficulties": 12
+        "ownDifficulties": 13
       },
-      "lastUpdated": "2026-12-11T17:54:49.130Z"
+      "lastUpdated": "2026-12-25T08:49:40.470Z"
     },
     {
       "user_id": "200304",
@@ -37481,7 +37528,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 3
       },
-      "lastUpdated": "2026-12-11T17:54:49.130Z"
+      "lastUpdated": "2026-12-25T08:49:40.470Z"
     },
     {
       "user_id": "4131820",
@@ -37672,7 +37719,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 3
       },
-      "lastUpdated": "2026-12-11T17:54:49.130Z"
+      "lastUpdated": "2026-12-25T08:49:40.470Z"
     },
     {
       "user_id": "9879",
@@ -37810,7 +37857,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 2
       },
-      "lastUpdated": "2026-12-11T17:54:49.130Z"
+      "lastUpdated": "2026-12-25T08:49:40.470Z"
     }
   ]
 }
