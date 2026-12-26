@@ -5,7 +5,7 @@
     "demonym": "Ecuador",
     "nativeName": "Ecuador"
   },
-  "lastUpdated": "2026-12-12T16:44:31.743Z",
+  "lastUpdated": "2026-12-26T08:26:42.286Z",
   "totalMappers": 6,
   "totalBeatmaps": 212,
   "totalBeatmapsets": 62,
@@ -6397,7 +6397,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 118
       },
-      "lastUpdated": "2026-12-12T16:44:31.743Z"
+      "lastUpdated": "2026-12-26T08:26:42.286Z"
     },
     {
       "user_id": "10022433",
@@ -7780,16 +7780,44 @@
       ],
       "beatmapsets": [
         {
-          "beatmapset_id": "2436356",
-          "title": "new world feat. Isekaijoucho",
-          "artist": "Aiobahn",
-          "creator": "Nyarue",
-          "approved_date": "2026-01-16 06:04:14",
+          "beatmapset_id": "2543053",
+          "title": "Type feat. RIM",
+          "artist": "Guiano",
+          "creator": "naikoe",
+          "approved_date": "2026-11-25 03:07:07",
           "difficulties": [
             {
-              "beatmap_id": "5312069",
-              "version": "Nemophila",
-              "difficultyrating": "5.27108",
+              "beatmap_id": "5631354",
+              "version": "kaiteiru",
+              "difficultyrating": "6.24932",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5633421",
+              "version": "Ldnz's Insane",
+              "difficultyrating": "4.60843",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5677987",
+              "version": "OverlapHaters' Expert",
+              "difficultyrating": "5.77959",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5677988",
+              "version": "TheShadow's Normal",
+              "difficultyrating": "2.69234",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5762302",
+              "version": "Jekuru's Hard",
+              "difficultyrating": "3.67784",
               "mode": "0",
               "isGuestDiff": false
             }
@@ -7797,47 +7825,16 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "2507273",
-          "title": "Mermaid",
-          "artist": "KAIKA",
-          "creator": "Nyarue",
-          "approved_date": "2026-03-13 09:24:13",
-          "difficulties": [
-            {
-              "beatmap_id": "5521801",
-              "version": "Blurred by Your Waves",
-              "difficultyrating": "3.91622",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2468804",
-          "title": "Carpe Diem",
+          "beatmapset_id": "2422978",
+          "title": "Positive Substitution",
           "artist": "KAF",
-          "creator": "Nyarue",
-          "approved_date": "2026-06-27 09:23:25",
+          "creator": "naikoe",
+          "approved_date": "2026-11-15 23:03:00",
           "difficulties": [
             {
-              "beatmap_id": "5406261",
-              "version": "Live On",
-              "difficultyrating": "5.69843",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5470200",
-              "version": "OverlapHaters' Hard",
-              "difficultyrating": "3.84922",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5470201",
-              "version": "Isekaijoucho's Insane",
-              "difficultyrating": "4.55127",
+              "beatmap_id": "5272549",
+              "version": "Delusion",
+              "difficultyrating": "6.61979",
               "mode": "0",
               "isGuestDiff": false
             }
@@ -7845,23 +7842,44 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "2490320",
-          "title": "Candy Guerrilla",
-          "artist": "RIM & KAF",
-          "creator": "Nyarue",
-          "approved_date": "2026-07-06 01:28:16",
+          "beatmapset_id": "2554294",
+          "title": "Error Song",
+          "artist": "KAF",
+          "creator": "naikoe",
+          "approved_date": "2026-10-18 19:22:26",
           "difficulties": [
             {
-              "beatmap_id": "5470189",
-              "version": "Sugar High",
-              "difficultyrating": "5.49399",
+              "beatmap_id": "5671522",
+              "version": "Unknown",
+              "difficultyrating": "6.77642",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5474483",
-              "version": "Insane",
-              "difficultyrating": "4.80426",
+              "beatmap_id": "5682014",
+              "version": "Epic's Normal",
+              "difficultyrating": "2.48095",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5692170",
+              "version": "Jekuru's Expert",
+              "difficultyrating": "5.83573",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5757508",
+              "version": "Hard",
+              "difficultyrating": "3.75105",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5757509",
+              "version": "Milles' Insane",
+              "difficultyrating": "4.99717",
               "mode": "0",
               "isGuestDiff": false
             }
@@ -7869,23 +7887,61 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "1283876",
-          "title": "Attack with FULL FORCE",
-          "artist": "RAMM ni Haiyoru Nyaruko-san",
-          "creator": "Nyarue",
-          "approved_date": "2026-08-03 16:05:25",
+          "beatmapset_id": "2611462",
+          "title": "Replaceable Goodbye",
+          "artist": "KAF",
+          "creator": "naikoe",
+          "approved_date": "2026-10-03 21:44:08",
           "difficulties": [
             {
-              "beatmap_id": "5583045",
-              "version": "Insane",
-              "difficultyrating": "4.92276",
+              "beatmap_id": "5849278",
+              "version": "Transient",
+              "difficultyrating": "4.06712",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2427043",
+          "title": "Swimmer",
+          "artist": "KAF",
+          "creator": "naikoe",
+          "approved_date": "2026-08-17 06:03:10",
+          "difficulties": [
+            {
+              "beatmap_id": "5283722",
+              "version": "Mirage",
+              "difficultyrating": "5.17725",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5583046",
-              "version": "Straight To You",
-              "difficultyrating": "5.74784",
+              "beatmap_id": "5287037",
+              "version": "Hard",
+              "difficultyrating": "3.2105",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5402652",
+              "version": "TheShadow's Normal",
+              "difficultyrating": "1.61029",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5428442",
+              "version": "OverlapHaters' Insane",
+              "difficultyrating": "4.45576",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5445660",
+              "version": "EruJazz's Advanced",
+              "difficultyrating": "2.15906",
               "mode": "0",
               "isGuestDiff": false
             }
@@ -7938,183 +7994,117 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "2427043",
-          "title": "Swimmer",
-          "artist": "KAF",
-          "creator": "naikoe",
-          "approved_date": "2026-08-17 06:03:10",
+          "beatmapset_id": "1283876",
+          "title": "Attack with FULL FORCE",
+          "artist": "RAMM ni Haiyoru Nyaruko-san",
+          "creator": "Nyarue",
+          "approved_date": "2026-08-03 16:05:25",
           "difficulties": [
             {
-              "beatmap_id": "5283722",
-              "version": "Mirage",
-              "difficultyrating": "5.17725",
+              "beatmap_id": "5583045",
+              "version": "Insane",
+              "difficultyrating": "4.92276",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5287037",
-              "version": "Hard",
-              "difficultyrating": "3.2105",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5402652",
-              "version": "TheShadow's Normal",
-              "difficultyrating": "1.61029",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5428442",
-              "version": "OverlapHaters' Insane",
-              "difficultyrating": "4.45576",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5445660",
-              "version": "EruJazz's Advanced",
-              "difficultyrating": "2.15906",
+              "beatmap_id": "5583046",
+              "version": "Straight To You",
+              "difficultyrating": "5.74784",
               "mode": "0",
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "58",
-          "playcount": "11896"
+          "isOwnMapset": true
         },
         {
-          "beatmapset_id": "2611462",
-          "title": "Replaceable Goodbye",
-          "artist": "KAF",
-          "creator": "naikoe",
-          "approved_date": "2026-10-03 21:44:08",
+          "beatmapset_id": "2490320",
+          "title": "Candy Guerrilla",
+          "artist": "RIM & KAF",
+          "creator": "Nyarue",
+          "approved_date": "2026-07-06 01:28:16",
           "difficulties": [
             {
-              "beatmap_id": "5849278",
-              "version": "Transient",
-              "difficultyrating": "4.06712",
+              "beatmap_id": "5470189",
+              "version": "Sugar High",
+              "difficultyrating": "5.49399",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5474483",
+              "version": "Insane",
+              "difficultyrating": "4.80426",
               "mode": "0",
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "46",
-          "playcount": "4825"
+          "isOwnMapset": true
         },
         {
-          "beatmapset_id": "2554294",
-          "title": "Error Song",
+          "beatmapset_id": "2468804",
+          "title": "Carpe Diem",
           "artist": "KAF",
-          "creator": "naikoe",
-          "approved_date": "2026-10-18 19:22:26",
+          "creator": "Nyarue",
+          "approved_date": "2026-06-27 09:23:25",
           "difficulties": [
             {
-              "beatmap_id": "5671522",
-              "version": "Unknown",
-              "difficultyrating": "6.77642",
+              "beatmap_id": "5406261",
+              "version": "Live On",
+              "difficultyrating": "5.69843",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5682014",
-              "version": "Epic's Normal",
-              "difficultyrating": "2.48095",
+              "beatmap_id": "5470200",
+              "version": "OverlapHaters' Hard",
+              "difficultyrating": "3.84922",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5692170",
-              "version": "Jekuru's Expert",
-              "difficultyrating": "5.83573",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5757508",
-              "version": "Hard",
-              "difficultyrating": "3.75105",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5757509",
-              "version": "Milles' Insane",
-              "difficultyrating": "4.99717",
+              "beatmap_id": "5470201",
+              "version": "Isekaijoucho's Insane",
+              "difficultyrating": "4.55127",
               "mode": "0",
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "135",
-          "playcount": "23351"
+          "isOwnMapset": true
         },
         {
-          "beatmapset_id": "2422978",
-          "title": "Positive Substitution",
-          "artist": "KAF",
-          "creator": "naikoe",
-          "approved_date": "2026-11-15 23:03:00",
+          "beatmapset_id": "2507273",
+          "title": "Mermaid",
+          "artist": "KAIKA",
+          "creator": "Nyarue",
+          "approved_date": "2026-03-13 09:24:13",
           "difficulties": [
             {
-              "beatmap_id": "5272549",
-              "version": "Delusion",
-              "difficultyrating": "6.61979",
+              "beatmap_id": "5521801",
+              "version": "Blurred by Your Waves",
+              "difficultyrating": "3.91622",
               "mode": "0",
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "25",
-          "playcount": "6121"
+          "isOwnMapset": true
         },
         {
-          "beatmapset_id": "2543053",
-          "title": "Type feat. RIM",
-          "artist": "Guiano",
-          "creator": "naikoe",
-          "approved_date": "2026-11-25 03:07:07",
+          "beatmapset_id": "2436356",
+          "title": "new world feat. Isekaijoucho",
+          "artist": "Aiobahn",
+          "creator": "Nyarue",
+          "approved_date": "2026-01-16 06:04:14",
           "difficulties": [
             {
-              "beatmap_id": "5631354",
-              "version": "kaiteiru",
-              "difficultyrating": "6.24932",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5633421",
-              "version": "Ldnz's Insane",
-              "difficultyrating": "4.60843",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5677987",
-              "version": "OverlapHaters' Expert",
-              "difficultyrating": "5.77959",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5677988",
-              "version": "TheShadow's Normal",
-              "difficultyrating": "2.69234",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5762302",
-              "version": "Jekuru's Hard",
-              "difficultyrating": "3.67784",
+              "beatmap_id": "5312069",
+              "version": "Nemophila",
+              "difficultyrating": "5.27108",
               "mode": "0",
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "71",
-          "playcount": "9518"
+          "isOwnMapset": true
         }
       ],
       "guestDifficulties": [],
@@ -8126,7 +8116,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 31
       },
-      "lastUpdated": "2026-12-12T16:44:31.743Z"
+      "lastUpdated": "2026-12-26T08:26:42.286Z"
     },
     {
       "user_id": "39872",
@@ -9721,7 +9711,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 29
       },
-      "lastUpdated": "2026-12-12T16:44:31.743Z"
+      "lastUpdated": "2026-12-26T08:26:42.286Z"
     },
     {
       "user_id": "3442319",
@@ -11082,7 +11072,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 25
       },
-      "lastUpdated": "2026-12-12T16:44:31.743Z"
+      "lastUpdated": "2026-12-26T08:26:42.286Z"
     },
     {
       "user_id": "2317431",
@@ -11424,7 +11414,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 6
       },
-      "lastUpdated": "2026-12-12T16:44:31.743Z"
+      "lastUpdated": "2026-12-26T08:26:42.286Z"
     },
     {
       "user_id": "61466",
@@ -11613,7 +11603,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 3
       },
-      "lastUpdated": "2026-12-12T16:44:31.743Z"
+      "lastUpdated": "2026-12-26T08:26:42.286Z"
     }
   ]
 }
