@@ -36574,13 +36574,13 @@
           "tags": "aaron91937 mappers' guild mpg mg icdd owc2025 grand finals tiebreaker gf tb original featured artist fa japanese latin jmetal j metal j-metal melodic symphonic black death metal deathcore melodeath rib:y(uhki) rib:yuhki rib yuhki リブユウキ kim hull akira natsuki 奈槻 晃 hisayuki motoishi 本石久幸 iyoda kohei tome shuhei kamada 鎌田修平 jens bogren 天聲 tensei mohca zeth [zeth] z419",
           "genre_id": "11",
           "language_id": "3",
-          "favourite_count": "26",
+          "favourite_count": "28",
           "rating": "0",
           "storyboard": "0",
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "537",
+          "playcount": "605",
           "passcount": "32",
           "packs": null,
           "max_combo": "5002",
@@ -36624,7 +36624,7 @@
           "video": "0",
           "download_unavailable": "0",
           "audio_unavailable": "0",
-          "playcount": "182",
+          "playcount": "262",
           "passcount": "24",
           "packs": null,
           "max_combo": "5412",
@@ -37133,7 +37133,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "7",
+          "playcount": "262"
         },
         {
           "beatmapset_id": "2584229",
@@ -37327,7 +37329,9 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true
+          "isOwnMapset": true,
+          "favourite_count": "28",
+          "playcount": "605"
         }
       ],
       "guestDifficulties": [],
