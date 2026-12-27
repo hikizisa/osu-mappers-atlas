@@ -5,7 +5,7 @@
     "demonym": "Uruguay",
     "nativeName": "Uruguay"
   },
-  "lastUpdated": "2026-12-13T15:47:11.036Z",
+  "lastUpdated": "2026-12-27T08:32:13.784Z",
   "totalMappers": 7,
   "totalBeatmaps": 353,
   "totalBeatmapsets": 92,
@@ -8550,7 +8550,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 159
       },
-      "lastUpdated": "2026-12-13T15:47:11.036Z"
+      "lastUpdated": "2026-12-27T08:32:13.784Z"
     },
     {
       "user_id": "287468",
@@ -12937,7 +12937,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 81
       },
-      "lastUpdated": "2026-12-13T15:47:11.036Z"
+      "lastUpdated": "2026-12-27T08:32:13.784Z"
     },
     {
       "user_id": "408088",
@@ -15523,7 +15523,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 48
       },
-      "lastUpdated": "2026-12-13T15:47:11.036Z"
+      "lastUpdated": "2026-12-27T08:32:13.784Z"
     },
     {
       "user_id": "346677",
@@ -16894,7 +16894,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 25
       },
-      "lastUpdated": "2026-12-13T15:47:11.036Z"
+      "lastUpdated": "2026-12-27T08:32:13.784Z"
     },
     {
       "user_id": "16845442",
@@ -18011,6 +18011,154 @@
       ],
       "beatmapsets": [
         {
+          "beatmapset_id": "2422356",
+          "title": "game over.",
+          "artist": "goreshit",
+          "creator": "Lucho",
+          "approved_date": "2026-11-22 00:44:59",
+          "difficulties": [
+            {
+              "beatmap_id": "5270707",
+              "version": "no further.",
+              "difficultyrating": "4.73556",
+              "mode": "3",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2594468",
+          "title": "Lonely People (Raise Spirit Remix)",
+          "artist": "orla gartland",
+          "creator": "Lucho",
+          "approved_date": "2026-10-12 01:25:32",
+          "difficulties": [
+            {
+              "beatmap_id": "5794437",
+              "version": "The Bravery",
+              "difficultyrating": "5.4422",
+              "mode": "1",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2474689",
+          "title": "Dancing with your eyes closed",
+          "artist": "Jane Remover",
+          "creator": "Lucho",
+          "approved_date": "2026-08-01 09:04:59",
+          "difficulties": [
+            {
+              "beatmap_id": "5424522",
+              "version": "Ecstasy",
+              "difficultyrating": "7.166",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5461721",
+              "version": "Arcyol's Inner Oni",
+              "difficultyrating": "6.065",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5569843",
+              "version": "chairless' Oni",
+              "difficultyrating": "3.74385",
+              "mode": "1",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2350355",
+          "title": "Shinkokyuu",
+          "artist": "hitorie",
+          "creator": "Lucho",
+          "approved_date": "2026-06-01 09:46:26",
+          "difficulties": [
+            {
+              "beatmap_id": "5057431",
+              "version": "pressure spike",
+              "difficultyrating": "7.60548",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5060025",
+              "version": "oni",
+              "difficultyrating": "5.37051",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5061395",
+              "version": "futsuu",
+              "difficultyrating": "3.01792",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5064148",
+              "version": "air's kantan",
+              "difficultyrating": "1.78687",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5100455",
+              "version": "2199's inner oni",
+              "difficultyrating": "6.18999",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5239648",
+              "version": "[-E S I A-]'s muzukashii",
+              "difficultyrating": "4.05379",
+              "mode": "1",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2379786",
+          "title": "We float together",
+          "artist": "Gingerbee",
+          "creator": "Lucho",
+          "approved_date": "2025-08-18 03:41:58",
+          "difficulties": [
+            {
+              "beatmap_id": "5142839",
+              "version": "Take me away",
+              "difficultyrating": "6.30059",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5172150",
+              "version": "Oni",
+              "difficultyrating": "5.09057",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5172884",
+              "version": "T w i g's Muzukashii",
+              "difficultyrating": "3.89707",
+              "mode": "1",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
           "beatmapset_id": "2305457",
           "title": "General Tso What?",
           "artist": "JANK",
@@ -18096,158 +18244,6 @@
             }
           ],
           "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2379786",
-          "title": "We float together",
-          "artist": "Gingerbee",
-          "creator": "Lucho",
-          "approved_date": "2025-08-18 03:41:58",
-          "difficulties": [
-            {
-              "beatmap_id": "5142839",
-              "version": "Take me away",
-              "difficultyrating": "6.30059",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5172150",
-              "version": "Oni",
-              "difficultyrating": "5.09057",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5172884",
-              "version": "T w i g's Muzukashii",
-              "difficultyrating": "3.89707",
-              "mode": "1",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2350355",
-          "title": "Shinkokyuu",
-          "artist": "hitorie",
-          "creator": "Lucho",
-          "approved_date": "2026-06-01 09:46:26",
-          "difficulties": [
-            {
-              "beatmap_id": "5057431",
-              "version": "pressure spike",
-              "difficultyrating": "7.60548",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5060025",
-              "version": "oni",
-              "difficultyrating": "5.37051",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5061395",
-              "version": "futsuu",
-              "difficultyrating": "3.01792",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5064148",
-              "version": "air's kantan",
-              "difficultyrating": "1.78687",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5100455",
-              "version": "2199's inner oni",
-              "difficultyrating": "6.18999",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5239648",
-              "version": "[-E S I A-]'s muzukashii",
-              "difficultyrating": "4.05379",
-              "mode": "1",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2474689",
-          "title": "Dancing with your eyes closed",
-          "artist": "Jane Remover",
-          "creator": "Lucho",
-          "approved_date": "2026-08-01 09:04:59",
-          "difficulties": [
-            {
-              "beatmap_id": "5424522",
-              "version": "Ecstasy",
-              "difficultyrating": "7.166",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5461721",
-              "version": "Arcyol's Inner Oni",
-              "difficultyrating": "6.065",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5569843",
-              "version": "chairless' Oni",
-              "difficultyrating": "3.74385",
-              "mode": "1",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2594468",
-          "title": "Lonely People (Raise Spirit Remix)",
-          "artist": "orla gartland",
-          "creator": "Lucho",
-          "approved_date": "2026-10-12 01:25:32",
-          "difficulties": [
-            {
-              "beatmap_id": "5794437",
-              "version": "The Bravery",
-              "difficultyrating": "5.4422",
-              "mode": "1",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true,
-          "favourite_count": "5",
-          "playcount": "159"
-        },
-        {
-          "beatmapset_id": "2422356",
-          "title": "game over.",
-          "artist": "goreshit",
-          "creator": "Lucho",
-          "approved_date": "2026-11-22 00:44:59",
-          "difficulties": [
-            {
-              "beatmap_id": "5270707",
-              "version": "no further.",
-              "difficultyrating": "4.73556",
-              "mode": "3",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true,
-          "favourite_count": "57",
-          "playcount": "3727"
         }
       ],
       "guestDifficulties": [],
@@ -18259,7 +18255,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 25
       },
-      "lastUpdated": "2026-12-13T15:47:11.036Z"
+      "lastUpdated": "2026-12-27T08:32:13.784Z"
     },
     {
       "user_id": "45513",
@@ -18990,7 +18986,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 13
       },
-      "lastUpdated": "2026-12-13T15:47:11.036Z"
+      "lastUpdated": "2026-12-27T08:32:13.784Z"
     },
     {
       "user_id": "58710",
@@ -19128,7 +19124,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 2
       },
-      "lastUpdated": "2026-12-13T15:47:11.036Z"
+      "lastUpdated": "2026-12-27T08:32:13.784Z"
     }
   ]
 }
