@@ -1,6 +1,6 @@
 {
   "defaultCountry": "KR",
-  "generatedAt": "2026-12-27T08:32:17.360Z",
+  "generatedAt": "2026-12-28T09:35:21.828Z",
   "source": "https://osu.ppy.sh/rankings/osu/country",
   "countries": [
     {
@@ -675,8 +675,8 @@
       "demonym": "Finland",
       "nativeName": "Finland",
       "hasData": true,
-      "mapperCount": 23,
-      "lastUpdated": "2026-12-14T17:06:08.820Z"
+      "mapperCount": 24,
+      "lastUpdated": "2026-12-28T09:35:05.266Z"
     },
     {
       "code": "FR",
@@ -1360,7 +1360,7 @@
       "nativeName": "New Zealand",
       "hasData": true,
       "mapperCount": 8,
-      "lastUpdated": "2026-12-14T17:06:18.431Z"
+      "lastUpdated": "2026-12-28T09:35:14.074Z"
     },
     {
       "code": "NI",
@@ -2062,7 +2062,7 @@
       "nativeName": "Venezuela",
       "hasData": true,
       "mapperCount": 9,
-      "lastUpdated": "2026-12-14T17:06:21.871Z"
+      "lastUpdated": "2026-12-28T09:35:16.989Z"
     },
     {
       "code": "VN",

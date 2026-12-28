@@ -5,11 +5,11 @@
     "demonym": "Venezuela",
     "nativeName": "Venezuela"
   },
-  "lastUpdated": "2026-12-14T17:06:21.871Z",
+  "lastUpdated": "2026-12-28T09:35:16.989Z",
   "totalMappers": 9,
-  "totalBeatmaps": 331,
-  "totalBeatmapsets": 85,
-  "totalOwnBeatmapsets": 85,
+  "totalBeatmaps": 334,
+  "totalBeatmapsets": 87,
+  "totalOwnBeatmapsets": 87,
   "totalGuestBeatmapsets": 0,
   "totalGuestDiffs": 0,
   "totalOwnDifficulties": 331,
@@ -4668,7 +4668,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 87
       },
-      "lastUpdated": "2026-12-14T17:06:21.871Z"
+      "lastUpdated": "2026-12-28T09:35:16.989Z"
     },
     {
       "user_id": "131918",
@@ -8753,7 +8753,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 76
       },
-      "lastUpdated": "2026-12-14T17:06:21.871Z"
+      "lastUpdated": "2026-12-28T09:35:16.989Z"
     },
     {
       "user_id": "6492475",
@@ -8763,13 +8763,145 @@
         "thx for carry"
       ],
       "country": "VE",
-      "rankedBeatmaps": 58,
-      "rankedBeatmapsets": 29,
-      "ownBeatmapsets": 29,
+      "rankedBeatmaps": 61,
+      "rankedBeatmapsets": 31,
+      "ownBeatmapsets": 31,
       "guestBeatmapsets": 0,
       "totalGuestDiffs": 0,
       "ownDifficulties": 58,
       "beatmaps": [
+        {
+          "beatmapset_id": "2498920",
+          "beatmap_id": "5495657",
+          "approved": "1",
+          "total_length": "222",
+          "hit_length": "219",
+          "version": "Infinite Radiance",
+          "file_md5": "63e8b0e210bf9d257f5bc350df170c3d",
+          "diff_size": "4",
+          "diff_overall": "9.4",
+          "diff_approach": "9.4",
+          "diff_drain": "5",
+          "mode": "2",
+          "count_normal": "807",
+          "count_slider": "635",
+          "count_spinner": "5",
+          "submit_date": "2026-01-27 00:03:26",
+          "approved_date": "2026-12-28 03:22:35",
+          "last_update": "2026-12-20 21:12:56",
+          "artist": "XADA feat. Mariela Riona",
+          "artist_unicode": "XADA feat. Mariela Riona",
+          "title": "Aeternitas Lucida",
+          "title_unicode": "Aeternitas Lucida",
+          "creator": "Mrbinking",
+          "creator_id": "6492475",
+          "bpm": "252.5",
+          "source": "osu!catch 3 Digit World Cup 2025",
+          "tags": "osu osu! original speedcore drumstep brostep uptempo extratone hypercore frenchcore rawstyle hardstyle psytrance melodic hardcore dubstep edm electronic english instrumental female vocalist vocals vtuber virtual youtuber 3cwc mixed mod 1 mixedmod1 mx1 grand finals grandfinals gf tfc thx for carry jack frost stay ugly quix",
+          "genre_id": "10",
+          "language_id": "5",
+          "favourite_count": "2",
+          "rating": "0",
+          "storyboard": "0",
+          "video": "0",
+          "download_unavailable": "0",
+          "audio_unavailable": "0",
+          "playcount": "72",
+          "passcount": "7",
+          "packs": null,
+          "max_combo": "2238",
+          "diff_aim": "7.22571",
+          "diff_speed": null,
+          "difficultyrating": "7.22571"
+        },
+        {
+          "beatmapset_id": "2498920",
+          "beatmap_id": "5783177",
+          "approved": "1",
+          "total_length": "222",
+          "hit_length": "218",
+          "version": "Quix's Fading Radiance",
+          "file_md5": "3de8432e1b3b377ceffcba9eae01cfd3",
+          "diff_size": "3.8",
+          "diff_overall": "9.5",
+          "diff_approach": "9.5",
+          "diff_drain": "3",
+          "mode": "2",
+          "count_normal": "746",
+          "count_slider": "577",
+          "count_spinner": "21",
+          "submit_date": "2026-01-27 00:03:26",
+          "approved_date": "2026-12-28 03:22:35",
+          "last_update": "2026-12-20 21:12:56",
+          "artist": "XADA feat. Mariela Riona",
+          "artist_unicode": "XADA feat. Mariela Riona",
+          "title": "Aeternitas Lucida",
+          "title_unicode": "Aeternitas Lucida",
+          "creator": "Mrbinking",
+          "creator_id": "6492475",
+          "bpm": "252.5",
+          "source": "osu!catch 3 Digit World Cup 2025",
+          "tags": "osu osu! original speedcore drumstep brostep uptempo extratone hypercore frenchcore rawstyle hardstyle psytrance melodic hardcore dubstep edm electronic english instrumental female vocalist vocals vtuber virtual youtuber 3cwc mixed mod 1 mixedmod1 mx1 grand finals grandfinals gf tfc thx for carry jack frost stay ugly quix",
+          "genre_id": "10",
+          "language_id": "5",
+          "favourite_count": "2",
+          "rating": "0",
+          "storyboard": "0",
+          "video": "0",
+          "download_unavailable": "0",
+          "audio_unavailable": "0",
+          "playcount": "53",
+          "passcount": "20",
+          "packs": null,
+          "max_combo": "2037",
+          "diff_aim": "6.73847",
+          "diff_speed": null,
+          "difficultyrating": "6.73847"
+        },
+        {
+          "beatmapset_id": "2651617",
+          "beatmap_id": "5994312",
+          "approved": "1",
+          "total_length": "238",
+          "hit_length": "229",
+          "version": "Heartbeat",
+          "file_md5": "0324ec33f2cf8bc62c01265886f88f01",
+          "diff_size": "4.5",
+          "diff_overall": "9",
+          "diff_approach": "9",
+          "diff_drain": "5",
+          "mode": "2",
+          "count_normal": "563",
+          "count_slider": "359",
+          "count_spinner": "3",
+          "submit_date": "2026-11-10 05:36:02",
+          "approved_date": "2026-12-16 17:23:38",
+          "last_update": "2026-12-10 04:14:15",
+          "artist": "Michael Jackson",
+          "artist_unicode": "Michael Jackson",
+          "title": "Smooth Criminal (2012 Remaster)",
+          "title_unicode": "Smooth Criminal (2012 Remaster)",
+          "creator": "Mrbinking",
+          "creator_id": "6492475",
+          "bpm": "118.22",
+          "source": "",
+          "tags": "anti-gravity lean bad25 25th anniversary mj dance synthpop pop english r&b rhythm and blues jack frost stay ugly tfc thx for carry",
+          "genre_id": "5",
+          "language_id": "2",
+          "favourite_count": "37",
+          "rating": "9.8",
+          "storyboard": "0",
+          "video": "0",
+          "download_unavailable": "0",
+          "audio_unavailable": "0",
+          "playcount": "798",
+          "passcount": "103",
+          "packs": null,
+          "max_combo": "1297",
+          "diff_aim": "5.99056",
+          "diff_speed": null,
+          "difficultyrating": "5.99056"
+        },
         {
           "beatmapset_id": "2573473",
           "beatmap_id": "5729598",
@@ -11325,47 +11457,16 @@
       ],
       "beatmapsets": [
         {
-          "beatmapset_id": "1573417",
-          "title": "Last Remote",
-          "artist": "R3 Music Box",
-          "creator": "thx for carry",
-          "approved_date": "2021-10-25 11:43:27",
-          "difficulties": [
-            {
-              "beatmap_id": "3212650",
-              "version": "Unconsciousness",
-              "difficultyrating": "2.3108",
-              "mode": "2",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "3214912",
-              "version": "Cup",
-              "difficultyrating": "1.26592",
-              "mode": "2",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "3236240",
-              "version": "Stardust Prism's Salad",
-              "difficultyrating": "1.88412",
-              "mode": "2",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "1504187",
-          "title": "La Mama de la Mama",
-          "artist": "El Alfa \"El Jefe\" x CJ x El Cherry Scom",
+          "beatmapset_id": "2573473",
+          "title": "Radium",
+          "artist": "Sydosys",
           "creator": "Mrbinking",
-          "approved_date": "2022-03-02 10:07:38",
+          "approved_date": "2026-12-01 02:22:04",
           "difficulties": [
             {
-              "beatmap_id": "3081605",
-              "version": "LA MAMA DE LAS MAMA",
-              "difficultyrating": "8.24886",
+              "beatmap_id": "5729598",
+              "version": "Molecular Breakdown",
+              "difficultyrating": "7.65626",
               "mode": "2",
               "isGuestDiff": false
             }
@@ -11373,44 +11474,146 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "2108845",
-          "title": "Wake Up",
-          "artist": "you",
-          "creator": "thx for carry",
-          "approved_date": "2024-01-18 19:24:47",
+          "beatmapset_id": "2530999",
+          "title": "do i smile?",
+          "artist": "t+pazolite",
+          "creator": "Mrbinking",
+          "approved_date": "2026-07-22 09:03:44",
           "difficulties": [
             {
-              "beatmap_id": "4426281",
+              "beatmap_id": "5594482",
+              "version": "am i crazy?",
+              "difficultyrating": "7.84022",
+              "mode": "2",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2423811",
+          "title": "Last Exit to Brooklyn (Radio Edit)",
+          "artist": "Modern Talking",
+          "creator": "Jack Frost",
+          "approved_date": "2026-02-25 08:22:03",
+          "difficulties": [
+            {
+              "beatmap_id": "5274728",
+              "version": "The Last Night... Just for You and Me.",
+              "difficultyrating": "4.19387",
+              "mode": "2",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2498532",
+          "title": "Self Control",
+          "artist": "Laura Branigan",
+          "creator": "Jack Frost",
+          "approved_date": "2026-02-10 14:24:58",
+          "difficulties": [
+            {
+              "beatmap_id": "5494336",
+              "version": "Temptation",
+              "difficultyrating": "4.44251",
+              "mode": "2",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2490142",
+          "title": "Nastrond",
+          "artist": "Helblinde",
+          "creator": "Jack Frost",
+          "approved_date": "2026-02-08 11:45:17",
+          "difficulties": [
+            {
+              "beatmap_id": "5469729",
+              "version": "Shore of Laments",
+              "difficultyrating": "8.28378",
+              "mode": "2",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2371900",
+          "title": "Papirupupepoppa",
+          "artist": "love solfege",
+          "creator": "Jack Frost",
+          "approved_date": "2026-02-01 18:03:34",
+          "difficulties": [
+            {
+              "beatmap_id": "5119707",
+              "version": "happy day <3",
+              "difficultyrating": "3.94913",
+              "mode": "2",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2403203",
+          "title": "The Prince of the World",
+          "artist": "Heavenly",
+          "creator": "Jack Frost",
+          "approved_date": "2026-01-26 17:02:57",
+          "difficulties": [
+            {
+              "beatmap_id": "5212121",
+              "version": "Loneliness",
+              "difficultyrating": "7.21706",
+              "mode": "2",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2476882",
+          "title": "Boom Clap (kyoto Remix) (Sped Up & Cut Ver.)",
+          "artist": "Charli XCX",
+          "creator": "Jack Frost",
+          "approved_date": "2026-01-21 00:07:07",
+          "difficulties": [
+            {
+              "beatmap_id": "5430996",
               "version": "cup",
-              "difficultyrating": "1.53836",
+              "difficultyrating": "1.61201",
               "mode": "2",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "4426282",
-              "version": "gm",
-              "difficultyrating": "5.16462",
+              "beatmap_id": "5430997",
+              "version": "salad",
+              "difficultyrating": "2.18051",
               "mode": "2",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "4426283",
+              "beatmap_id": "5431239",
               "version": "platter",
-              "difficultyrating": "3.01158",
+              "difficultyrating": "3.1917",
               "mode": "2",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "4426284",
+              "beatmap_id": "5431240",
               "version": "rain",
-              "difficultyrating": "3.97409",
+              "difficultyrating": "4.07994",
               "mode": "2",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "4426963",
-              "version": "Stardust Prism's salad",
-              "difficultyrating": "1.99043",
+              "beatmap_id": "5432514",
+              "version": "sadu's overdose",
+              "difficultyrating": "5.32473",
               "mode": "2",
               "isGuestDiff": false
             }
@@ -11418,16 +11621,16 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "2119590",
-          "title": "Tu madre es una cabra",
-          "artist": "Mago de Oz, La Pegatina",
-          "creator": "Mrbinking",
-          "approved_date": "2024-03-13 02:02:10",
+          "beatmapset_id": "2362581",
+          "title": "MOTHER FUCXXXXXer",
+          "artist": "Team Grimoire",
+          "creator": "Jack Frost",
+          "approved_date": "2026-01-09 13:05:26",
           "difficulties": [
             {
-              "beatmap_id": "4472270",
-              "version": "GOAT",
-              "difficultyrating": "6.01318",
+              "beatmap_id": "5461414",
+              "version": "FUCXXXXX YOURSElf",
+              "difficultyrating": "8.11229",
               "mode": "2",
               "isGuestDiff": false
             }
@@ -11435,16 +11638,16 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "2146986",
-          "title": "I'm Not Crazy",
-          "artist": "Ata",
-          "creator": "Mrbinking",
-          "approved_date": "2024-03-24 05:45:35",
+          "beatmapset_id": "2473869",
+          "title": "Save Your Tears",
+          "artist": "The Weeknd",
+          "creator": "Jack Frost",
+          "approved_date": "2025-12-15 21:01:18",
           "difficulties": [
             {
-              "beatmap_id": "4533146",
-              "version": "tfc & rinkiha's Lunatic Network",
-              "difficultyrating": "7.90088",
+              "beatmap_id": "5422348",
+              "version": "Too Late",
+              "difficultyrating": "4.0424",
               "mode": "2",
               "isGuestDiff": false
             }
@@ -11452,44 +11655,61 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "2192804",
-          "title": "Dr. Fondoom",
-          "artist": "Origami Angel",
-          "creator": "Mrbinking",
-          "approved_date": "2024-10-07 06:24:05",
+          "beatmapset_id": "2471112",
+          "title": "I Love You So",
+          "artist": "Snuggle",
+          "creator": "Jack Frost",
+          "approved_date": "2025-12-11 12:21:25",
           "difficulties": [
             {
-              "beatmap_id": "4638728",
-              "version": "Rain",
-              "difficultyrating": "4.01956",
+              "beatmap_id": "5413196",
+              "version": "bnuy",
+              "difficultyrating": "3.98039",
               "mode": "2",
               "isGuestDiff": false
-            },
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2399278",
+          "title": "Jumper",
+          "artist": "Waterflame",
+          "creator": "Jack Frost",
+          "approved_date": "2025-08-31 03:03:32",
+          "difficulties": [
             {
-              "beatmap_id": "4639624",
+              "beatmap_id": "5199967",
               "version": "Cup",
-              "difficultyrating": "1.32157",
+              "difficultyrating": "1.53435",
               "mode": "2",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "4640815",
-              "version": "Salad",
-              "difficultyrating": "1.96654",
+              "beatmap_id": "5199968",
+              "version": "Rain",
+              "difficultyrating": "4.188",
               "mode": "2",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "4640935",
+              "beatmap_id": "5199969",
               "version": "Platter",
-              "difficultyrating": "2.82998",
+              "difficultyrating": "3.14251",
               "mode": "2",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "4641452",
-              "version": "Overdose",
-              "difficultyrating": "4.77393",
+              "beatmap_id": "5199970",
+              "version": "Salad",
+              "difficultyrating": "2.07515",
+              "mode": "2",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5208685",
+              "version": "fayew's Jumper",
+              "difficultyrating": "4.68385",
               "mode": "2",
               "isGuestDiff": false
             }
@@ -11497,143 +11717,16 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "2210270",
-          "title": "Valley of Voices",
-          "artist": "Kara & Kurokotei",
-          "creator": "Mrbinking",
-          "approved_date": "2024-11-20 22:04:30",
-          "difficulties": [
-            {
-              "beatmap_id": "4858697",
-              "version": "Faraway Laments",
-              "difficultyrating": "7.38695",
-              "mode": "2",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2278420",
-          "title": "Corrosion",
-          "artist": "NH22",
-          "creator": "Mrbinking",
-          "approved_date": "2024-12-04 00:23:00",
-          "difficulties": [
-            {
-              "beatmap_id": "4856224",
-              "version": "Corrosive Agent",
-              "difficultyrating": "6.42019",
-              "mode": "2",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4864465",
-              "version": "rinkiha's Overdose",
-              "difficultyrating": "5.56302",
-              "mode": "2",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "1576285",
-          "title": "Responsibility Response (Cut Ver.)",
-          "artist": "Akazawa Izumi (CV: Yonezawa Madoka)",
-          "creator": "Mrbinking",
-          "approved_date": "2024-12-19 16:22:52",
-          "difficulties": [
-            {
-              "beatmap_id": "3218208",
-              "version": "Dance",
-              "difficultyrating": "5.20932",
-              "mode": "2",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "3218368",
-              "version": "Juansy's Rain",
-              "difficultyrating": "4.20154",
-              "mode": "2",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "3221350",
-              "version": "Stardust Prism's Salad",
-              "difficultyrating": "2.17744",
-              "mode": "2",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "3250637",
-              "version": "AlexDemon's Cup",
-              "difficultyrating": "1.64441",
-              "mode": "2",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4509639",
-              "version": "Du5t's Overdose",
-              "difficultyrating": "4.79156",
-              "mode": "2",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4522522",
-              "version": "Kegare's Platter",
-              "difficultyrating": "3.26751",
-              "mode": "2",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2221973",
-          "title": "WARNING x WARNING x WARNING",
-          "artist": "Akatsuki Records",
-          "creator": "Mrbinking",
-          "approved_date": "2024-12-20 14:45:24",
-          "difficulties": [
-            {
-              "beatmap_id": "4711033",
-              "version": "/!\\",
-              "difficultyrating": "5.61053",
-              "mode": "2",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2288709",
-          "title": "SANTA SAN",
-          "artist": "MOMOIRO CLOVER Z",
-          "creator": "Mrbinking",
-          "approved_date": "2024-12-30 13:02:38",
-          "difficulties": [
-            {
-              "beatmap_id": "4888396",
-              "version": "MERRY X-MAS!",
-              "difficultyrating": "6.17391",
-              "mode": "2",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2346498",
-          "title": "Xanandra",
-          "artist": "Mago de Oz",
+          "beatmapset_id": "2411121",
+          "title": "Purgatory Power",
+          "artist": "Deathsquad",
           "creator": "Jack Frost",
-          "approved_date": "2025-05-18 06:42:28",
+          "approved_date": "2025-08-24 11:41:30",
           "difficulties": [
             {
-              "beatmap_id": "5094144",
-              "version": "Un ultimo Beso",
-              "difficultyrating": "6.05145",
+              "beatmap_id": "5236351",
+              "version": "WELCOME TO HELL",
+              "difficultyrating": "8.4245",
               "mode": "2",
               "isGuestDiff": false
             }
@@ -11641,16 +11734,33 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "2198802",
-          "title": "Brave New World",
-          "artist": "Brown Eyed Girls",
+          "beatmapset_id": "2399031",
+          "title": "Amputee Gerbera",
+          "artist": "Susumu Hirasawa",
           "creator": "Jack Frost",
-          "approved_date": "2025-05-18 17:04:22",
+          "approved_date": "2025-07-24 06:23:40",
           "difficulties": [
             {
-              "beatmap_id": "4653121",
-              "version": "Reversal",
-              "difficultyrating": "5.16304",
+              "beatmap_id": "5199361",
+              "version": "A Place Where Dreams Drift Quietly Beneath the Blooming Gerberas",
+              "difficultyrating": "4.91837",
+              "mode": "2",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2374832",
+          "title": "Jesus He Knows Me",
+          "artist": "Ghost",
+          "creator": "Jack Frost",
+          "approved_date": "2025-06-21 11:48:21",
+          "difficulties": [
+            {
+              "beatmap_id": "5162869",
+              "version": "Corruption",
+              "difficultyrating": "5.49706",
               "mode": "2",
               "isGuestDiff": false
             }
@@ -11710,16 +11820,16 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "2374832",
-          "title": "Jesus He Knows Me",
-          "artist": "Ghost",
+          "beatmapset_id": "2198802",
+          "title": "Brave New World",
+          "artist": "Brown Eyed Girls",
           "creator": "Jack Frost",
-          "approved_date": "2025-06-21 11:48:21",
+          "approved_date": "2025-05-18 17:04:22",
           "difficulties": [
             {
-              "beatmap_id": "5162869",
-              "version": "Corruption",
-              "difficultyrating": "5.49706",
+              "beatmap_id": "4653121",
+              "version": "Reversal",
+              "difficultyrating": "5.16304",
               "mode": "2",
               "isGuestDiff": false
             }
@@ -11727,16 +11837,16 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "2399031",
-          "title": "Amputee Gerbera",
-          "artist": "Susumu Hirasawa",
+          "beatmapset_id": "2346498",
+          "title": "Xanandra",
+          "artist": "Mago de Oz",
           "creator": "Jack Frost",
-          "approved_date": "2025-07-24 06:23:40",
+          "approved_date": "2025-05-18 06:42:28",
           "difficulties": [
             {
-              "beatmap_id": "5199361",
-              "version": "A Place Where Dreams Drift Quietly Beneath the Blooming Gerberas",
-              "difficultyrating": "4.91837",
+              "beatmap_id": "5094144",
+              "version": "Un ultimo Beso",
+              "difficultyrating": "6.05145",
               "mode": "2",
               "isGuestDiff": false
             }
@@ -11744,16 +11854,16 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "2411121",
-          "title": "Purgatory Power",
-          "artist": "Deathsquad",
-          "creator": "Jack Frost",
-          "approved_date": "2025-08-24 11:41:30",
+          "beatmapset_id": "2288709",
+          "title": "SANTA SAN",
+          "artist": "MOMOIRO CLOVER Z",
+          "creator": "Mrbinking",
+          "approved_date": "2024-12-30 13:02:38",
           "difficulties": [
             {
-              "beatmap_id": "5236351",
-              "version": "WELCOME TO HELL",
-              "difficultyrating": "8.4245",
+              "beatmap_id": "4888396",
+              "version": "MERRY X-MAS!",
+              "difficultyrating": "6.17391",
               "mode": "2",
               "isGuestDiff": false
             }
@@ -11761,44 +11871,154 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "2399278",
-          "title": "Jumper",
-          "artist": "Waterflame",
-          "creator": "Jack Frost",
-          "approved_date": "2025-08-31 03:03:32",
+          "beatmapset_id": "2221973",
+          "title": "WARNING x WARNING x WARNING",
+          "artist": "Akatsuki Records",
+          "creator": "Mrbinking",
+          "approved_date": "2024-12-20 14:45:24",
           "difficulties": [
             {
-              "beatmap_id": "5199967",
-              "version": "Cup",
-              "difficultyrating": "1.53435",
+              "beatmap_id": "4711033",
+              "version": "/!\\",
+              "difficultyrating": "5.61053",
+              "mode": "2",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "1576285",
+          "title": "Responsibility Response (Cut Ver.)",
+          "artist": "Akazawa Izumi (CV: Yonezawa Madoka)",
+          "creator": "Mrbinking",
+          "approved_date": "2024-12-19 16:22:52",
+          "difficulties": [
+            {
+              "beatmap_id": "3218208",
+              "version": "Dance",
+              "difficultyrating": "5.20932",
               "mode": "2",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5199968",
+              "beatmap_id": "3218368",
+              "version": "Juansy's Rain",
+              "difficultyrating": "4.20154",
+              "mode": "2",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "3221350",
+              "version": "Stardust Prism's Salad",
+              "difficultyrating": "2.17744",
+              "mode": "2",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "3250637",
+              "version": "AlexDemon's Cup",
+              "difficultyrating": "1.64441",
+              "mode": "2",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4509639",
+              "version": "Du5t's Overdose",
+              "difficultyrating": "4.79156",
+              "mode": "2",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4522522",
+              "version": "Kegare's Platter",
+              "difficultyrating": "3.26751",
+              "mode": "2",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2278420",
+          "title": "Corrosion",
+          "artist": "NH22",
+          "creator": "Mrbinking",
+          "approved_date": "2024-12-04 00:23:00",
+          "difficulties": [
+            {
+              "beatmap_id": "4856224",
+              "version": "Corrosive Agent",
+              "difficultyrating": "6.42019",
+              "mode": "2",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4864465",
+              "version": "rinkiha's Overdose",
+              "difficultyrating": "5.56302",
+              "mode": "2",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2210270",
+          "title": "Valley of Voices",
+          "artist": "Kara & Kurokotei",
+          "creator": "Mrbinking",
+          "approved_date": "2024-11-20 22:04:30",
+          "difficulties": [
+            {
+              "beatmap_id": "4858697",
+              "version": "Faraway Laments",
+              "difficultyrating": "7.38695",
+              "mode": "2",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2192804",
+          "title": "Dr. Fondoom",
+          "artist": "Origami Angel",
+          "creator": "Mrbinking",
+          "approved_date": "2024-10-07 06:24:05",
+          "difficulties": [
+            {
+              "beatmap_id": "4638728",
               "version": "Rain",
-              "difficultyrating": "4.188",
+              "difficultyrating": "4.01956",
               "mode": "2",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5199969",
-              "version": "Platter",
-              "difficultyrating": "3.14251",
+              "beatmap_id": "4639624",
+              "version": "Cup",
+              "difficultyrating": "1.32157",
               "mode": "2",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5199970",
+              "beatmap_id": "4640815",
               "version": "Salad",
-              "difficultyrating": "2.07515",
+              "difficultyrating": "1.96654",
               "mode": "2",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5208685",
-              "version": "fayew's Jumper",
-              "difficultyrating": "4.68385",
+              "beatmap_id": "4640935",
+              "version": "Platter",
+              "difficultyrating": "2.82998",
+              "mode": "2",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4641452",
+              "version": "Overdose",
+              "difficultyrating": "4.77393",
               "mode": "2",
               "isGuestDiff": false
             }
@@ -11806,16 +12026,16 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "2471112",
-          "title": "I Love You So",
-          "artist": "Snuggle",
-          "creator": "Jack Frost",
-          "approved_date": "2025-12-11 12:21:25",
+          "beatmapset_id": "2146986",
+          "title": "I'm Not Crazy",
+          "artist": "Ata",
+          "creator": "Mrbinking",
+          "approved_date": "2024-03-24 05:45:35",
           "difficulties": [
             {
-              "beatmap_id": "5413196",
-              "version": "bnuy",
-              "difficultyrating": "3.98039",
+              "beatmap_id": "4533146",
+              "version": "tfc & rinkiha's Lunatic Network",
+              "difficultyrating": "7.90088",
               "mode": "2",
               "isGuestDiff": false
             }
@@ -11823,16 +12043,16 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "2473869",
-          "title": "Save Your Tears",
-          "artist": "The Weeknd",
-          "creator": "Jack Frost",
-          "approved_date": "2025-12-15 21:01:18",
+          "beatmapset_id": "2119590",
+          "title": "Tu madre es una cabra",
+          "artist": "Mago de Oz, La Pegatina",
+          "creator": "Mrbinking",
+          "approved_date": "2024-03-13 02:02:10",
           "difficulties": [
             {
-              "beatmap_id": "5422348",
-              "version": "Too Late",
-              "difficultyrating": "4.0424",
+              "beatmap_id": "4472270",
+              "version": "GOAT",
+              "difficultyrating": "6.01318",
               "mode": "2",
               "isGuestDiff": false
             }
@@ -11840,61 +12060,44 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "2362581",
-          "title": "MOTHER FUCXXXXXer",
-          "artist": "Team Grimoire",
-          "creator": "Jack Frost",
-          "approved_date": "2026-01-09 13:05:26",
+          "beatmapset_id": "2108845",
+          "title": "Wake Up",
+          "artist": "you",
+          "creator": "thx for carry",
+          "approved_date": "2024-01-18 19:24:47",
           "difficulties": [
             {
-              "beatmap_id": "5461414",
-              "version": "FUCXXXXX YOURSElf",
-              "difficultyrating": "8.11229",
-              "mode": "2",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2476882",
-          "title": "Boom Clap (kyoto Remix) (Sped Up & Cut Ver.)",
-          "artist": "Charli XCX",
-          "creator": "Jack Frost",
-          "approved_date": "2026-01-21 00:07:07",
-          "difficulties": [
-            {
-              "beatmap_id": "5430996",
+              "beatmap_id": "4426281",
               "version": "cup",
-              "difficultyrating": "1.61201",
+              "difficultyrating": "1.53836",
               "mode": "2",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5430997",
-              "version": "salad",
-              "difficultyrating": "2.18051",
+              "beatmap_id": "4426282",
+              "version": "gm",
+              "difficultyrating": "5.16462",
               "mode": "2",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5431239",
+              "beatmap_id": "4426283",
               "version": "platter",
-              "difficultyrating": "3.1917",
+              "difficultyrating": "3.01158",
               "mode": "2",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5431240",
+              "beatmap_id": "4426284",
               "version": "rain",
-              "difficultyrating": "4.07994",
+              "difficultyrating": "3.97409",
               "mode": "2",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5432514",
-              "version": "sadu's overdose",
-              "difficultyrating": "5.32473",
+              "beatmap_id": "4426963",
+              "version": "Stardust Prism's salad",
+              "difficultyrating": "1.99043",
               "mode": "2",
               "isGuestDiff": false
             }
@@ -11902,101 +12105,16 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "2403203",
-          "title": "The Prince of the World",
-          "artist": "Heavenly",
-          "creator": "Jack Frost",
-          "approved_date": "2026-01-26 17:02:57",
-          "difficulties": [
-            {
-              "beatmap_id": "5212121",
-              "version": "Loneliness",
-              "difficultyrating": "7.21706",
-              "mode": "2",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2371900",
-          "title": "Papirupupepoppa",
-          "artist": "love solfege",
-          "creator": "Jack Frost",
-          "approved_date": "2026-02-01 18:03:34",
-          "difficulties": [
-            {
-              "beatmap_id": "5119707",
-              "version": "happy day <3",
-              "difficultyrating": "3.94913",
-              "mode": "2",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2490142",
-          "title": "Nastrond",
-          "artist": "Helblinde",
-          "creator": "Jack Frost",
-          "approved_date": "2026-02-08 11:45:17",
-          "difficulties": [
-            {
-              "beatmap_id": "5469729",
-              "version": "Shore of Laments",
-              "difficultyrating": "8.28378",
-              "mode": "2",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2498532",
-          "title": "Self Control",
-          "artist": "Laura Branigan",
-          "creator": "Jack Frost",
-          "approved_date": "2026-02-10 14:24:58",
-          "difficulties": [
-            {
-              "beatmap_id": "5494336",
-              "version": "Temptation",
-              "difficultyrating": "4.44251",
-              "mode": "2",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2423811",
-          "title": "Last Exit to Brooklyn (Radio Edit)",
-          "artist": "Modern Talking",
-          "creator": "Jack Frost",
-          "approved_date": "2026-02-25 08:22:03",
-          "difficulties": [
-            {
-              "beatmap_id": "5274728",
-              "version": "The Last Night... Just for You and Me.",
-              "difficultyrating": "4.19387",
-              "mode": "2",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2530999",
-          "title": "do i smile?",
-          "artist": "t+pazolite",
+          "beatmapset_id": "1504187",
+          "title": "La Mama de la Mama",
+          "artist": "El Alfa \"El Jefe\" x CJ x El Cherry Scom",
           "creator": "Mrbinking",
-          "approved_date": "2026-07-22 09:03:44",
+          "approved_date": "2022-03-02 10:07:38",
           "difficulties": [
             {
-              "beatmap_id": "5594482",
-              "version": "am i crazy?",
-              "difficultyrating": "7.84022",
+              "beatmap_id": "3081605",
+              "version": "LA MAMA DE LAS MAMA",
+              "difficultyrating": "8.24886",
               "mode": "2",
               "isGuestDiff": false
             }
@@ -12004,35 +12122,88 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "2573473",
-          "title": "Radium",
-          "artist": "Sydosys",
-          "creator": "Mrbinking",
-          "approved_date": "2026-12-01 02:22:04",
+          "beatmapset_id": "1573417",
+          "title": "Last Remote",
+          "artist": "R3 Music Box",
+          "creator": "thx for carry",
+          "approved_date": "2021-10-25 11:43:27",
           "difficulties": [
             {
-              "beatmap_id": "5729598",
-              "version": "Molecular Breakdown",
-              "difficultyrating": "7.65626",
+              "beatmap_id": "3212650",
+              "version": "Unconsciousness",
+              "difficultyrating": "2.3108",
+              "mode": "2",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "3214912",
+              "version": "Cup",
+              "difficultyrating": "1.26592",
+              "mode": "2",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "3236240",
+              "version": "Stardust Prism's Salad",
+              "difficultyrating": "1.88412",
               "mode": "2",
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "44",
-          "playcount": "536"
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2651617",
+          "title": "Smooth Criminal (2012 Remaster)",
+          "artist": "Michael Jackson",
+          "creator": "Mrbinking",
+          "approved_date": "2026-12-16 17:23:38",
+          "difficulties": [
+            {
+              "beatmap_id": "5994312",
+              "version": "Heartbeat",
+              "difficultyrating": "5.99056",
+              "mode": "2",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2498920",
+          "title": "Aeternitas Lucida",
+          "artist": "XADA feat. Mariela Riona",
+          "creator": "Mrbinking",
+          "approved_date": "2026-12-28 03:22:35",
+          "difficulties": [
+            {
+              "beatmap_id": "5495657",
+              "version": "Infinite Radiance",
+              "difficultyrating": "7.22571",
+              "mode": "2",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5783177",
+              "version": "Quix's Fading Radiance",
+              "difficultyrating": "6.73847",
+              "mode": "2",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
         }
       ],
       "guestDifficulties": [],
       "stats": {
-        "totalBeatmaps": 58,
-        "totalBeatmapsets": 29,
-        "ownBeatmapsets": 29,
+        "totalBeatmaps": 61,
+        "totalBeatmapsets": 31,
+        "ownBeatmapsets": 31,
         "guestBeatmapsets": 0,
         "totalGuestDiffs": 0,
-        "ownDifficulties": 58
+        "ownDifficulties": 61
       },
-      "lastUpdated": "2026-12-14T17:06:21.871Z"
+      "lastUpdated": "2026-12-28T09:35:16.989Z"
     },
     {
       "user_id": "2140739",
@@ -14069,7 +14240,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 39
       },
-      "lastUpdated": "2026-12-14T17:06:21.871Z"
+      "lastUpdated": "2026-12-28T09:35:16.989Z"
     },
     {
       "user_id": "37590732",
@@ -15098,96 +15269,30 @@
       ],
       "beatmapsets": [
         {
-          "beatmapset_id": "2414734",
-          "title": "Lemonade",
-          "artist": "Mili",
+          "beatmapset_id": "2594390",
+          "title": "sunGlow!",
+          "artist": "awoKen",
           "creator": "Paradogmatical",
-          "approved_date": "2025-12-15 05:42:17",
+          "approved_date": "2026-12-10 19:05:37",
           "difficulties": [
             {
-              "beatmap_id": "5246956",
-              "version": "Ccori's Over & Over & Over",
-              "difficultyrating": "3.983",
+              "beatmap_id": "5794208",
+              "version": "brightSunlight!",
+              "difficultyrating": "3.72221",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5246957",
-              "version": "Hard",
-              "difficultyrating": "2.82316",
+              "beatmap_id": "5794209",
+              "version": "Ldnz's hardWaves!",
+              "difficultyrating": "3.05702",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5246958",
-              "version": "Normal",
-              "difficultyrating": "2.2081",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5246959",
-              "version": "Over & Over & Over & Over",
-              "difficultyrating": "4.37059",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5246960",
-              "version": "plsleaf's Over & Over",
-              "difficultyrating": "3.87296",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2531958",
-          "title": "Do It Over feat. Kasane Teto SV (Cut Ver.)",
-          "artist": "d0tc0mmie",
-          "creator": "Paradogmatical",
-          "approved_date": "2026-07-09 17:07:18",
-          "difficulties": [
-            {
-              "beatmap_id": "5597178",
-              "version": "Fer's Insane",
-              "difficultyrating": "4.23288",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5597179",
-              "version": "Ribet's Hyper",
-              "difficultyrating": "3.42897",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5597180",
-              "version": "Normal",
-              "difficultyrating": "2.38523",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5597562",
-              "version": "Repetitive Restriction",
-              "difficultyrating": "4.76626",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5600531",
-              "version": "Collab Easy",
-              "difficultyrating": "1.77966",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5633890",
-              "version": "Collab Hard",
-              "difficultyrating": "2.76689",
+              "beatmap_id": "5802527",
+              "version": "Manhattan's normalBreeze!",
+              "difficultyrating": "2.13888",
               "mode": "0",
               "isGuestDiff": false
             }
@@ -15268,37 +15373,101 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "2594390",
-          "title": "sunGlow!",
-          "artist": "awoKen",
+          "beatmapset_id": "2531958",
+          "title": "Do It Over feat. Kasane Teto SV (Cut Ver.)",
+          "artist": "d0tc0mmie",
           "creator": "Paradogmatical",
-          "approved_date": "2026-12-10 19:05:37",
+          "approved_date": "2026-07-09 17:07:18",
           "difficulties": [
             {
-              "beatmap_id": "5794208",
-              "version": "brightSunlight!",
-              "difficultyrating": "3.72221",
+              "beatmap_id": "5597178",
+              "version": "Fer's Insane",
+              "difficultyrating": "4.23288",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5794209",
-              "version": "Ldnz's hardWaves!",
-              "difficultyrating": "3.05702",
+              "beatmap_id": "5597179",
+              "version": "Ribet's Hyper",
+              "difficultyrating": "3.42897",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5802527",
-              "version": "Manhattan's normalBreeze!",
-              "difficultyrating": "2.13888",
+              "beatmap_id": "5597180",
+              "version": "Normal",
+              "difficultyrating": "2.38523",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5597562",
+              "version": "Repetitive Restriction",
+              "difficultyrating": "4.76626",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5600531",
+              "version": "Collab Easy",
+              "difficultyrating": "1.77966",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5633890",
+              "version": "Collab Hard",
+              "difficultyrating": "2.76689",
               "mode": "0",
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "108",
-          "playcount": "10533"
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2414734",
+          "title": "Lemonade",
+          "artist": "Mili",
+          "creator": "Paradogmatical",
+          "approved_date": "2025-12-15 05:42:17",
+          "difficulties": [
+            {
+              "beatmap_id": "5246956",
+              "version": "Ccori's Over & Over & Over",
+              "difficultyrating": "3.983",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5246957",
+              "version": "Hard",
+              "difficultyrating": "2.82316",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5246958",
+              "version": "Normal",
+              "difficultyrating": "2.2081",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5246959",
+              "version": "Over & Over & Over & Over",
+              "difficultyrating": "4.37059",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5246960",
+              "version": "plsleaf's Over & Over",
+              "difficultyrating": "3.87296",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
         }
       ],
       "guestDifficulties": [],
@@ -15310,7 +15479,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 23
       },
-      "lastUpdated": "2026-12-14T17:06:21.871Z"
+      "lastUpdated": "2026-12-28T09:35:16.989Z"
     },
     {
       "user_id": "547882",
@@ -16418,7 +16587,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 20
       },
-      "lastUpdated": "2026-12-14T17:06:21.871Z"
+      "lastUpdated": "2026-12-28T09:35:16.989Z"
     },
     {
       "user_id": "2675027",
@@ -17251,7 +17420,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 15
       },
-      "lastUpdated": "2026-12-14T17:06:21.871Z"
+      "lastUpdated": "2026-12-28T09:35:16.989Z"
     },
     {
       "user_id": "3859048",
@@ -17807,7 +17976,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 10
       },
-      "lastUpdated": "2026-12-14T17:06:21.871Z"
+      "lastUpdated": "2026-12-28T09:35:16.989Z"
     },
     {
       "user_id": "45683",
@@ -17996,7 +18165,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 3
       },
-      "lastUpdated": "2026-12-14T17:06:21.871Z"
+      "lastUpdated": "2026-12-28T09:35:16.989Z"
     }
   ]
 }

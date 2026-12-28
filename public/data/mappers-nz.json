@@ -5,7 +5,7 @@
     "demonym": "New Zealand",
     "nativeName": "New Zealand"
   },
-  "lastUpdated": "2026-12-14T17:06:18.431Z",
+  "lastUpdated": "2026-12-28T09:35:14.074Z",
   "totalMappers": 8,
   "totalBeatmaps": 421,
   "totalBeatmapsets": 103,
@@ -6817,7 +6817,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 128
       },
-      "lastUpdated": "2026-12-14T17:06:18.431Z"
+      "lastUpdated": "2026-12-28T09:35:14.074Z"
     },
     {
       "user_id": "3056732",
@@ -11371,7 +11371,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 85
       },
-      "lastUpdated": "2026-12-14T17:06:18.431Z"
+      "lastUpdated": "2026-12-28T09:35:14.074Z"
     },
     {
       "user_id": "365586",
@@ -13808,16 +13808,23 @@
       ],
       "beatmapsets": [
         {
-          "beatmapset_id": "541289",
-          "title": "Sen no Yukari",
-          "artist": "YooSanHyakurei",
+          "beatmapset_id": "2324551",
+          "title": "the wind's final wish",
+          "artist": "tn-shi",
           "creator": "kwk",
-          "approved_date": "2017-10-03 10:40:04",
+          "approved_date": "2026-12-09 06:07:38",
           "difficulties": [
             {
-              "beatmap_id": "1148549",
-              "version": "A Thousand Fated Connections",
-              "difficultyrating": "5.48727",
+              "beatmap_id": "4982334",
+              "version": "A Distant Breeze",
+              "difficultyrating": "7.05762",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5058299",
+              "version": "Blast of Tempest",
+              "difficultyrating": "9.30621",
               "mode": "0",
               "isGuestDiff": false
             }
@@ -13825,44 +13832,44 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "654452",
-          "title": "anoko dokonoko",
-          "artist": "Nanahoshi Kangengakudan",
+          "beatmapset_id": "772053",
+          "title": "Kimi to Watashi no Sentence",
+          "artist": "Soyokaze Mirai",
           "creator": "kwk",
-          "approved_date": "2017-12-02 12:01:40",
+          "approved_date": "2021-01-20 14:24:45",
           "difficulties": [
             {
-              "beatmap_id": "1387233",
-              "version": "Extra",
-              "difficultyrating": "6.2019",
+              "beatmap_id": "1667897",
+              "version": "Log Off Now's Seventh Heaven",
+              "difficultyrating": "5.06164",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "1388891",
+              "beatmap_id": "1678799",
+              "version": "Dakini's Light Insane",
+              "difficultyrating": "4.23461",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "1678801",
+              "version": "Mordred's Hard",
+              "difficultyrating": "3.81568",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "1679496",
               "version": "Insane",
-              "difficultyrating": "4.77647",
+              "difficultyrating": "5.14198",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "1391940",
-              "version": "Hard",
-              "difficultyrating": "3.43521",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "1396792",
-              "version": "Normal",
-              "difficultyrating": "2.31226",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "1437419",
-              "version": "Rizen's Extra",
-              "difficultyrating": "5.61",
+              "beatmap_id": "1682098",
+              "version": "Lafa's Normal",
+              "difficultyrating": "2.11661",
               "mode": "0",
               "isGuestDiff": false
             }
@@ -13870,51 +13877,103 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "682996",
-          "title": "Nadeshiko color Heart",
+          "beatmapset_id": "950550",
+          "title": "Natsuirozaka",
+          "artist": "VALLEYSTONE feat. Kanata.N",
+          "creator": "kwk",
+          "approved_date": "2019-10-25 09:45:45",
+          "difficulties": [
+            {
+              "beatmap_id": "1985100",
+              "version": "Sakase",
+              "difficultyrating": "7.34347",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "1994839",
+              "version": "Luscent's Extra",
+              "difficultyrating": "6.68115",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "2011390",
+              "version": "moph's Extreme",
+              "difficultyrating": "7.65192",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "2015370",
+              "version": "Hard",
+              "difficultyrating": "4.01174",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "2095041",
+              "version": "Akito's Insane",
+              "difficultyrating": "5.63437",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "2192382",
+              "version": "ailv's Hard",
+              "difficultyrating": "4.16221",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "854503",
+          "title": "Suicide Parade",
           "artist": "YURRY CANON",
           "creator": "kwk",
-          "approved_date": "2018-01-02 14:20:13",
+          "approved_date": "2019-02-10 17:40:16",
           "difficulties": [
             {
-              "beatmap_id": "1446881",
-              "version": "Normal",
-              "difficultyrating": "2.10919",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "1449514",
-              "version": "Advanced",
-              "difficultyrating": "3.00174",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "1451733",
+              "beatmap_id": "1785659",
               "version": "Sakase",
-              "difficultyrating": "6.89631",
+              "difficultyrating": "8.38707",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "1463294",
-              "version": "Saturnalize's Extra",
-              "difficultyrating": "6.13886",
+              "beatmap_id": "1790806",
+              "version": "Normal",
+              "difficultyrating": "2.67846",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "1470114",
-              "version": "Mathew's Hard",
-              "difficultyrating": "4.02614",
+              "beatmap_id": "1807831",
+              "version": "neonat's Extra",
+              "difficultyrating": "6.22001",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "1483948",
-              "version": "Insane Collab",
-              "difficultyrating": "5.13448",
+              "beatmap_id": "1850300",
+              "version": "Asaiga's Insane",
+              "difficultyrating": "5.19604",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "1857003",
+              "version": "ailv's Absurdity",
+              "difficultyrating": "8.25087",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "1875697",
+              "version": "Doormat's Hard",
+              "difficultyrating": "3.67785",
               "mode": "0",
               "isGuestDiff": false
             }
@@ -13922,103 +13981,54 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "697087",
-          "title": "Daisuke",
-          "artist": "Y&Co.",
+          "beatmapset_id": "804648",
+          "title": "Rinn Ding Dong",
+          "artist": "Rigel Theatre",
           "creator": "kwk",
-          "approved_date": "2018-02-18 14:40:39",
+          "approved_date": "2018-09-16 18:20:07",
           "difficulties": [
             {
-              "beatmap_id": "1476582",
-              "version": "SourPls",
-              "difficultyrating": "6.95659",
+              "beatmap_id": "1689162",
+              "version": "Sakase",
+              "difficultyrating": "6.55155",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "1480576",
-              "version": "Beginner",
-              "difficultyrating": "1.79209",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "1480694",
-              "version": "Normal",
-              "difficultyrating": "2.21472",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "1481149",
-              "version": "moph's Expert",
-              "difficultyrating": "5.7547",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "1481150",
-              "version": "Hyper",
-              "difficultyrating": "3.78595",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "1486576",
-              "version": "Saturnalize's Another",
-              "difficultyrating": "4.4834",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "722312",
-          "title": "Freaks Romanticism",
-          "artist": "Casandra",
-          "creator": "kwk",
-          "approved_date": "2018-03-14 10:00:10",
-          "difficulties": [
-            {
-              "beatmap_id": "1524996",
-              "version": "Insane",
-              "difficultyrating": "5.4439",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "1525161",
-              "version": "Lafa's Easy",
-              "difficultyrating": "1.5678",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "1525903",
-              "version": "Normal",
-              "difficultyrating": "2.25608",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "1528304",
+              "beatmap_id": "1707593",
               "version": "Hard",
-              "difficultyrating": "2.95796",
+              "difficultyrating": "4.02865",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "1528937",
-              "version": "Catshy's Insane",
-              "difficultyrating": "4.7364",
+              "beatmap_id": "1711751",
+              "version": "Saturnalize's Insane",
+              "difficultyrating": "5.6473",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "1533694",
-              "version": "Mathew's Hard",
-              "difficultyrating": "3.88332",
+              "beatmap_id": "1724396",
+              "version": "moph's Big Dong Extra",
+              "difficultyrating": "6.11217",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "758349",
+          "title": "Ishidatami no Akaki Akuma",
+          "artist": "Sound Horizon",
+          "creator": "kwk",
+          "approved_date": "2018-05-04 05:40:03",
+          "difficulties": [
+            {
+              "beatmap_id": "1595196",
+              "version": "The Scarlet Demon of the Stone Pavements",
+              "difficultyrating": "7.38267",
               "mode": "0",
               "isGuestDiff": false
             }
@@ -14085,54 +14095,51 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "758349",
-          "title": "Ishidatami no Akaki Akuma",
-          "artist": "Sound Horizon",
+          "beatmapset_id": "722312",
+          "title": "Freaks Romanticism",
+          "artist": "Casandra",
           "creator": "kwk",
-          "approved_date": "2018-05-04 05:40:03",
+          "approved_date": "2018-03-14 10:00:10",
           "difficulties": [
             {
-              "beatmap_id": "1595196",
-              "version": "The Scarlet Demon of the Stone Pavements",
-              "difficultyrating": "7.38267",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "804648",
-          "title": "Rinn Ding Dong",
-          "artist": "Rigel Theatre",
-          "creator": "kwk",
-          "approved_date": "2018-09-16 18:20:07",
-          "difficulties": [
-            {
-              "beatmap_id": "1689162",
-              "version": "Sakase",
-              "difficultyrating": "6.55155",
+              "beatmap_id": "1524996",
+              "version": "Insane",
+              "difficultyrating": "5.4439",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "1707593",
+              "beatmap_id": "1525161",
+              "version": "Lafa's Easy",
+              "difficultyrating": "1.5678",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "1525903",
+              "version": "Normal",
+              "difficultyrating": "2.25608",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "1528304",
               "version": "Hard",
-              "difficultyrating": "4.02865",
+              "difficultyrating": "2.95796",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "1711751",
-              "version": "Saturnalize's Insane",
-              "difficultyrating": "5.6473",
+              "beatmap_id": "1528937",
+              "version": "Catshy's Insane",
+              "difficultyrating": "4.7364",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "1724396",
-              "version": "moph's Big Dong Extra",
-              "difficultyrating": "6.11217",
+              "beatmap_id": "1533694",
+              "version": "Mathew's Hard",
+              "difficultyrating": "3.88332",
               "mode": "0",
               "isGuestDiff": false
             }
@@ -14140,103 +14147,103 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "854503",
-          "title": "Suicide Parade",
+          "beatmapset_id": "697087",
+          "title": "Daisuke",
+          "artist": "Y&Co.",
+          "creator": "kwk",
+          "approved_date": "2018-02-18 14:40:39",
+          "difficulties": [
+            {
+              "beatmap_id": "1476582",
+              "version": "SourPls",
+              "difficultyrating": "6.95659",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "1480576",
+              "version": "Beginner",
+              "difficultyrating": "1.79209",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "1480694",
+              "version": "Normal",
+              "difficultyrating": "2.21472",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "1481149",
+              "version": "moph's Expert",
+              "difficultyrating": "5.7547",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "1481150",
+              "version": "Hyper",
+              "difficultyrating": "3.78595",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "1486576",
+              "version": "Saturnalize's Another",
+              "difficultyrating": "4.4834",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "682996",
+          "title": "Nadeshiko color Heart",
           "artist": "YURRY CANON",
           "creator": "kwk",
-          "approved_date": "2019-02-10 17:40:16",
+          "approved_date": "2018-01-02 14:20:13",
           "difficulties": [
             {
-              "beatmap_id": "1785659",
-              "version": "Sakase",
-              "difficultyrating": "8.38707",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "1790806",
+              "beatmap_id": "1446881",
               "version": "Normal",
-              "difficultyrating": "2.67846",
+              "difficultyrating": "2.10919",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "1807831",
-              "version": "neonat's Extra",
-              "difficultyrating": "6.22001",
+              "beatmap_id": "1449514",
+              "version": "Advanced",
+              "difficultyrating": "3.00174",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "1850300",
-              "version": "Asaiga's Insane",
-              "difficultyrating": "5.19604",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "1857003",
-              "version": "ailv's Absurdity",
-              "difficultyrating": "8.25087",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "1875697",
-              "version": "Doormat's Hard",
-              "difficultyrating": "3.67785",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "950550",
-          "title": "Natsuirozaka",
-          "artist": "VALLEYSTONE feat. Kanata.N",
-          "creator": "kwk",
-          "approved_date": "2019-10-25 09:45:45",
-          "difficulties": [
-            {
-              "beatmap_id": "1985100",
+              "beatmap_id": "1451733",
               "version": "Sakase",
-              "difficultyrating": "7.34347",
+              "difficultyrating": "6.89631",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "1994839",
-              "version": "Luscent's Extra",
-              "difficultyrating": "6.68115",
+              "beatmap_id": "1463294",
+              "version": "Saturnalize's Extra",
+              "difficultyrating": "6.13886",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "2011390",
-              "version": "moph's Extreme",
-              "difficultyrating": "7.65192",
+              "beatmap_id": "1470114",
+              "version": "Mathew's Hard",
+              "difficultyrating": "4.02614",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "2015370",
-              "version": "Hard",
-              "difficultyrating": "4.01174",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "2095041",
-              "version": "Akito's Insane",
-              "difficultyrating": "5.63437",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "2192382",
-              "version": "ailv's Hard",
-              "difficultyrating": "4.16221",
+              "beatmap_id": "1483948",
+              "version": "Insane Collab",
+              "difficultyrating": "5.13448",
               "mode": "0",
               "isGuestDiff": false
             }
@@ -14244,44 +14251,44 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "772053",
-          "title": "Kimi to Watashi no Sentence",
-          "artist": "Soyokaze Mirai",
+          "beatmapset_id": "654452",
+          "title": "anoko dokonoko",
+          "artist": "Nanahoshi Kangengakudan",
           "creator": "kwk",
-          "approved_date": "2021-01-20 14:24:45",
+          "approved_date": "2017-12-02 12:01:40",
           "difficulties": [
             {
-              "beatmap_id": "1667897",
-              "version": "Log Off Now's Seventh Heaven",
-              "difficultyrating": "5.06164",
+              "beatmap_id": "1387233",
+              "version": "Extra",
+              "difficultyrating": "6.2019",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "1678799",
-              "version": "Dakini's Light Insane",
-              "difficultyrating": "4.23461",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "1678801",
-              "version": "Mordred's Hard",
-              "difficultyrating": "3.81568",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "1679496",
+              "beatmap_id": "1388891",
               "version": "Insane",
-              "difficultyrating": "5.14198",
+              "difficultyrating": "4.77647",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "1682098",
-              "version": "Lafa's Normal",
-              "difficultyrating": "2.11661",
+              "beatmap_id": "1391940",
+              "version": "Hard",
+              "difficultyrating": "3.43521",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "1396792",
+              "version": "Normal",
+              "difficultyrating": "2.31226",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "1437419",
+              "version": "Rizen's Extra",
+              "difficultyrating": "5.61",
               "mode": "0",
               "isGuestDiff": false
             }
@@ -14289,30 +14296,21 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "2324551",
-          "title": "the wind's final wish",
-          "artist": "tn-shi",
+          "beatmapset_id": "541289",
+          "title": "Sen no Yukari",
+          "artist": "YooSanHyakurei",
           "creator": "kwk",
-          "approved_date": "2026-12-09 06:07:38",
+          "approved_date": "2017-10-03 10:40:04",
           "difficulties": [
             {
-              "beatmap_id": "4982334",
-              "version": "A Distant Breeze",
-              "difficultyrating": "7.05762",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5058299",
-              "version": "Blast of Tempest",
-              "difficultyrating": "9.30621",
+              "beatmap_id": "1148549",
+              "version": "A Thousand Fated Connections",
+              "difficultyrating": "5.48727",
               "mode": "0",
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "84",
-          "playcount": "4709"
+          "isOwnMapset": true
         }
       ],
       "guestDifficulties": [],
@@ -14324,7 +14322,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 55
       },
-      "lastUpdated": "2026-12-14T17:06:18.431Z"
+      "lastUpdated": "2026-12-28T09:35:14.074Z"
     },
     {
       "user_id": "231111",
@@ -17071,7 +17069,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 51
       },
-      "lastUpdated": "2026-12-14T17:06:18.431Z"
+      "lastUpdated": "2026-12-28T09:35:14.074Z"
     },
     {
       "user_id": "431",
@@ -19582,7 +19580,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 45
       },
-      "lastUpdated": "2026-12-14T17:06:18.431Z"
+      "lastUpdated": "2026-12-28T09:35:14.074Z"
     },
     {
       "user_id": "867259",
@@ -21758,7 +21756,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 40
       },
-      "lastUpdated": "2026-12-14T17:06:18.431Z"
+      "lastUpdated": "2026-12-28T09:35:14.074Z"
     },
     {
       "user_id": "128370",
@@ -22487,7 +22485,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 13
       },
-      "lastUpdated": "2026-12-14T17:06:18.431Z"
+      "lastUpdated": "2026-12-28T09:35:14.074Z"
     },
     {
       "user_id": "3518735",
@@ -22727,7 +22725,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 4
       },
-      "lastUpdated": "2026-12-14T17:06:18.431Z"
+      "lastUpdated": "2026-12-28T09:35:14.074Z"
     }
   ]
 }
