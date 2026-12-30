@@ -1,6 +1,6 @@
 {
   "defaultCountry": "KR",
-  "generatedAt": "2026-12-29T09:20:05.477Z",
+  "generatedAt": "2026-12-30T09:09:56.744Z",
   "source": "https://osu.ppy.sh/rankings/osu/country",
   "countries": [
     {
@@ -100,7 +100,7 @@
       "nativeName": "Argentina",
       "hasData": true,
       "mapperCount": 22,
-      "lastUpdated": "2026-12-16T13:20:03.598Z"
+      "lastUpdated": "2026-12-30T09:09:16.570Z"
     },
     {
       "code": "AM",
@@ -1441,7 +1441,7 @@
       "nativeName": "Pakistan",
       "hasData": true,
       "mapperCount": 2,
-      "lastUpdated": "2026-12-16T13:20:36.530Z"
+      "lastUpdated": "2026-12-30T09:09:54.263Z"
     },
     {
       "code": "PW",
@@ -2007,8 +2007,8 @@
       "demonym": "United Kingdom",
       "nativeName": "United Kingdom",
       "hasData": true,
-      "mapperCount": 79,
-      "lastUpdated": "2026-12-16T13:20:10.703Z"
+      "mapperCount": 83,
+      "lastUpdated": "2026-12-30T09:09:24.659Z"
     },
     {
       "code": "TZ",

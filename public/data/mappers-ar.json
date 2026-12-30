@@ -5,11 +5,11 @@
     "demonym": "Argentina",
     "nativeName": "Argentina"
   },
-  "lastUpdated": "2026-12-16T13:20:03.598Z",
+  "lastUpdated": "2026-12-30T09:09:16.570Z",
   "totalMappers": 22,
-  "totalBeatmaps": 816,
-  "totalBeatmapsets": 238,
-  "totalOwnBeatmapsets": 238,
+  "totalBeatmaps": 825,
+  "totalBeatmapsets": 243,
+  "totalOwnBeatmapsets": 243,
   "totalGuestBeatmapsets": 0,
   "totalGuestDiffs": 0,
   "totalOwnDifficulties": 792,
@@ -22,13 +22,145 @@
         "Hareimu"
       ],
       "country": "AR",
-      "rankedBeatmaps": 163,
-      "rankedBeatmapsets": 59,
-      "ownBeatmapsets": 59,
+      "rankedBeatmaps": 166,
+      "rankedBeatmapsets": 62,
+      "ownBeatmapsets": 62,
       "guestBeatmapsets": 0,
       "totalGuestDiffs": 0,
       "ownDifficulties": 146,
       "beatmaps": [
+        {
+          "beatmapset_id": "2627229",
+          "beatmap_id": "5904390",
+          "approved": "1",
+          "total_length": "296",
+          "hit_length": "296",
+          "version": "DUAL LIGHTNING",
+          "file_md5": "cab6bcd6f569389824f7d2d0fe332aca",
+          "diff_size": "4.5",
+          "diff_overall": "9.8",
+          "diff_approach": "9.8",
+          "diff_drain": "3",
+          "mode": "2",
+          "count_normal": "1368",
+          "count_slider": "746",
+          "count_spinner": "1",
+          "submit_date": "2026-09-27 04:13:13",
+          "approved_date": "2026-12-29 22:24:49",
+          "last_update": "2026-12-22 21:25:22",
+          "artist": "Camellia",
+          "artist_unicode": "かめりあ",
+          "title": "DARK THUNDER",
+          "title_unicode": "DARK THUNDER",
+          "creator": "Cielbami",
+          "creator_id": "4138746",
+          "bpm": "175",
+          "source": "",
+          "tags": "fa featured artist ctcd-009 sudden shower c86 かめるかめりあ kamelcamellia hardcore techno orchestral electronic instrumental masaya oya 大箭将也 cametek edm kameria ciel hareimu reimu -rustyy remake ronova ロノヴァ",
+          "genre_id": "10",
+          "language_id": "5",
+          "favourite_count": "11",
+          "rating": "0",
+          "storyboard": "0",
+          "video": "0",
+          "download_unavailable": "0",
+          "audio_unavailable": "0",
+          "playcount": "92",
+          "passcount": "14",
+          "packs": null,
+          "max_combo": "2989",
+          "diff_aim": "7.6729",
+          "diff_speed": null,
+          "difficultyrating": "7.6729"
+        },
+        {
+          "beatmapset_id": "2616042",
+          "beatmap_id": "5865966",
+          "approved": "1",
+          "total_length": "261",
+          "hit_length": "230",
+          "version": "Lightpour",
+          "file_md5": "944eb7c6e2f27b6f45b55475104e3439",
+          "diff_size": "4.5",
+          "diff_overall": "8",
+          "diff_approach": "8",
+          "diff_drain": "5",
+          "mode": "2",
+          "count_normal": "171",
+          "count_slider": "213",
+          "count_spinner": "3",
+          "submit_date": "2026-09-06 07:51:36",
+          "approved_date": "2026-12-24 11:23:56",
+          "last_update": "2026-12-17 04:24:11",
+          "artist": "Kalafina",
+          "artist_unicode": "Kalafina",
+          "title": "Hikariful",
+          "title_unicode": "ひかりふる",
+          "creator": "Cielbami",
+          "creator_id": "4138746",
+          "bpm": "118",
+          "source": "劇場版 魔法少女まどか☆マギカ [後編] 永遠の物語",
+          "tags": "japanese pop jpop j-pop anime ed ending kodama puella magi mahou shoujo mahoushoujo madoka magica the movie gekijouban part 2: eternal eien no monogatari shaft quartet カラフィナ 梶浦由記 kajiura yuki 虚淵玄 urobuchi gen 新房昭之 shinbo akiyuki sme records kouhen theme song hikari furu hikarifuru sagitta luminis hareimu reimu ciel",
+          "genre_id": "5",
+          "language_id": "3",
+          "favourite_count": "5",
+          "rating": "10",
+          "storyboard": "0",
+          "video": "0",
+          "download_unavailable": "0",
+          "audio_unavailable": "0",
+          "playcount": "145",
+          "passcount": "26",
+          "packs": null,
+          "max_combo": "856",
+          "diff_aim": "4.47358",
+          "diff_speed": null,
+          "difficultyrating": "4.47358"
+        },
+        {
+          "beatmapset_id": "2618730",
+          "beatmap_id": "5875354",
+          "approved": "1",
+          "total_length": "341",
+          "hit_length": "341",
+          "version": "Reimu vs. Ciel's Decade Collab",
+          "file_md5": "40219a09279fde5e635eeddd76a2358b",
+          "diff_size": "4",
+          "diff_overall": "9.2",
+          "diff_approach": "9.2",
+          "diff_drain": "5",
+          "mode": "2",
+          "count_normal": "1021",
+          "count_slider": "446",
+          "count_spinner": "6",
+          "submit_date": "2026-09-11 06:32:13",
+          "approved_date": "2026-12-22 18:42:30",
+          "last_update": "2026-12-14 20:54:39",
+          "artist": "Kanon Wakeshima",
+          "artist_unicode": "分島花音",
+          "title": "World's End, Girl's Rondo (Asterisk DnB Remix)",
+          "title_unicode": "World's End, Girl's Rondo (Asterisk DnB Remix)",
+          "creator": "Cielbami",
+          "creator_id": "4138746",
+          "bpm": "175",
+          "source": "selector spread WIXOSS",
+          "tags": "opening full size f/c works 3 drum and bass electronic japanese anime opening op ツキナミ f/c worlds girls bootleg tsukinami works 3 +*o 百合豚座衛門 o*+ hareimu ciel reimu",
+          "genre_id": "10",
+          "language_id": "3",
+          "favourite_count": "5",
+          "rating": "8.2",
+          "storyboard": "0",
+          "video": "0",
+          "download_unavailable": "0",
+          "audio_unavailable": "0",
+          "playcount": "313",
+          "passcount": "57",
+          "packs": null,
+          "max_combo": "2222",
+          "diff_aim": "5.06136",
+          "diff_speed": null,
+          "difficultyrating": "5.06136"
+        },
         {
           "beatmapset_id": "2610895",
           "beatmap_id": "5847471",
@@ -7259,9 +7391,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "27",
-          "playcount": "1684"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "2628999",
@@ -7306,9 +7436,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "15",
-          "playcount": "5268"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "914791",
@@ -8937,18 +9065,69 @@
             }
           ],
           "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2618730",
+          "title": "World's End, Girl's Rondo (Asterisk DnB Remix)",
+          "artist": "Kanon Wakeshima",
+          "creator": "Cielbami",
+          "approved_date": "2026-12-22 18:42:30",
+          "difficulties": [
+            {
+              "beatmap_id": "5875354",
+              "version": "Reimu vs. Ciel's Decade Collab",
+              "difficultyrating": "5.06136",
+              "mode": "2",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2616042",
+          "title": "Hikariful",
+          "artist": "Kalafina",
+          "creator": "Cielbami",
+          "approved_date": "2026-12-24 11:23:56",
+          "difficulties": [
+            {
+              "beatmap_id": "5865966",
+              "version": "Lightpour",
+              "difficultyrating": "4.47358",
+              "mode": "2",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2627229",
+          "title": "DARK THUNDER",
+          "artist": "Camellia",
+          "creator": "Cielbami",
+          "approved_date": "2026-12-29 22:24:49",
+          "difficulties": [
+            {
+              "beatmap_id": "5904390",
+              "version": "DUAL LIGHTNING",
+              "difficultyrating": "7.6729",
+              "mode": "2",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
         }
       ],
       "guestDifficulties": [],
       "stats": {
-        "totalBeatmaps": 163,
-        "totalBeatmapsets": 59,
-        "ownBeatmapsets": 59,
+        "totalBeatmaps": 166,
+        "totalBeatmapsets": 62,
+        "ownBeatmapsets": 62,
         "guestBeatmapsets": 0,
         "totalGuestDiffs": 0,
-        "ownDifficulties": 163
+        "ownDifficulties": 166
       },
-      "lastUpdated": "2026-12-16T13:20:03.598Z"
+      "lastUpdated": "2026-12-30T09:09:16.570Z"
     },
     {
       "user_id": "1506011",
@@ -16183,7 +16362,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 135
       },
-      "lastUpdated": "2026-12-16T13:20:03.598Z"
+      "lastUpdated": "2026-12-30T09:09:16.570Z"
     },
     {
       "user_id": "6185083",
@@ -20908,30 +21087,30 @@
       ],
       "beatmapsets": [
         {
-          "beatmapset_id": "953252",
-          "title": "JoJo Sono Chi no Kioku ~end of THE WORLD~ (TV Size)",
-          "artist": "JO*STARS ~TOMMY, Coda, JIN~",
+          "beatmapset_id": "2536560",
+          "title": "Feliz Pascoa pra todos voces apesar de ninguem ter me mandado chocolates",
+          "artist": "Maffalda",
           "creator": "menphiss",
-          "approved_date": "2022-09-22 04:05:32",
+          "approved_date": "2026-11-23 06:40:56",
           "difficulties": [
             {
-              "beatmap_id": "1990342",
-              "version": "Hard",
-              "difficultyrating": "3.0244",
+              "beatmap_id": "5610692",
+              "version": "DANDO O MEU MELHOR",
+              "difficultyrating": "4.42726",
               "mode": "3",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "1990343",
-              "version": "THE WORLD",
-              "difficultyrating": "4.18578",
+              "beatmap_id": "5610693",
+              "version": "HARD",
+              "difficultyrating": "2.39654",
               "mode": "3",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "1990344",
-              "version": "Normal",
-              "difficultyrating": "1.80239",
+              "beatmap_id": "5610694",
+              "version": "HYPER",
+              "difficultyrating": "3.15412",
               "mode": "3",
               "isGuestDiff": false
             }
@@ -20939,725 +21118,164 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "1964687",
-          "title": "Chik Habit",
-          "artist": "The Flashbulb",
-          "creator": "menphiss",
-          "approved_date": "2024-11-12 05:42:06",
-          "difficulties": [
-            {
-              "beatmap_id": "4073856",
-              "version": "APRL03's Insane",
-              "difficultyrating": "4.74166",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4073857",
-              "version": "Fixed",
-              "difficultyrating": "5.40765",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4096376",
-              "version": "ThisYuzu's Hard",
-              "difficultyrating": "3.52438",
-              "mode": "3",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2107018",
-          "title": "Merry Snowy Fantasy feat. Hanon",
-          "artist": "mustie=DC",
-          "creator": "menphiss",
-          "approved_date": "2025-03-10 00:42:46",
-          "difficulties": [
-            {
-              "beatmap_id": "4421584",
-              "version": "Caro's Normal",
-              "difficultyrating": "1.91695",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4421585",
-              "version": "Christmas Fantasy",
-              "difficultyrating": "4.20732",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4421586",
-              "version": "Ottenst's Hard",
-              "difficultyrating": "2.71028",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4627266",
-              "version": "Nina's Insane",
-              "difficultyrating": "3.21015",
-              "mode": "3",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2361354",
-          "title": "Arcade Busters",
-          "artist": "cYsmix",
-          "creator": "menphiss",
-          "approved_date": "2025-06-08 19:05:23",
-          "difficulties": [
-            {
-              "beatmap_id": "5089487",
-              "version": "Combo Breaker",
-              "difficultyrating": "4.16669",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5089488",
-              "version": "Easy",
-              "difficultyrating": "1.2988",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5089489",
-              "version": "Enma's Hard",
-              "difficultyrating": "3.0448",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5089490",
-              "version": "Normal",
-              "difficultyrating": "2.19828",
-              "mode": "3",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2382921",
+          "beatmapset_id": "2497265",
           "title": "Eden",
           "artist": "cYsmix",
           "creator": "menphiss",
-          "approved_date": "2025-07-14 00:24:23",
+          "approved_date": "2026-11-15 17:41:23",
           "difficulties": [
             {
-              "beatmap_id": "5152133",
-              "version": "Neon Reverie",
-              "difficultyrating": "3.61061",
+              "beatmap_id": "5490780",
+              "version": "Another // Revitalizing Daydreaming",
+              "difficultyrating": "3.85301",
               "mode": "3",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5152134",
-              "version": "Enma's Easy",
-              "difficultyrating": "1.48646",
+              "beatmap_id": "5499132",
+              "version": "Insane // Mirage Pulse",
+              "difficultyrating": "3.13348",
               "mode": "3",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5152135",
+              "beatmap_id": "5833436",
+              "version": "Enma's Easy // Digital Aurora",
+              "difficultyrating": "1.42027",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5833437",
+              "version": "Hard // Luminous Grove",
+              "difficultyrating": "2.65725",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5833438",
+              "version": "Normal // Neon Horizon",
+              "difficultyrating": "2.09568",
+              "mode": "3",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2640112",
+          "title": "Feel The Melody",
+          "artist": "S3RL feat. Sara",
+          "creator": "menphiss",
+          "approved_date": "2026-11-12 23:23:51",
+          "difficulties": [
+            {
+              "beatmap_id": "5952973",
+              "version": "Let The Bass Kick!",
+              "difficultyrating": "4.41318",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5956256",
+              "version": "NikoSek's Insane",
+              "difficultyrating": "4.01928",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5960305",
+              "version": "ApioRojizo's Hard",
+              "difficultyrating": "3.13531",
+              "mode": "3",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2569938",
+          "title": "If You Feel My Love (Chaow Mix)",
+          "artist": "Blaxy Girls",
+          "creator": "menphiss",
+          "approved_date": "2026-08-22 17:42:15",
+          "difficulties": [
+            {
+              "beatmap_id": "5718937",
+              "version": "Dzar03's Hard",
+              "difficultyrating": "3.11426",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5718938",
+              "version": "I Don't Need You To Succeed",
+              "difficultyrating": "4.03372",
+              "mode": "3",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2559113",
+          "title": "Oracle",
+          "artist": "cYsmix & Nhato",
+          "creator": "menphiss",
+          "approved_date": "2026-08-18 07:05:37",
+          "difficulties": [
+            {
+              "beatmap_id": "5686512",
+              "version": "Prognostication",
+              "difficultyrating": "3.80634",
+              "mode": "3",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2136188",
+          "title": "SYSTEM ERROR",
+          "artist": "Laur",
+          "creator": "menphiss",
+          "approved_date": "2026-08-04 12:02:28",
+          "difficulties": [
+            {
+              "beatmap_id": "4495065",
+              "version": "Console.log(\">>>error bm8gaGF5IGZpZGVvcwo=\")",
+              "difficultyrating": "5.26461",
+              "mode": "3",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "1923689",
+          "title": "Tanukichi no Bouken",
+          "artist": "MAKOOTO",
+          "creator": "menphiss",
+          "approved_date": "2026-07-12 11:06:09",
+          "difficulties": [
+            {
+              "beatmap_id": "3971256",
+              "version": "DO-DON-DO-DON-DON-DON! PEKO-CHAN!!!",
+              "difficultyrating": "2.72",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5610721",
+              "version": "BL5's Normal",
+              "difficultyrating": "1.68246",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5610722",
               "version": "Hard",
-              "difficultyrating": "2.71163",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5152136",
-              "version": "Normal",
-              "difficultyrating": "2.0929",
-              "mode": "3",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2311665",
-          "title": "shadows of cats",
-          "artist": "Camellia",
-          "creator": "menphiss",
-          "approved_date": "2025-08-02 05:23:54",
-          "difficulties": [
-            {
-              "beatmap_id": "4945746",
-              "version": "Meownma",
-              "difficultyrating": "5.09992",
-              "mode": "3",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2408389",
-          "title": "Maigo no Haien",
-          "artist": "Kikuo",
-          "creator": "menphiss",
-          "approved_date": "2025-09-17 18:02:37",
-          "difficulties": [
-            {
-              "beatmap_id": "5227802",
-              "version": "Easy",
-              "difficultyrating": "1.49788",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5227803",
-              "version": "Enma's Normal",
-              "difficultyrating": "1.95907",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5227804",
-              "version": "Hard",
-              "difficultyrating": "2.67152",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5227805",
-              "version": "Life is a Carousel",
-              "difficultyrating": "3.37771",
-              "mode": "3",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2119933",
-          "title": "Moonlight Sonata 3rd Movement (meganeko Remix) (2022 Ver.)",
-          "artist": "Beethoven",
-          "creator": "menphiss",
-          "approved_date": "2025-10-01 23:24:08",
-          "difficulties": [
-            {
-              "beatmap_id": "4453849",
-              "version": "6K // Allegro",
-              "difficultyrating": "4.9972",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5168162",
-              "version": "4K // Enma's Presto",
-              "difficultyrating": "4.85981",
-              "mode": "3",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2424356",
-          "title": "MARENOL",
-          "artist": "LeaF",
-          "creator": "menphiss",
-          "approved_date": "2025-11-16 12:27:23",
-          "difficulties": [
-            {
-              "beatmap_id": "5276832",
-              "version": "Advanced",
-              "difficultyrating": "1.88306",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5276833",
-              "version": "Easy",
-              "difficultyrating": "1.24852",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5276834",
-              "version": "Enma's Hyper",
-              "difficultyrating": "2.53137",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5276835",
-              "version": "Hard",
-              "difficultyrating": "2.29951",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5276836",
-              "version": "NEURASTHENIA",
-              "difficultyrating": "4.09493",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5276837",
-              "version": "Normal",
-              "difficultyrating": "1.63469",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5311549",
-              "version": "Insane",
-              "difficultyrating": "3.38103",
-              "mode": "3",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2074956",
-          "title": "Please, Give Me A Lover feat. Lee SaYa",
-          "artist": "Warak",
-          "creator": "menphiss",
-          "approved_date": "2025-12-30 21:46:30",
-          "difficulties": [
-            {
-              "beatmap_id": "4343369",
-              "version": "Christmas~",
-              "difficultyrating": "4.08073",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4343370",
-              "version": "DmX's Hard",
-              "difficultyrating": "3.28717",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4369353",
-              "version": "Normal",
-              "difficultyrating": "1.93168",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5431814",
-              "version": "Enma's Advanced",
-              "difficultyrating": "2.54305",
-              "mode": "3",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "1808439",
-          "title": "TALALALALALALALALALALALAAAAA LALAAAAAAAAAAAAA (Epic Ver.)",
-          "artist": "Hoshimachi Suisei",
-          "creator": "menphiss",
-          "approved_date": "2026-03-01 20:02:15",
-          "difficulties": [
-            {
-              "beatmap_id": "3708796",
-              "version": "The Last Comet In This Universe",
-              "difficultyrating": "3.48772",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "3708797",
-              "version": "Hard",
-              "difficultyrating": "2.72625",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "3708798",
-              "version": "ThisYuzu's Normal",
-              "difficultyrating": "1.99704",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5529074",
-              "version": "BL5's Easy",
-              "difficultyrating": "1.69039",
-              "mode": "3",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "1638266",
-          "title": "Loonboon",
-          "artist": "Laura Shigihara",
-          "creator": "menphiss",
-          "approved_date": "2026-03-03 10:05:38",
-          "difficulties": [
-            {
-              "beatmap_id": "3343881",
-              "version": "I'M THE ANGRY PUMPKIN",
-              "difficultyrating": "3.23497",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "3343882",
-              "version": "Normal",
-              "difficultyrating": "1.78402",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "3343883",
-              "version": "ThisYuzu's Easy",
-              "difficultyrating": "1.22765",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "3358080",
-              "version": "ThisYuzu's Hard",
-              "difficultyrating": "2.50977",
-              "mode": "3",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2425534",
-          "title": "The Nightmare Woods (Run Run Rottytops!)",
-          "artist": "Jake Kaufman",
-          "creator": "menphiss",
-          "approved_date": "2026-03-26 15:41:44",
-          "difficulties": [
-            {
-              "beatmap_id": "5279914",
-              "version": "Ive never played Shantae",
-              "difficultyrating": "3.90961",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5280007",
-              "version": "Easy",
-              "difficultyrating": "1.45787",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5280008",
-              "version": "Hard",
-              "difficultyrating": "2.55893",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5280009",
-              "version": "Normal",
-              "difficultyrating": "1.89322",
-              "mode": "3",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2448783",
-          "title": "Promise ~Reprise~ (Piano Ver.)",
-          "artist": "Myuu",
-          "creator": "menphiss",
-          "approved_date": "2026-04-11 12:24:57",
-          "difficulties": [
-            {
-              "beatmap_id": "5346755",
-              "version": "7K Hard // Despair",
-              "difficultyrating": "2.40404",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5346756",
-              "version": "7K Normal // A Simple Word",
-              "difficultyrating": "1.53097",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5363811",
-              "version": "8K ASAHINA'S Hard // Silent F",
-              "difficultyrating": "2.07108",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5363812",
-              "version": "8K ASAHINA'S Normal // Nightmare",
-              "difficultyrating": "1.26114",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5363813",
-              "version": "9K DUELODER's Hard // Attempt At Redemption",
-              "difficultyrating": "2.37537",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5579605",
-              "version": "9K Normal // No Name",
-              "difficultyrating": "1.49845",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5584693",
-              "version": "6K matero's Hard // Guilt",
-              "difficultyrating": "2.43492",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5588735",
-              "version": "6K matero's Normal // Fog",
-              "difficultyrating": "1.55104",
-              "mode": "3",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2425601",
-          "title": "Peer Gynt",
-          "artist": "cYsmix",
-          "creator": "menphiss",
-          "approved_date": "2026-05-20 12:47:11",
-          "difficulties": [
-            {
-              "beatmap_id": "5280048",
-              "version": "Echoes of Madness",
-              "difficultyrating": "3.86407",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5280049",
-              "version": "Ema's Whispers of Dread",
-              "difficultyrating": "3.51948",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5280050",
-              "version": "Hard",
-              "difficultyrating": "2.47676",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5280051",
-              "version": "Normal",
-              "difficultyrating": "1.84658",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5317108",
-              "version": "Insane",
-              "difficultyrating": "2.95334",
-              "mode": "3",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2396967",
-          "title": "Oshi Shinobu",
-          "artist": "Akiri",
-          "creator": "menphiss",
-          "approved_date": "2026-05-28 02:04:23",
-          "difficulties": [
-            {
-              "beatmap_id": "5193599",
-              "version": "Hard",
-              "difficultyrating": "2.88174",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5193600",
-              "version": "My Own Revenge",
-              "difficultyrating": "3.86125",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5193601",
-              "version": "Normal",
-              "difficultyrating": "2.22016",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5197198",
-              "version": "Ema's Before It All",
-              "difficultyrating": "3.91044",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5610666",
-              "version": "Insane",
-              "difficultyrating": "3.69741",
-              "mode": "3",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2452777",
-          "title": "Shooting Gallery",
-          "artist": "Kondo Koji",
-          "creator": "menphiss",
-          "approved_date": "2026-06-02 01:42:05",
-          "difficulties": [
-            {
-              "beatmap_id": "5358752",
-              "version": "6k Easy // Bombs",
-              "difficultyrating": "1.26646",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5358753",
-              "version": "6k Enma's Hard // Bomb Bag Upgrade",
-              "difficultyrating": "2.26238",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5358754",
-              "version": "6k Insane // Heart Piece",
-              "difficultyrating": "2.7897",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5358755",
-              "version": "6k Normal // Bombchus",
-              "difficultyrating": "1.71032",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5358756",
-              "version": "8k Easy // Green Rupee",
-              "difficultyrating": "1.25682",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5358757",
-              "version": "8k Enma's Hard // Red Rupee",
-              "difficultyrating": "2.19928",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5358758",
-              "version": "8k Insane // Purple Rupee",
-              "difficultyrating": "2.68699",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5358759",
-              "version": "8k Normal // Blue Rupee",
-              "difficultyrating": "1.72807",
-              "mode": "3",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2559592",
-          "title": "Etazhi",
-          "artist": "ANGUISH, deepins & ily",
-          "creator": "menphiss",
-          "approved_date": "2026-06-14 22:43:54",
-          "difficulties": [
-            {
-              "beatmap_id": "5687746",
-              "version": "Advanced",
-              "difficultyrating": "2.63742",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5687747",
-              "version": "Mimo etazhi",
-              "difficultyrating": "4.69741",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5687748",
-              "version": "Intermediate",
-              "difficultyrating": "1.8396",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5687749",
-              "version": "Hard",
-              "difficultyrating": "3.40815",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5687750",
-              "version": "Insane",
-              "difficultyrating": "4.30253",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5687751",
-              "version": "Normal",
-              "difficultyrating": "2.28317",
-              "mode": "3",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2566836",
-          "title": "Insight",
-          "artist": "Haywyre",
-          "creator": "menphiss",
-          "approved_date": "2026-07-06 20:02:36",
-          "difficulties": [
-            {
-              "beatmap_id": "5710337",
-              "version": "New Knowledge",
-              "difficultyrating": "4.14082",
+              "difficultyrating": "2.42335",
               "mode": "3",
               "isGuestDiff": false
             }
@@ -21731,30 +21349,68 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "1923689",
-          "title": "Tanukichi no Bouken",
-          "artist": "MAKOOTO",
+          "beatmapset_id": "2566836",
+          "title": "Insight",
+          "artist": "Haywyre",
           "creator": "menphiss",
-          "approved_date": "2026-07-12 11:06:09",
+          "approved_date": "2026-07-06 20:02:36",
           "difficulties": [
             {
-              "beatmap_id": "3971256",
-              "version": "DO-DON-DO-DON-DON-DON! PEKO-CHAN!!!",
-              "difficultyrating": "2.72",
+              "beatmap_id": "5710337",
+              "version": "New Knowledge",
+              "difficultyrating": "4.14082",
+              "mode": "3",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2559592",
+          "title": "Etazhi",
+          "artist": "ANGUISH, deepins & ily",
+          "creator": "menphiss",
+          "approved_date": "2026-06-14 22:43:54",
+          "difficulties": [
+            {
+              "beatmap_id": "5687746",
+              "version": "Advanced",
+              "difficultyrating": "2.63742",
               "mode": "3",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5610721",
-              "version": "BL5's Normal",
-              "difficultyrating": "1.68246",
+              "beatmap_id": "5687747",
+              "version": "Mimo etazhi",
+              "difficultyrating": "4.69741",
               "mode": "3",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5610722",
+              "beatmap_id": "5687748",
+              "version": "Intermediate",
+              "difficultyrating": "1.8396",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5687749",
               "version": "Hard",
-              "difficultyrating": "2.42335",
+              "difficultyrating": "3.40815",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5687750",
+              "version": "Insane",
+              "difficultyrating": "4.30253",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5687751",
+              "version": "Normal",
+              "difficultyrating": "2.28317",
               "mode": "3",
               "isGuestDiff": false
             }
@@ -21762,16 +21418,65 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "2136188",
-          "title": "SYSTEM ERROR",
-          "artist": "Laur",
+          "beatmapset_id": "2452777",
+          "title": "Shooting Gallery",
+          "artist": "Kondo Koji",
           "creator": "menphiss",
-          "approved_date": "2026-08-04 12:02:28",
+          "approved_date": "2026-06-02 01:42:05",
           "difficulties": [
             {
-              "beatmap_id": "4495065",
-              "version": "Console.log(\">>>error bm8gaGF5IGZpZGVvcwo=\")",
-              "difficultyrating": "5.26461",
+              "beatmap_id": "5358752",
+              "version": "6k Easy // Bombs",
+              "difficultyrating": "1.26646",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5358753",
+              "version": "6k Enma's Hard // Bomb Bag Upgrade",
+              "difficultyrating": "2.26238",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5358754",
+              "version": "6k Insane // Heart Piece",
+              "difficultyrating": "2.7897",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5358755",
+              "version": "6k Normal // Bombchus",
+              "difficultyrating": "1.71032",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5358756",
+              "version": "8k Easy // Green Rupee",
+              "difficultyrating": "1.25682",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5358757",
+              "version": "8k Enma's Hard // Red Rupee",
+              "difficultyrating": "2.19928",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5358758",
+              "version": "8k Insane // Purple Rupee",
+              "difficultyrating": "2.68699",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5358759",
+              "version": "8k Normal // Blue Rupee",
+              "difficultyrating": "1.72807",
               "mode": "3",
               "isGuestDiff": false
             }
@@ -21779,162 +21484,626 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "2559113",
-          "title": "Oracle",
-          "artist": "cYsmix & Nhato",
+          "beatmapset_id": "2396967",
+          "title": "Oshi Shinobu",
+          "artist": "Akiri",
           "creator": "menphiss",
-          "approved_date": "2026-08-18 07:05:37",
+          "approved_date": "2026-05-28 02:04:23",
           "difficulties": [
             {
-              "beatmap_id": "5686512",
-              "version": "Prognostication",
-              "difficultyrating": "3.80634",
-              "mode": "3",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true,
-          "favourite_count": "32",
-          "playcount": "2206"
-        },
-        {
-          "beatmapset_id": "2569938",
-          "title": "If You Feel My Love (Chaow Mix)",
-          "artist": "Blaxy Girls",
-          "creator": "menphiss",
-          "approved_date": "2026-08-22 17:42:15",
-          "difficulties": [
-            {
-              "beatmap_id": "5718937",
-              "version": "Dzar03's Hard",
-              "difficultyrating": "3.11426",
+              "beatmap_id": "5193599",
+              "version": "Hard",
+              "difficultyrating": "2.88174",
               "mode": "3",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5718938",
-              "version": "I Don't Need You To Succeed",
-              "difficultyrating": "4.03372",
+              "beatmap_id": "5193600",
+              "version": "My Own Revenge",
+              "difficultyrating": "3.86125",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5193601",
+              "version": "Normal",
+              "difficultyrating": "2.22016",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5197198",
+              "version": "Ema's Before It All",
+              "difficultyrating": "3.91044",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5610666",
+              "version": "Insane",
+              "difficultyrating": "3.69741",
               "mode": "3",
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "124",
-          "playcount": "17201"
+          "isOwnMapset": true
         },
         {
-          "beatmapset_id": "2640112",
-          "title": "Feel The Melody",
-          "artist": "S3RL feat. Sara",
+          "beatmapset_id": "2425601",
+          "title": "Peer Gynt",
+          "artist": "cYsmix",
           "creator": "menphiss",
-          "approved_date": "2026-11-12 23:23:51",
+          "approved_date": "2026-05-20 12:47:11",
           "difficulties": [
             {
-              "beatmap_id": "5952973",
-              "version": "Let The Bass Kick!",
-              "difficultyrating": "4.41318",
+              "beatmap_id": "5280048",
+              "version": "Echoes of Madness",
+              "difficultyrating": "3.86407",
               "mode": "3",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5956256",
-              "version": "NikoSek's Insane",
-              "difficultyrating": "4.01928",
+              "beatmap_id": "5280049",
+              "version": "Ema's Whispers of Dread",
+              "difficultyrating": "3.51948",
               "mode": "3",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5960305",
-              "version": "ApioRojizo's Hard",
-              "difficultyrating": "3.13531",
+              "beatmap_id": "5280050",
+              "version": "Hard",
+              "difficultyrating": "2.47676",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5280051",
+              "version": "Normal",
+              "difficultyrating": "1.84658",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5317108",
+              "version": "Insane",
+              "difficultyrating": "2.95334",
               "mode": "3",
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "260",
-          "playcount": "26688"
+          "isOwnMapset": true
         },
         {
-          "beatmapset_id": "2497265",
+          "beatmapset_id": "2448783",
+          "title": "Promise ~Reprise~ (Piano Ver.)",
+          "artist": "Myuu",
+          "creator": "menphiss",
+          "approved_date": "2026-04-11 12:24:57",
+          "difficulties": [
+            {
+              "beatmap_id": "5346755",
+              "version": "7K Hard // Despair",
+              "difficultyrating": "2.40404",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5346756",
+              "version": "7K Normal // A Simple Word",
+              "difficultyrating": "1.53097",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5363811",
+              "version": "8K ASAHINA'S Hard // Silent F",
+              "difficultyrating": "2.07108",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5363812",
+              "version": "8K ASAHINA'S Normal // Nightmare",
+              "difficultyrating": "1.26114",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5363813",
+              "version": "9K DUELODER's Hard // Attempt At Redemption",
+              "difficultyrating": "2.37537",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5579605",
+              "version": "9K Normal // No Name",
+              "difficultyrating": "1.49845",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5584693",
+              "version": "6K matero's Hard // Guilt",
+              "difficultyrating": "2.43492",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5588735",
+              "version": "6K matero's Normal // Fog",
+              "difficultyrating": "1.55104",
+              "mode": "3",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2425534",
+          "title": "The Nightmare Woods (Run Run Rottytops!)",
+          "artist": "Jake Kaufman",
+          "creator": "menphiss",
+          "approved_date": "2026-03-26 15:41:44",
+          "difficulties": [
+            {
+              "beatmap_id": "5279914",
+              "version": "Ive never played Shantae",
+              "difficultyrating": "3.90961",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5280007",
+              "version": "Easy",
+              "difficultyrating": "1.45787",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5280008",
+              "version": "Hard",
+              "difficultyrating": "2.55893",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5280009",
+              "version": "Normal",
+              "difficultyrating": "1.89322",
+              "mode": "3",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "1638266",
+          "title": "Loonboon",
+          "artist": "Laura Shigihara",
+          "creator": "menphiss",
+          "approved_date": "2026-03-03 10:05:38",
+          "difficulties": [
+            {
+              "beatmap_id": "3343881",
+              "version": "I'M THE ANGRY PUMPKIN",
+              "difficultyrating": "3.23497",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "3343882",
+              "version": "Normal",
+              "difficultyrating": "1.78402",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "3343883",
+              "version": "ThisYuzu's Easy",
+              "difficultyrating": "1.22765",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "3358080",
+              "version": "ThisYuzu's Hard",
+              "difficultyrating": "2.50977",
+              "mode": "3",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "1808439",
+          "title": "TALALALALALALALALALALALAAAAA LALAAAAAAAAAAAAA (Epic Ver.)",
+          "artist": "Hoshimachi Suisei",
+          "creator": "menphiss",
+          "approved_date": "2026-03-01 20:02:15",
+          "difficulties": [
+            {
+              "beatmap_id": "3708796",
+              "version": "The Last Comet In This Universe",
+              "difficultyrating": "3.48772",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "3708797",
+              "version": "Hard",
+              "difficultyrating": "2.72625",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "3708798",
+              "version": "ThisYuzu's Normal",
+              "difficultyrating": "1.99704",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5529074",
+              "version": "BL5's Easy",
+              "difficultyrating": "1.69039",
+              "mode": "3",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2074956",
+          "title": "Please, Give Me A Lover feat. Lee SaYa",
+          "artist": "Warak",
+          "creator": "menphiss",
+          "approved_date": "2025-12-30 21:46:30",
+          "difficulties": [
+            {
+              "beatmap_id": "4343369",
+              "version": "Christmas~",
+              "difficultyrating": "4.08073",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4343370",
+              "version": "DmX's Hard",
+              "difficultyrating": "3.28717",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4369353",
+              "version": "Normal",
+              "difficultyrating": "1.93168",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5431814",
+              "version": "Enma's Advanced",
+              "difficultyrating": "2.54305",
+              "mode": "3",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2424356",
+          "title": "MARENOL",
+          "artist": "LeaF",
+          "creator": "menphiss",
+          "approved_date": "2025-11-16 12:27:23",
+          "difficulties": [
+            {
+              "beatmap_id": "5276832",
+              "version": "Advanced",
+              "difficultyrating": "1.88306",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5276833",
+              "version": "Easy",
+              "difficultyrating": "1.24852",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5276834",
+              "version": "Enma's Hyper",
+              "difficultyrating": "2.53137",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5276835",
+              "version": "Hard",
+              "difficultyrating": "2.29951",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5276836",
+              "version": "NEURASTHENIA",
+              "difficultyrating": "4.09493",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5276837",
+              "version": "Normal",
+              "difficultyrating": "1.63469",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5311549",
+              "version": "Insane",
+              "difficultyrating": "3.38103",
+              "mode": "3",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2119933",
+          "title": "Moonlight Sonata 3rd Movement (meganeko Remix) (2022 Ver.)",
+          "artist": "Beethoven",
+          "creator": "menphiss",
+          "approved_date": "2025-10-01 23:24:08",
+          "difficulties": [
+            {
+              "beatmap_id": "4453849",
+              "version": "6K // Allegro",
+              "difficultyrating": "4.9972",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5168162",
+              "version": "4K // Enma's Presto",
+              "difficultyrating": "4.85981",
+              "mode": "3",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2408389",
+          "title": "Maigo no Haien",
+          "artist": "Kikuo",
+          "creator": "menphiss",
+          "approved_date": "2025-09-17 18:02:37",
+          "difficulties": [
+            {
+              "beatmap_id": "5227802",
+              "version": "Easy",
+              "difficultyrating": "1.49788",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5227803",
+              "version": "Enma's Normal",
+              "difficultyrating": "1.95907",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5227804",
+              "version": "Hard",
+              "difficultyrating": "2.67152",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5227805",
+              "version": "Life is a Carousel",
+              "difficultyrating": "3.37771",
+              "mode": "3",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2311665",
+          "title": "shadows of cats",
+          "artist": "Camellia",
+          "creator": "menphiss",
+          "approved_date": "2025-08-02 05:23:54",
+          "difficulties": [
+            {
+              "beatmap_id": "4945746",
+              "version": "Meownma",
+              "difficultyrating": "5.09992",
+              "mode": "3",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2382921",
           "title": "Eden",
           "artist": "cYsmix",
           "creator": "menphiss",
-          "approved_date": "2026-11-15 17:41:23",
+          "approved_date": "2025-07-14 00:24:23",
           "difficulties": [
             {
-              "beatmap_id": "5490780",
-              "version": "Another // Revitalizing Daydreaming",
-              "difficultyrating": "3.85301",
+              "beatmap_id": "5152133",
+              "version": "Neon Reverie",
+              "difficultyrating": "3.61061",
               "mode": "3",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5499132",
-              "version": "Insane // Mirage Pulse",
-              "difficultyrating": "3.13348",
+              "beatmap_id": "5152134",
+              "version": "Enma's Easy",
+              "difficultyrating": "1.48646",
               "mode": "3",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5833436",
-              "version": "Enma's Easy // Digital Aurora",
-              "difficultyrating": "1.42027",
+              "beatmap_id": "5152135",
+              "version": "Hard",
+              "difficultyrating": "2.71163",
               "mode": "3",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5833437",
-              "version": "Hard // Luminous Grove",
-              "difficultyrating": "2.65725",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5833438",
-              "version": "Normal // Neon Horizon",
-              "difficultyrating": "2.09568",
+              "beatmap_id": "5152136",
+              "version": "Normal",
+              "difficultyrating": "2.0929",
               "mode": "3",
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "144",
-          "playcount": "21983"
+          "isOwnMapset": true
         },
         {
-          "beatmapset_id": "2536560",
-          "title": "Feliz Pascoa pra todos voces apesar de ninguem ter me mandado chocolates",
-          "artist": "Maffalda",
+          "beatmapset_id": "2361354",
+          "title": "Arcade Busters",
+          "artist": "cYsmix",
           "creator": "menphiss",
-          "approved_date": "2026-11-23 06:40:56",
+          "approved_date": "2025-06-08 19:05:23",
           "difficulties": [
             {
-              "beatmap_id": "5610692",
-              "version": "DANDO O MEU MELHOR",
-              "difficultyrating": "4.42726",
+              "beatmap_id": "5089487",
+              "version": "Combo Breaker",
+              "difficultyrating": "4.16669",
               "mode": "3",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5610693",
-              "version": "HARD",
-              "difficultyrating": "2.39654",
+              "beatmap_id": "5089488",
+              "version": "Easy",
+              "difficultyrating": "1.2988",
               "mode": "3",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5610694",
-              "version": "HYPER",
-              "difficultyrating": "3.15412",
+              "beatmap_id": "5089489",
+              "version": "Enma's Hard",
+              "difficultyrating": "3.0448",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5089490",
+              "version": "Normal",
+              "difficultyrating": "2.19828",
               "mode": "3",
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "91",
-          "playcount": "29364"
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2107018",
+          "title": "Merry Snowy Fantasy feat. Hanon",
+          "artist": "mustie=DC",
+          "creator": "menphiss",
+          "approved_date": "2025-03-10 00:42:46",
+          "difficulties": [
+            {
+              "beatmap_id": "4421584",
+              "version": "Caro's Normal",
+              "difficultyrating": "1.91695",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4421585",
+              "version": "Christmas Fantasy",
+              "difficultyrating": "4.20732",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4421586",
+              "version": "Ottenst's Hard",
+              "difficultyrating": "2.71028",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4627266",
+              "version": "Nina's Insane",
+              "difficultyrating": "3.21015",
+              "mode": "3",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "1964687",
+          "title": "Chik Habit",
+          "artist": "The Flashbulb",
+          "creator": "menphiss",
+          "approved_date": "2024-11-12 05:42:06",
+          "difficulties": [
+            {
+              "beatmap_id": "4073856",
+              "version": "APRL03's Insane",
+              "difficultyrating": "4.74166",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4073857",
+              "version": "Fixed",
+              "difficultyrating": "5.40765",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4096376",
+              "version": "ThisYuzu's Hard",
+              "difficultyrating": "3.52438",
+              "mode": "3",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "953252",
+          "title": "JoJo Sono Chi no Kioku ~end of THE WORLD~ (TV Size)",
+          "artist": "JO*STARS ~TOMMY, Coda, JIN~",
+          "creator": "menphiss",
+          "approved_date": "2022-09-22 04:05:32",
+          "difficulties": [
+            {
+              "beatmap_id": "1990342",
+              "version": "Hard",
+              "difficultyrating": "3.0244",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "1990343",
+              "version": "THE WORLD",
+              "difficultyrating": "4.18578",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "1990344",
+              "version": "Normal",
+              "difficultyrating": "1.80239",
+              "mode": "3",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
         }
       ],
       "guestDifficulties": [],
@@ -21946,7 +22115,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 107
       },
-      "lastUpdated": "2026-12-16T13:20:03.598Z"
+      "lastUpdated": "2026-12-30T09:09:16.570Z"
     },
     {
       "user_id": "5938161",
@@ -26055,810 +26224,30 @@
       ],
       "beatmapsets": [
         {
-          "beatmapset_id": "519474",
-          "title": "Endgame",
-          "artist": "Muzzy",
+          "beatmapset_id": "1316773",
+          "title": "Doro no Bunzai de Watashi dake no Taisetsu o Ubaouda nante",
+          "artist": "TUYU",
           "creator": "gaston_2199",
-          "approved_date": "2016-12-25 09:40:04",
+          "approved_date": "2021-02-04 15:03:14",
           "difficulties": [
             {
-              "beatmap_id": "1103553",
-              "version": "Continue?",
-              "difficultyrating": "4.95647",
-              "mode": "1",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "536955",
-          "title": "Blinded In Chains",
-          "artist": "Avenged Sevenfold",
-          "creator": "gaston_2199",
-          "approved_date": "2017-06-26 20:00:05",
-          "difficulties": [
-            {
-              "beatmap_id": "1138034",
-              "version": "Chaos",
-              "difficultyrating": "5.98088",
-              "mode": "1",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "556098",
-          "title": "Tsukinami",
-          "artist": "Kanon Wakeshima",
-          "creator": "gaston_2199",
-          "approved_date": "2017-10-08 12:20:05",
-          "difficulties": [
-            {
-              "beatmap_id": "1176959",
+              "beatmap_id": "2728335",
               "version": "Inner Oni",
-              "difficultyrating": "4.33696",
+              "difficultyrating": "5.51598",
               "mode": "1",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "1177208",
-              "version": "Futsuu",
-              "difficultyrating": "1.83296",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "1177258",
-              "version": "Kantan",
-              "difficultyrating": "1.18216",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "1195006",
-              "version": "Muzukashii",
-              "difficultyrating": "2.80178",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "1286354",
+              "beatmap_id": "2731217",
               "version": "Oni",
-              "difficultyrating": "3.50881",
-              "mode": "1",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "587602",
-          "title": "The Pretender",
-          "artist": "Infected Mushroom",
-          "creator": "gaston_2199",
-          "approved_date": "2017-11-03 21:20:39",
-          "difficulties": [
-            {
-              "beatmap_id": "1244241",
-              "version": "Infected Oni",
-              "difficultyrating": "6.14027",
+              "difficultyrating": "4.37245",
               "mode": "1",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "1244293",
-              "version": "Lince's Deceived",
-              "difficultyrating": "6.2056",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "608613",
-          "title": "Gabriel Drop Kick",
-          "artist": "Tomita Miyu, Onishi Saori, Ohzora Naomi, Hanazawa Kana",
-          "creator": "gaston_2199",
-          "approved_date": "2018-04-22 00:00:06",
-          "difficulties": [
-            {
-              "beatmap_id": "1285329",
-              "version": "Muzukashii",
-              "difficultyrating": "2.76577",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "1285330",
-              "version": "Oni",
-              "difficultyrating": "3.48136",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "1285331",
-              "version": "Inner Tenshi",
-              "difficultyrating": "4.37343",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "1465040",
+              "beatmap_id": "2734136",
               "version": "Futsuu",
-              "difficultyrating": "1.7013",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "1465041",
-              "version": "Kantan",
-              "difficultyrating": "1.20612",
-              "mode": "1",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "568250",
-          "title": "Rain",
-          "artist": "Asterisk",
-          "creator": "gaston_2199",
-          "approved_date": "2018-05-04 19:40:03",
-          "difficulties": [
-            {
-              "beatmap_id": "1204254",
-              "version": "Raindrop",
-              "difficultyrating": "5.28592",
-              "mode": "1",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "679269",
-          "title": "crossing field",
-          "artist": "LiSA",
-          "creator": "gaston_2199",
-          "approved_date": "2018-11-10 12:00:03",
-          "difficulties": [
-            {
-              "beatmap_id": "1436180",
-              "version": "Inner Oni",
-              "difficultyrating": "4.71671",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "1452454",
-              "version": "Kantan",
-              "difficultyrating": "1.28548",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "1453141",
-              "version": "Futsuu",
-              "difficultyrating": "1.96078",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "1453142",
-              "version": "Muzukashii",
-              "difficultyrating": "3.19318",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "1476226",
-              "version": "Nardo's Oni",
-              "difficultyrating": "4.25194",
-              "mode": "1",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "626667",
-          "title": "Countdown to the Blue",
-          "artist": "TRakker",
-          "creator": "gaston_2199",
-          "approved_date": "2019-05-19 10:00:03",
-          "difficulties": [
-            {
-              "beatmap_id": "1320755",
-              "version": "Oni",
-              "difficultyrating": "4.94197",
-              "mode": "1",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "949124",
-          "title": "Exit This Earth's Estratosphere",
-          "artist": "Camellia feat. Carlos Menem",
-          "creator": "gaston_2199",
-          "approved_date": "2020-03-23 21:03:49",
-          "difficulties": [
-            {
-              "beatmap_id": "1981961",
-              "version": "Desde Argentina en Japon",
-              "difficultyrating": "6.50798",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "1983969",
-              "version": "En Una Hora y Media",
-              "difficultyrating": "5.70334",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "2136816",
-              "version": "Futsuu",
-              "difficultyrating": "1.92541",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "2136817",
-              "version": "Kantan",
-              "difficultyrating": "1.30576",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "2136818",
-              "version": "Muzukashii",
-              "difficultyrating": "2.97201",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "2136819",
-              "version": "Oni",
-              "difficultyrating": "4.09542",
-              "mode": "1",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "639998",
-          "title": "M.I.A.",
-          "artist": "Avenged Sevenfold",
-          "creator": "gaston_2199",
-          "approved_date": "2020-04-14 02:22:38",
-          "difficulties": [
-            {
-              "beatmap_id": "1357236",
-              "version": "Battleground",
-              "difficultyrating": "6.07197",
-              "mode": "1",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "1123501",
-          "title": "cash machine go!",
-          "artist": "Kola Kid",
-          "creator": "gaston_2199",
-          "approved_date": "2020-04-14 06:43:36",
-          "difficulties": [
-            {
-              "beatmap_id": "2347722",
-              "version": "Inner Oni",
-              "difficultyrating": "6.35732",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "2348520",
-              "version": "Oni",
-              "difficultyrating": "4.4481",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "2349761",
-              "version": "Muzukashii",
-              "difficultyrating": "3.58479",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "2371757",
-              "version": "Futsuu",
-              "difficultyrating": "2.23725",
-              "mode": "1",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "1033681",
-          "title": "Dream Catcher (feat. Charlotte Haining)",
-          "artist": "Rameses B",
-          "creator": "gaston_2199",
-          "approved_date": "2020-05-24 19:03:04",
-          "difficulties": [
-            {
-              "beatmap_id": "2161266",
-              "version": "Follow Your Dreams",
-              "difficultyrating": "5.17856",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "2161267",
-              "version": "Futsuu",
-              "difficultyrating": "1.79667",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "2161268",
-              "version": "Kantan",
-              "difficultyrating": "1.12044",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "2161269",
-              "version": "Muzukashii",
-              "difficultyrating": "2.69511",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "2444046",
-              "version": "Oni",
-              "difficultyrating": "3.80856",
-              "mode": "1",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "631515",
-          "title": "own the sky (el poco maro Remix)",
-          "artist": "m-flo + Bella Blue",
-          "creator": "gaston_2199",
-          "approved_date": "2020-06-04 21:25:35",
-          "difficulties": [
-            {
-              "beatmap_id": "1336137",
-              "version": "Lively",
-              "difficultyrating": "4.76693",
-              "mode": "1",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "1133442",
-          "title": "Ketsarku Mozgalom",
-          "artist": "Venetian Snares",
-          "creator": "gaston_2199",
-          "approved_date": "2020-06-11 08:41:05",
-          "difficulties": [
-            {
-              "beatmap_id": "2367173",
-              "version": "Boldogsag",
-              "difficultyrating": "6.53437",
-              "mode": "1",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "1176079",
-          "title": "Kanata ni Mau wa Sakura no Senritsu",
-          "artist": "Rohi",
-          "creator": "gaston_2199",
-          "approved_date": "2020-07-08 19:23:34",
-          "difficulties": [
-            {
-              "beatmap_id": "2452988",
-              "version": "Inner Oni",
-              "difficultyrating": "5.25374",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "2453150",
-              "version": "Futsuu",
-              "difficultyrating": "2.29383",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "2453151",
-              "version": "Muzukashii",
-              "difficultyrating": "3.47242",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "2453152",
-              "version": "Oni",
-              "difficultyrating": "4.52592",
-              "mode": "1",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "757379",
-          "title": "Mikansei Stride (TV Size)",
-          "artist": "Codama Saori",
-          "creator": "gaston_2199",
-          "approved_date": "2020-07-14 20:47:06",
-          "difficulties": [
-            {
-              "beatmap_id": "1593305",
-              "version": "Oni",
-              "difficultyrating": "3.60313",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "1593306",
-              "version": "Futsuu",
-              "difficultyrating": "1.8343",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "1593307",
-              "version": "Kantan",
-              "difficultyrating": "1.15054",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "1593308",
-              "version": "Muzukashii",
-              "difficultyrating": "2.64158",
-              "mode": "1",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "1233593",
-          "title": "YInMn Blue",
-          "artist": "siqlo",
-          "creator": "gaston_2199",
-          "approved_date": "2020-09-03 13:05:30",
-          "difficulties": [
-            {
-              "beatmap_id": "2564429",
-              "version": "Futsuu",
-              "difficultyrating": "1.87401",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "2564430",
-              "version": "Inner Oni",
-              "difficultyrating": "5.51331",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "2564431",
-              "version": "Kantan",
-              "difficultyrating": "1.18989",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "2564432",
-              "version": "Muzukashii",
-              "difficultyrating": "3.01926",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "2564433",
-              "version": "Oni",
-              "difficultyrating": "3.89285",
-              "mode": "1",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "1176086",
-          "title": "Onis Keyboard",
-          "artist": "pm04034",
-          "creator": "gaston_2199",
-          "approved_date": "2020-09-20 21:02:58",
-          "difficulties": [
-            {
-              "beatmap_id": "2453006",
-              "version": "pianitox",
-              "difficultyrating": "7.59711",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "2536573",
-              "version": "oni",
-              "difficultyrating": "4.30564",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "2537920",
-              "version": "muzukashii",
-              "difficultyrating": "3.25001",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "2537967",
-              "version": "futsuu",
-              "difficultyrating": "2.12271",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "2537968",
-              "version": "kantan",
-              "difficultyrating": "1.37398",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "2567128",
-              "version": "beginner",
-              "difficultyrating": "0.865392",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "2568919",
-              "version": "mid's inner oni",
-              "difficultyrating": "5.5403",
-              "mode": "1",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "1254735",
-          "title": "Run*2 Run To You!!",
-          "artist": "Umeboshi Chazuke",
-          "creator": "gaston_2199",
-          "approved_date": "2020-10-02 21:05:05",
-          "difficulties": [
-            {
-              "beatmap_id": "2607700",
-              "version": "Inner Oni",
-              "difficultyrating": "6.30608",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "2608988",
-              "version": "Shoshinsha",
-              "difficultyrating": "0.926037",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "2608989",
-              "version": "Futsuu",
-              "difficultyrating": "2.16996",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "2608990",
-              "version": "Kantan",
-              "difficultyrating": "1.48273",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "2608991",
-              "version": "Muzukashii",
-              "difficultyrating": "3.35322",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "2608992",
-              "version": "Oni",
-              "difficultyrating": "4.64422",
-              "mode": "1",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "1020856",
-          "title": "Marolio le da sabor a tu vida (Marolio)",
-          "artist": "Asspera",
-          "creator": "gaston_2199",
-          "approved_date": "2020-10-14 19:23:50",
-          "difficulties": [
-            {
-              "beatmap_id": "2136030",
-              "version": "Futsuu",
-              "difficultyrating": "2.02979",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "2136031",
-              "version": "Inner Oni",
-              "difficultyrating": "5.1568",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "2136032",
-              "version": "Kantan",
-              "difficultyrating": "1.27451",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "2136033",
-              "version": "Muzukashii",
-              "difficultyrating": "2.88555",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "2136034",
-              "version": "Oni",
-              "difficultyrating": "4.02718",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "2136044",
-              "version": "Mid's Oni",
-              "difficultyrating": "4.32648",
-              "mode": "1",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "1176963",
-          "title": "humanly",
-          "artist": "Mahiru",
-          "creator": "gaston_2199",
-          "approved_date": "2020-12-19 05:02:29",
-          "difficulties": [
-            {
-              "beatmap_id": "2454660",
-              "version": "Inner Oni",
-              "difficultyrating": "6.13323",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "2456201",
-              "version": "Oni",
-              "difficultyrating": "4.77372",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "2456865",
-              "version": "Shoshinsha",
-              "difficultyrating": "0.964719",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "2456866",
-              "version": "Futsuu",
-              "difficultyrating": "2.2101",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "2456867",
-              "version": "Kantan",
-              "difficultyrating": "1.49821",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "2456868",
-              "version": "Muzukashii",
-              "difficultyrating": "3.12144",
-              "mode": "1",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "575072",
-          "title": "Hot Right Now (Radio Edit)",
-          "artist": "DJ Fresh feat. Rita Ora",
-          "creator": "gaston_2199",
-          "approved_date": "2021-01-05 03:22:36",
-          "difficulties": [
-            {
-              "beatmap_id": "1217847",
-              "version": "Inner Oni",
-              "difficultyrating": "4.32787",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "1221605",
-              "version": "Kantan",
-              "difficultyrating": "1.18452",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "1221606",
-              "version": "Muzukashii",
-              "difficultyrating": "2.7635",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "1344760",
-              "version": "Futsuu",
-              "difficultyrating": "1.89796",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "2446994",
-              "version": "Stingy's Oni",
-              "difficultyrating": "3.82502",
-              "mode": "1",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "718996",
-          "title": "Infinite Memory Overwrite",
-          "artist": "JACKALQ~1.EXE infected by ROTTEEN.DM",
-          "creator": "gaston_2199",
-          "approved_date": "2021-01-07 12:02:23",
-          "difficulties": [
-            {
-              "beatmap_id": "1518402",
-              "version": "Infected Memories",
-              "difficultyrating": "5.82872",
+              "difficultyrating": "1.92024",
               "mode": "1",
               "isGuestDiff": false
             }
@@ -26925,30 +26314,810 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "1316773",
-          "title": "Doro no Bunzai de Watashi dake no Taisetsu o Ubaouda nante",
-          "artist": "TUYU",
+          "beatmapset_id": "718996",
+          "title": "Infinite Memory Overwrite",
+          "artist": "JACKALQ~1.EXE infected by ROTTEEN.DM",
           "creator": "gaston_2199",
-          "approved_date": "2021-02-04 15:03:14",
+          "approved_date": "2021-01-07 12:02:23",
           "difficulties": [
             {
-              "beatmap_id": "2728335",
+              "beatmap_id": "1518402",
+              "version": "Infected Memories",
+              "difficultyrating": "5.82872",
+              "mode": "1",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "575072",
+          "title": "Hot Right Now (Radio Edit)",
+          "artist": "DJ Fresh feat. Rita Ora",
+          "creator": "gaston_2199",
+          "approved_date": "2021-01-05 03:22:36",
+          "difficulties": [
+            {
+              "beatmap_id": "1217847",
               "version": "Inner Oni",
-              "difficultyrating": "5.51598",
+              "difficultyrating": "4.32787",
               "mode": "1",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "2731217",
-              "version": "Oni",
-              "difficultyrating": "4.37245",
+              "beatmap_id": "1221605",
+              "version": "Kantan",
+              "difficultyrating": "1.18452",
               "mode": "1",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "2734136",
+              "beatmap_id": "1221606",
+              "version": "Muzukashii",
+              "difficultyrating": "2.7635",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "1344760",
               "version": "Futsuu",
-              "difficultyrating": "1.92024",
+              "difficultyrating": "1.89796",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "2446994",
+              "version": "Stingy's Oni",
+              "difficultyrating": "3.82502",
+              "mode": "1",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "1176963",
+          "title": "humanly",
+          "artist": "Mahiru",
+          "creator": "gaston_2199",
+          "approved_date": "2020-12-19 05:02:29",
+          "difficulties": [
+            {
+              "beatmap_id": "2454660",
+              "version": "Inner Oni",
+              "difficultyrating": "6.13323",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "2456201",
+              "version": "Oni",
+              "difficultyrating": "4.77372",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "2456865",
+              "version": "Shoshinsha",
+              "difficultyrating": "0.964719",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "2456866",
+              "version": "Futsuu",
+              "difficultyrating": "2.2101",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "2456867",
+              "version": "Kantan",
+              "difficultyrating": "1.49821",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "2456868",
+              "version": "Muzukashii",
+              "difficultyrating": "3.12144",
+              "mode": "1",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "1020856",
+          "title": "Marolio le da sabor a tu vida (Marolio)",
+          "artist": "Asspera",
+          "creator": "gaston_2199",
+          "approved_date": "2020-10-14 19:23:50",
+          "difficulties": [
+            {
+              "beatmap_id": "2136030",
+              "version": "Futsuu",
+              "difficultyrating": "2.02979",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "2136031",
+              "version": "Inner Oni",
+              "difficultyrating": "5.1568",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "2136032",
+              "version": "Kantan",
+              "difficultyrating": "1.27451",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "2136033",
+              "version": "Muzukashii",
+              "difficultyrating": "2.88555",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "2136034",
+              "version": "Oni",
+              "difficultyrating": "4.02718",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "2136044",
+              "version": "Mid's Oni",
+              "difficultyrating": "4.32648",
+              "mode": "1",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "1254735",
+          "title": "Run*2 Run To You!!",
+          "artist": "Umeboshi Chazuke",
+          "creator": "gaston_2199",
+          "approved_date": "2020-10-02 21:05:05",
+          "difficulties": [
+            {
+              "beatmap_id": "2607700",
+              "version": "Inner Oni",
+              "difficultyrating": "6.30608",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "2608988",
+              "version": "Shoshinsha",
+              "difficultyrating": "0.926037",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "2608989",
+              "version": "Futsuu",
+              "difficultyrating": "2.16996",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "2608990",
+              "version": "Kantan",
+              "difficultyrating": "1.48273",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "2608991",
+              "version": "Muzukashii",
+              "difficultyrating": "3.35322",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "2608992",
+              "version": "Oni",
+              "difficultyrating": "4.64422",
+              "mode": "1",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "1176086",
+          "title": "Onis Keyboard",
+          "artist": "pm04034",
+          "creator": "gaston_2199",
+          "approved_date": "2020-09-20 21:02:58",
+          "difficulties": [
+            {
+              "beatmap_id": "2453006",
+              "version": "pianitox",
+              "difficultyrating": "7.59711",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "2536573",
+              "version": "oni",
+              "difficultyrating": "4.30564",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "2537920",
+              "version": "muzukashii",
+              "difficultyrating": "3.25001",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "2537967",
+              "version": "futsuu",
+              "difficultyrating": "2.12271",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "2537968",
+              "version": "kantan",
+              "difficultyrating": "1.37398",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "2567128",
+              "version": "beginner",
+              "difficultyrating": "0.865392",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "2568919",
+              "version": "mid's inner oni",
+              "difficultyrating": "5.5403",
+              "mode": "1",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "1233593",
+          "title": "YInMn Blue",
+          "artist": "siqlo",
+          "creator": "gaston_2199",
+          "approved_date": "2020-09-03 13:05:30",
+          "difficulties": [
+            {
+              "beatmap_id": "2564429",
+              "version": "Futsuu",
+              "difficultyrating": "1.87401",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "2564430",
+              "version": "Inner Oni",
+              "difficultyrating": "5.51331",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "2564431",
+              "version": "Kantan",
+              "difficultyrating": "1.18989",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "2564432",
+              "version": "Muzukashii",
+              "difficultyrating": "3.01926",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "2564433",
+              "version": "Oni",
+              "difficultyrating": "3.89285",
+              "mode": "1",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "757379",
+          "title": "Mikansei Stride (TV Size)",
+          "artist": "Codama Saori",
+          "creator": "gaston_2199",
+          "approved_date": "2020-07-14 20:47:06",
+          "difficulties": [
+            {
+              "beatmap_id": "1593305",
+              "version": "Oni",
+              "difficultyrating": "3.60313",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "1593306",
+              "version": "Futsuu",
+              "difficultyrating": "1.8343",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "1593307",
+              "version": "Kantan",
+              "difficultyrating": "1.15054",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "1593308",
+              "version": "Muzukashii",
+              "difficultyrating": "2.64158",
+              "mode": "1",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "1176079",
+          "title": "Kanata ni Mau wa Sakura no Senritsu",
+          "artist": "Rohi",
+          "creator": "gaston_2199",
+          "approved_date": "2020-07-08 19:23:34",
+          "difficulties": [
+            {
+              "beatmap_id": "2452988",
+              "version": "Inner Oni",
+              "difficultyrating": "5.25374",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "2453150",
+              "version": "Futsuu",
+              "difficultyrating": "2.29383",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "2453151",
+              "version": "Muzukashii",
+              "difficultyrating": "3.47242",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "2453152",
+              "version": "Oni",
+              "difficultyrating": "4.52592",
+              "mode": "1",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "1133442",
+          "title": "Ketsarku Mozgalom",
+          "artist": "Venetian Snares",
+          "creator": "gaston_2199",
+          "approved_date": "2020-06-11 08:41:05",
+          "difficulties": [
+            {
+              "beatmap_id": "2367173",
+              "version": "Boldogsag",
+              "difficultyrating": "6.53437",
+              "mode": "1",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "631515",
+          "title": "own the sky (el poco maro Remix)",
+          "artist": "m-flo + Bella Blue",
+          "creator": "gaston_2199",
+          "approved_date": "2020-06-04 21:25:35",
+          "difficulties": [
+            {
+              "beatmap_id": "1336137",
+              "version": "Lively",
+              "difficultyrating": "4.76693",
+              "mode": "1",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "1033681",
+          "title": "Dream Catcher (feat. Charlotte Haining)",
+          "artist": "Rameses B",
+          "creator": "gaston_2199",
+          "approved_date": "2020-05-24 19:03:04",
+          "difficulties": [
+            {
+              "beatmap_id": "2161266",
+              "version": "Follow Your Dreams",
+              "difficultyrating": "5.17856",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "2161267",
+              "version": "Futsuu",
+              "difficultyrating": "1.79667",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "2161268",
+              "version": "Kantan",
+              "difficultyrating": "1.12044",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "2161269",
+              "version": "Muzukashii",
+              "difficultyrating": "2.69511",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "2444046",
+              "version": "Oni",
+              "difficultyrating": "3.80856",
+              "mode": "1",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "1123501",
+          "title": "cash machine go!",
+          "artist": "Kola Kid",
+          "creator": "gaston_2199",
+          "approved_date": "2020-04-14 06:43:36",
+          "difficulties": [
+            {
+              "beatmap_id": "2347722",
+              "version": "Inner Oni",
+              "difficultyrating": "6.35732",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "2348520",
+              "version": "Oni",
+              "difficultyrating": "4.4481",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "2349761",
+              "version": "Muzukashii",
+              "difficultyrating": "3.58479",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "2371757",
+              "version": "Futsuu",
+              "difficultyrating": "2.23725",
+              "mode": "1",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "639998",
+          "title": "M.I.A.",
+          "artist": "Avenged Sevenfold",
+          "creator": "gaston_2199",
+          "approved_date": "2020-04-14 02:22:38",
+          "difficulties": [
+            {
+              "beatmap_id": "1357236",
+              "version": "Battleground",
+              "difficultyrating": "6.07197",
+              "mode": "1",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "949124",
+          "title": "Exit This Earth's Estratosphere",
+          "artist": "Camellia feat. Carlos Menem",
+          "creator": "gaston_2199",
+          "approved_date": "2020-03-23 21:03:49",
+          "difficulties": [
+            {
+              "beatmap_id": "1981961",
+              "version": "Desde Argentina en Japon",
+              "difficultyrating": "6.50798",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "1983969",
+              "version": "En Una Hora y Media",
+              "difficultyrating": "5.70334",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "2136816",
+              "version": "Futsuu",
+              "difficultyrating": "1.92541",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "2136817",
+              "version": "Kantan",
+              "difficultyrating": "1.30576",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "2136818",
+              "version": "Muzukashii",
+              "difficultyrating": "2.97201",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "2136819",
+              "version": "Oni",
+              "difficultyrating": "4.09542",
+              "mode": "1",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "626667",
+          "title": "Countdown to the Blue",
+          "artist": "TRakker",
+          "creator": "gaston_2199",
+          "approved_date": "2019-05-19 10:00:03",
+          "difficulties": [
+            {
+              "beatmap_id": "1320755",
+              "version": "Oni",
+              "difficultyrating": "4.94197",
+              "mode": "1",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "679269",
+          "title": "crossing field",
+          "artist": "LiSA",
+          "creator": "gaston_2199",
+          "approved_date": "2018-11-10 12:00:03",
+          "difficulties": [
+            {
+              "beatmap_id": "1436180",
+              "version": "Inner Oni",
+              "difficultyrating": "4.71671",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "1452454",
+              "version": "Kantan",
+              "difficultyrating": "1.28548",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "1453141",
+              "version": "Futsuu",
+              "difficultyrating": "1.96078",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "1453142",
+              "version": "Muzukashii",
+              "difficultyrating": "3.19318",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "1476226",
+              "version": "Nardo's Oni",
+              "difficultyrating": "4.25194",
+              "mode": "1",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "568250",
+          "title": "Rain",
+          "artist": "Asterisk",
+          "creator": "gaston_2199",
+          "approved_date": "2018-05-04 19:40:03",
+          "difficulties": [
+            {
+              "beatmap_id": "1204254",
+              "version": "Raindrop",
+              "difficultyrating": "5.28592",
+              "mode": "1",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "608613",
+          "title": "Gabriel Drop Kick",
+          "artist": "Tomita Miyu, Onishi Saori, Ohzora Naomi, Hanazawa Kana",
+          "creator": "gaston_2199",
+          "approved_date": "2018-04-22 00:00:06",
+          "difficulties": [
+            {
+              "beatmap_id": "1285329",
+              "version": "Muzukashii",
+              "difficultyrating": "2.76577",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "1285330",
+              "version": "Oni",
+              "difficultyrating": "3.48136",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "1285331",
+              "version": "Inner Tenshi",
+              "difficultyrating": "4.37343",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "1465040",
+              "version": "Futsuu",
+              "difficultyrating": "1.7013",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "1465041",
+              "version": "Kantan",
+              "difficultyrating": "1.20612",
+              "mode": "1",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "587602",
+          "title": "The Pretender",
+          "artist": "Infected Mushroom",
+          "creator": "gaston_2199",
+          "approved_date": "2017-11-03 21:20:39",
+          "difficulties": [
+            {
+              "beatmap_id": "1244241",
+              "version": "Infected Oni",
+              "difficultyrating": "6.14027",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "1244293",
+              "version": "Lince's Deceived",
+              "difficultyrating": "6.2056",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "556098",
+          "title": "Tsukinami",
+          "artist": "Kanon Wakeshima",
+          "creator": "gaston_2199",
+          "approved_date": "2017-10-08 12:20:05",
+          "difficulties": [
+            {
+              "beatmap_id": "1176959",
+              "version": "Inner Oni",
+              "difficultyrating": "4.33696",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "1177208",
+              "version": "Futsuu",
+              "difficultyrating": "1.83296",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "1177258",
+              "version": "Kantan",
+              "difficultyrating": "1.18216",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "1195006",
+              "version": "Muzukashii",
+              "difficultyrating": "2.80178",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "1286354",
+              "version": "Oni",
+              "difficultyrating": "3.50881",
+              "mode": "1",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "536955",
+          "title": "Blinded In Chains",
+          "artist": "Avenged Sevenfold",
+          "creator": "gaston_2199",
+          "approved_date": "2017-06-26 20:00:05",
+          "difficulties": [
+            {
+              "beatmap_id": "1138034",
+              "version": "Chaos",
+              "difficultyrating": "5.98088",
+              "mode": "1",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "519474",
+          "title": "Endgame",
+          "artist": "Muzzy",
+          "creator": "gaston_2199",
+          "approved_date": "2016-12-25 09:40:04",
+          "difficulties": [
+            {
+              "beatmap_id": "1103553",
+              "version": "Continue?",
+              "difficultyrating": "4.95647",
               "mode": "1",
               "isGuestDiff": false
             }
@@ -26965,7 +27134,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 93
       },
-      "lastUpdated": "2026-12-16T13:20:03.598Z"
+      "lastUpdated": "2026-12-30T09:09:16.570Z"
     },
     {
       "user_id": "570042",
@@ -30782,20 +30951,240 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 71
       },
-      "lastUpdated": "2026-12-16T13:20:03.598Z"
+      "lastUpdated": "2026-12-30T09:09:16.570Z"
     },
     {
       "user_id": "1255920",
       "username": "Lost The Lights",
       "aliases": [],
       "country": "AR",
-      "rankedBeatmaps": 50,
-      "rankedBeatmapsets": 15,
-      "ownBeatmapsets": 15,
+      "rankedBeatmaps": 55,
+      "rankedBeatmapsets": 16,
+      "ownBeatmapsets": 16,
       "guestBeatmapsets": 0,
       "totalGuestDiffs": 0,
       "ownDifficulties": 50,
       "beatmaps": [
+        {
+          "beatmapset_id": "2474390",
+          "beatmap_id": "5423603",
+          "approved": "1",
+          "total_length": "161",
+          "hit_length": "132",
+          "version": "Inner Oni",
+          "file_md5": "c9f766dde6eb2fe90d7ab063536dc478",
+          "diff_size": "5",
+          "diff_overall": "6",
+          "diff_approach": "5",
+          "diff_drain": "6",
+          "mode": "1",
+          "count_normal": "823",
+          "count_slider": "0",
+          "count_spinner": "0",
+          "submit_date": "2025-12-06 04:51:44",
+          "approved_date": "2026-12-29 04:22:33",
+          "last_update": "2026-12-22 04:00:47",
+          "artist": "Various Artists",
+          "artist_unicode": "Various Artists",
+          "title": "Tracen Ondo",
+          "title_unicode": "トレセン音頭",
+          "creator": "Lost The Lights",
+          "creator_id": "1255920",
+          "bpm": "165",
+          "source": "ウマ娘 プリティーダービー",
+          "tags": "wth wthbro myosotica svkona killer3_14 -uchidayo- hivan111 ltl umamusume pretty derby video game japanese pop jpop j-pop female vocalists vocals ナリタブライアン narita brian 衣川里佳 rika kinugawa マヤノトップガン mayano top gun 星谷美緒 mio hoshitani アドマイヤベガ admire vega 咲々木瞳 hitomi sasaki イナリワン inari one 井上遥乃 haruno inoue サトノダイヤモンド satono diamond 立花日菜 hina tachibana キタサンブラック kitasan black 矢野妃菜喜 hinaki yano ヤエノムテキ yaeno muteki 日原あゆみ ayumi hinohara サクラローレル sakura laurel 真野美月 mizuki mano ナリタトップロード narita top road 中村カンナ kanna nakamura サトノクラウン satono crown 鈴代紗弓 sayumi suzushiro シュヴァルグラン cheval grand 夏吉ゆうこ yuko natsuyoshi ネオユニヴァース neo universe 白石晴香 haruka shiraishi ヒシミラクル hishi miracle 春日さくら sakura kasuga",
+          "genre_id": "5",
+          "language_id": "3",
+          "favourite_count": "15",
+          "rating": "10",
+          "storyboard": "0",
+          "video": "0",
+          "download_unavailable": "0",
+          "audio_unavailable": "0",
+          "playcount": "201",
+          "passcount": "49",
+          "packs": null,
+          "max_combo": "823",
+          "diff_aim": null,
+          "diff_speed": null,
+          "difficultyrating": "4.50484"
+        },
+        {
+          "beatmapset_id": "2474390",
+          "beatmap_id": "5788412",
+          "approved": "1",
+          "total_length": "161",
+          "hit_length": "132",
+          "version": "Oni",
+          "file_md5": "8c0c6d2d00a5d96c3052fe560b32d85c",
+          "diff_size": "3",
+          "diff_overall": "5.5",
+          "diff_approach": "9",
+          "diff_drain": "5.5",
+          "mode": "1",
+          "count_normal": "638",
+          "count_slider": "0",
+          "count_spinner": "0",
+          "submit_date": "2025-12-06 04:51:44",
+          "approved_date": "2026-12-29 04:22:33",
+          "last_update": "2026-12-22 04:00:47",
+          "artist": "Various Artists",
+          "artist_unicode": "Various Artists",
+          "title": "Tracen Ondo",
+          "title_unicode": "トレセン音頭",
+          "creator": "Lost The Lights",
+          "creator_id": "1255920",
+          "bpm": "165",
+          "source": "ウマ娘 プリティーダービー",
+          "tags": "wth wthbro myosotica svkona killer3_14 -uchidayo- hivan111 ltl umamusume pretty derby video game japanese pop jpop j-pop female vocalists vocals ナリタブライアン narita brian 衣川里佳 rika kinugawa マヤノトップガン mayano top gun 星谷美緒 mio hoshitani アドマイヤベガ admire vega 咲々木瞳 hitomi sasaki イナリワン inari one 井上遥乃 haruno inoue サトノダイヤモンド satono diamond 立花日菜 hina tachibana キタサンブラック kitasan black 矢野妃菜喜 hinaki yano ヤエノムテキ yaeno muteki 日原あゆみ ayumi hinohara サクラローレル sakura laurel 真野美月 mizuki mano ナリタトップロード narita top road 中村カンナ kanna nakamura サトノクラウン satono crown 鈴代紗弓 sayumi suzushiro シュヴァルグラン cheval grand 夏吉ゆうこ yuko natsuyoshi ネオユニヴァース neo universe 白石晴香 haruka shiraishi ヒシミラクル hishi miracle 春日さくら sakura kasuga",
+          "genre_id": "5",
+          "language_id": "3",
+          "favourite_count": "15",
+          "rating": "10",
+          "storyboard": "0",
+          "video": "0",
+          "download_unavailable": "0",
+          "audio_unavailable": "0",
+          "playcount": "40",
+          "passcount": "13",
+          "packs": null,
+          "max_combo": "638",
+          "diff_aim": null,
+          "diff_speed": null,
+          "difficultyrating": "3.58169"
+        },
+        {
+          "beatmapset_id": "2474390",
+          "beatmap_id": "5808184",
+          "approved": "1",
+          "total_length": "161",
+          "hit_length": "132",
+          "version": "Hivan's Muzukashii",
+          "file_md5": "95e4d9b43350ad03650734d4d5bf6137",
+          "diff_size": "2",
+          "diff_overall": "5",
+          "diff_approach": "10",
+          "diff_drain": "6",
+          "mode": "1",
+          "count_normal": "509",
+          "count_slider": "0",
+          "count_spinner": "0",
+          "submit_date": "2025-12-06 04:51:44",
+          "approved_date": "2026-12-29 04:22:33",
+          "last_update": "2026-12-22 04:00:47",
+          "artist": "Various Artists",
+          "artist_unicode": "Various Artists",
+          "title": "Tracen Ondo",
+          "title_unicode": "トレセン音頭",
+          "creator": "Lost The Lights",
+          "creator_id": "1255920",
+          "bpm": "165",
+          "source": "ウマ娘 プリティーダービー",
+          "tags": "wth wthbro myosotica svkona killer3_14 -uchidayo- hivan111 ltl umamusume pretty derby video game japanese pop jpop j-pop female vocalists vocals ナリタブライアン narita brian 衣川里佳 rika kinugawa マヤノトップガン mayano top gun 星谷美緒 mio hoshitani アドマイヤベガ admire vega 咲々木瞳 hitomi sasaki イナリワン inari one 井上遥乃 haruno inoue サトノダイヤモンド satono diamond 立花日菜 hina tachibana キタサンブラック kitasan black 矢野妃菜喜 hinaki yano ヤエノムテキ yaeno muteki 日原あゆみ ayumi hinohara サクラローレル sakura laurel 真野美月 mizuki mano ナリタトップロード narita top road 中村カンナ kanna nakamura サトノクラウン satono crown 鈴代紗弓 sayumi suzushiro シュヴァルグラン cheval grand 夏吉ゆうこ yuko natsuyoshi ネオユニヴァース neo universe 白石晴香 haruka shiraishi ヒシミラクル hishi miracle 春日さくら sakura kasuga",
+          "genre_id": "5",
+          "language_id": "3",
+          "favourite_count": "15",
+          "rating": "10",
+          "storyboard": "0",
+          "video": "0",
+          "download_unavailable": "0",
+          "audio_unavailable": "0",
+          "playcount": "67",
+          "passcount": "23",
+          "packs": null,
+          "max_combo": "509",
+          "diff_aim": null,
+          "diff_speed": null,
+          "difficultyrating": "2.87606"
+        },
+        {
+          "beatmapset_id": "2474390",
+          "beatmap_id": "5808362",
+          "approved": "1",
+          "total_length": "161",
+          "hit_length": "131",
+          "version": "Myo's Futsuu",
+          "file_md5": "8fdf517d2efcce9d6c4568707f8edea7",
+          "diff_size": "5",
+          "diff_overall": "4",
+          "diff_approach": "5",
+          "diff_drain": "7",
+          "mode": "1",
+          "count_normal": "420",
+          "count_slider": "0",
+          "count_spinner": "0",
+          "submit_date": "2025-12-06 04:51:44",
+          "approved_date": "2026-12-29 04:22:33",
+          "last_update": "2026-12-22 04:00:47",
+          "artist": "Various Artists",
+          "artist_unicode": "Various Artists",
+          "title": "Tracen Ondo",
+          "title_unicode": "トレセン音頭",
+          "creator": "Lost The Lights",
+          "creator_id": "1255920",
+          "bpm": "165",
+          "source": "ウマ娘 プリティーダービー",
+          "tags": "wth wthbro myosotica svkona killer3_14 -uchidayo- hivan111 ltl umamusume pretty derby video game japanese pop jpop j-pop female vocalists vocals ナリタブライアン narita brian 衣川里佳 rika kinugawa マヤノトップガン mayano top gun 星谷美緒 mio hoshitani アドマイヤベガ admire vega 咲々木瞳 hitomi sasaki イナリワン inari one 井上遥乃 haruno inoue サトノダイヤモンド satono diamond 立花日菜 hina tachibana キタサンブラック kitasan black 矢野妃菜喜 hinaki yano ヤエノムテキ yaeno muteki 日原あゆみ ayumi hinohara サクラローレル sakura laurel 真野美月 mizuki mano ナリタトップロード narita top road 中村カンナ kanna nakamura サトノクラウン satono crown 鈴代紗弓 sayumi suzushiro シュヴァルグラン cheval grand 夏吉ゆうこ yuko natsuyoshi ネオユニヴァース neo universe 白石晴香 haruka shiraishi ヒシミラクル hishi miracle 春日さくら sakura kasuga",
+          "genre_id": "5",
+          "language_id": "3",
+          "favourite_count": "15",
+          "rating": "10",
+          "storyboard": "0",
+          "video": "0",
+          "download_unavailable": "0",
+          "audio_unavailable": "0",
+          "playcount": "68",
+          "passcount": "16",
+          "packs": null,
+          "max_combo": "420",
+          "diff_aim": null,
+          "diff_speed": null,
+          "difficultyrating": "2.36138"
+        },
+        {
+          "beatmapset_id": "2474390",
+          "beatmap_id": "5945078",
+          "approved": "1",
+          "total_length": "161",
+          "hit_length": "131",
+          "version": "wth's Kantan",
+          "file_md5": "3b24d653b6c4b4e8cf29606aa5aff4af",
+          "diff_size": "5",
+          "diff_overall": "3",
+          "diff_approach": "5",
+          "diff_drain": "8",
+          "mode": "1",
+          "count_normal": "210",
+          "count_slider": "0",
+          "count_spinner": "1",
+          "submit_date": "2025-12-06 04:51:44",
+          "approved_date": "2026-12-29 04:22:33",
+          "last_update": "2026-12-22 04:00:47",
+          "artist": "Various Artists",
+          "artist_unicode": "Various Artists",
+          "title": "Tracen Ondo",
+          "title_unicode": "トレセン音頭",
+          "creator": "Lost The Lights",
+          "creator_id": "1255920",
+          "bpm": "165",
+          "source": "ウマ娘 プリティーダービー",
+          "tags": "wth wthbro myosotica svkona killer3_14 -uchidayo- hivan111 ltl umamusume pretty derby video game japanese pop jpop j-pop female vocalists vocals ナリタブライアン narita brian 衣川里佳 rika kinugawa マヤノトップガン mayano top gun 星谷美緒 mio hoshitani アドマイヤベガ admire vega 咲々木瞳 hitomi sasaki イナリワン inari one 井上遥乃 haruno inoue サトノダイヤモンド satono diamond 立花日菜 hina tachibana キタサンブラック kitasan black 矢野妃菜喜 hinaki yano ヤエノムテキ yaeno muteki 日原あゆみ ayumi hinohara サクラローレル sakura laurel 真野美月 mizuki mano ナリタトップロード narita top road 中村カンナ kanna nakamura サトノクラウン satono crown 鈴代紗弓 sayumi suzushiro シュヴァルグラン cheval grand 夏吉ゆうこ yuko natsuyoshi ネオユニヴァース neo universe 白石晴香 haruka shiraishi ヒシミラクル hishi miracle 春日さくら sakura kasuga",
+          "genre_id": "5",
+          "language_id": "3",
+          "favourite_count": "15",
+          "rating": "10",
+          "storyboard": "0",
+          "video": "0",
+          "download_unavailable": "0",
+          "audio_unavailable": "0",
+          "playcount": "100",
+          "passcount": "45",
+          "packs": null,
+          "max_combo": "210",
+          "diff_aim": null,
+          "diff_speed": null,
+          "difficultyrating": "1.30733"
+        },
         {
           "beatmapset_id": "2472953",
           "beatmap_id": "5418723",
@@ -33020,9 +33409,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "18",
-          "playcount": "246"
+          "isOwnMapset": true
         },
         {
           "beatmapset_id": "2615690",
@@ -33499,18 +33886,63 @@
             }
           ],
           "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2474390",
+          "title": "Tracen Ondo",
+          "artist": "Various Artists",
+          "creator": "Lost The Lights",
+          "approved_date": "2026-12-29 04:22:33",
+          "difficulties": [
+            {
+              "beatmap_id": "5423603",
+              "version": "Inner Oni",
+              "difficultyrating": "4.50484",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5788412",
+              "version": "Oni",
+              "difficultyrating": "3.58169",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5808184",
+              "version": "Hivan's Muzukashii",
+              "difficultyrating": "2.87606",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5808362",
+              "version": "Myo's Futsuu",
+              "difficultyrating": "2.36138",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5945078",
+              "version": "wth's Kantan",
+              "difficultyrating": "1.30733",
+              "mode": "1",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
         }
       ],
       "guestDifficulties": [],
       "stats": {
-        "totalBeatmaps": 50,
-        "totalBeatmapsets": 15,
-        "ownBeatmapsets": 15,
+        "totalBeatmaps": 55,
+        "totalBeatmapsets": 16,
+        "ownBeatmapsets": 16,
         "guestBeatmapsets": 0,
         "totalGuestDiffs": 0,
-        "ownDifficulties": 50
+        "ownDifficulties": 55
       },
-      "lastUpdated": "2026-12-16T13:20:03.598Z"
+      "lastUpdated": "2026-12-30T09:09:16.570Z"
     },
     {
       "user_id": "22504149",
@@ -35375,37 +35807,323 @@
       ],
       "beatmapsets": [
         {
-          "beatmapset_id": "2197851",
-          "title": "Memento (TV Size)",
-          "artist": "nonoc",
+          "beatmapset_id": "2603925",
+          "title": "Spark of Mayhem",
+          "artist": "Kobaryo feat. blaxervant",
           "creator": "LuroxS",
-          "approved_date": "2024-06-26 13:41:07",
+          "approved_date": "2026-11-29 04:04:57",
           "difficulties": [
             {
-              "beatmap_id": "4651053",
-              "version": "Futsuu",
-              "difficultyrating": "1.77827",
+              "beatmap_id": "5823825",
+              "version": "Edge of Insanity",
+              "difficultyrating": "8.31796",
               "mode": "1",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "4651054",
+              "beatmap_id": "5825240",
+              "version": "Hell Oni",
+              "difficultyrating": "7.43141",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5828864",
+              "version": "Inner Oni",
+              "difficultyrating": "6.30264",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5832422",
+              "version": "Oni",
+              "difficultyrating": "5.3724",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5842660",
+              "version": "2199's Muzukashii",
+              "difficultyrating": "4.31247",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5853429",
+              "version": "Fabri's Futsuu",
+              "difficultyrating": "2.97728",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5853430",
+              "version": "Zonda's Kantan",
+              "difficultyrating": "1.83803",
+              "mode": "1",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2521671",
+          "title": "Eternity",
+          "artist": "Yooh",
+          "creator": "LuroxS",
+          "approved_date": "2026-04-16 07:03:57",
+          "difficulties": [
+            {
+              "beatmap_id": "5566806",
+              "version": "Everlasting",
+              "difficultyrating": "7.28314",
+              "mode": "1",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2473472",
+          "title": "Eviternity",
+          "artist": "Xyris",
+          "creator": "LuroxS",
+          "approved_date": "2026-04-13 19:21:56",
+          "difficulties": [
+            {
+              "beatmap_id": "5421144",
+              "version": "Eternauta",
+              "difficultyrating": "7.06692",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5440411",
+              "version": "Inner Oni",
+              "difficultyrating": "6.30988",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5468797",
+              "version": "Oni",
+              "difficultyrating": "5.3023",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5486814",
               "version": "Muzukashii",
-              "difficultyrating": "2.42244",
+              "difficultyrating": "4.41777",
               "mode": "1",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "4651055",
-              "version": "Memories",
-              "difficultyrating": "3.10484",
+              "beatmap_id": "5487110",
+              "version": "Futsuu",
+              "difficultyrating": "3.0491",
+              "mode": "1",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2493653",
+          "title": "Gumbarlzo!",
+          "artist": "t+pazolite",
+          "creator": "LuroxS",
+          "approved_date": "2026-03-24 03:43:30",
+          "difficulties": [
+            {
+              "beatmap_id": "5480002",
+              "version": "I'LL DO MY BEST!",
+              "difficultyrating": "7.28139",
+              "mode": "1",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2416399",
+          "title": "A Cybernetic-Superluminal-Apocalyptic Post-War Divination",
+          "artist": "Xyris",
+          "creator": "LuroxS",
+          "approved_date": "2025-12-25 06:45:38",
+          "difficulties": [
+            {
+              "beatmap_id": "5252765",
+              "version": "The Rebellion of the Machines",
+              "difficultyrating": "7.34623",
+              "mode": "1",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2330279",
+          "title": "Weeaboo Spookfest II - Necro-Degeneracy",
+          "artist": "ReeK",
+          "creator": "LuroxS",
+          "approved_date": "2025-10-31 04:02:28",
+          "difficulties": [
+            {
+              "beatmap_id": "4998242",
+              "version": "Case File #727: Supernatural Murder",
+              "difficultyrating": "7.29546",
+              "mode": "1",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2351719",
+          "title": "Final Boss",
+          "artist": "Nitro Fun",
+          "creator": "LuroxS",
+          "approved_date": "2025-08-25 15:43:08",
+          "difficulties": [
+            {
+              "beatmap_id": "5061302",
+              "version": "01000111 01000001 01001101 01000101 01001111 01010110 01000101 01010010",
+              "difficultyrating": "5.42269",
+              "mode": "1",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2285335",
+          "title": "Elevator (Nightcore Mix)",
+          "artist": "Eliminate",
+          "creator": "LuroxS",
+          "approved_date": "2025-06-01 13:04:46",
+          "difficulties": [
+            {
+              "beatmap_id": "4874722",
+              "version": "Malfunction",
+              "difficultyrating": "5.8607",
               "mode": "1",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "4651088",
+              "beatmap_id": "5001536",
               "version": "Kantan",
-              "difficultyrating": "1.09925",
+              "difficultyrating": "1.45197",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5001537",
+              "version": "Oni",
+              "difficultyrating": "4.41739",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5002444",
+              "version": "Futsuu",
+              "difficultyrating": "2.34699",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5002445",
+              "version": "vzlen's Muzukashii",
+              "difficultyrating": "3.45916",
+              "mode": "1",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2196230",
+          "title": "Chrono Diver -PENDULUMs-",
+          "artist": "Nekomata L.E.D.Master+",
+          "creator": "LuroxS",
+          "approved_date": "2025-04-14 09:23:14",
+          "difficulties": [
+            {
+              "beatmap_id": "4647247",
+              "version": "EQUILIBRIUMs",
+              "difficultyrating": "6.25389",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4819432",
+              "version": "ONI",
+              "difficultyrating": "4.73461",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4820415",
+              "version": "MUZUKASHII",
+              "difficultyrating": "3.4818",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4822179",
+              "version": "FUTSUU",
+              "difficultyrating": "2.53374",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4824839",
+              "version": "KANTAN",
+              "difficultyrating": "1.48048",
+              "mode": "1",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2211073",
+          "title": "Nigra Ludia -Get & Play Senden-you Shouka-ban-",
+          "artist": "Akhuta rejected by Akhuta",
+          "creator": "LuroxS",
+          "approved_date": "2024-12-08 03:04:08",
+          "difficulties": [
+            {
+              "beatmap_id": "4683741",
+              "version": "Getto",
+              "difficultyrating": "5.86362",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4702963",
+              "version": "Muzukashii",
+              "difficultyrating": "3.48257",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4702964",
+              "version": "Oni",
+              "difficultyrating": "4.18327",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4704588",
+              "version": "Futsuu",
+              "difficultyrating": "2.32028",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4764323",
+              "version": "Kantan",
+              "difficultyrating": "1.3597",
               "mode": "1",
               "isGuestDiff": false
             }
@@ -35465,330 +36183,42 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "2211073",
-          "title": "Nigra Ludia -Get & Play Senden-you Shouka-ban-",
-          "artist": "Akhuta rejected by Akhuta",
+          "beatmapset_id": "2197851",
+          "title": "Memento (TV Size)",
+          "artist": "nonoc",
           "creator": "LuroxS",
-          "approved_date": "2024-12-08 03:04:08",
+          "approved_date": "2024-06-26 13:41:07",
           "difficulties": [
             {
-              "beatmap_id": "4683741",
-              "version": "Getto",
-              "difficultyrating": "5.86362",
+              "beatmap_id": "4651053",
+              "version": "Futsuu",
+              "difficultyrating": "1.77827",
               "mode": "1",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "4702963",
+              "beatmap_id": "4651054",
               "version": "Muzukashii",
-              "difficultyrating": "3.48257",
+              "difficultyrating": "2.42244",
               "mode": "1",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "4702964",
-              "version": "Oni",
-              "difficultyrating": "4.18327",
+              "beatmap_id": "4651055",
+              "version": "Memories",
+              "difficultyrating": "3.10484",
               "mode": "1",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "4704588",
-              "version": "Futsuu",
-              "difficultyrating": "2.32028",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4764323",
+              "beatmap_id": "4651088",
               "version": "Kantan",
-              "difficultyrating": "1.3597",
+              "difficultyrating": "1.09925",
               "mode": "1",
               "isGuestDiff": false
             }
           ],
           "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2196230",
-          "title": "Chrono Diver -PENDULUMs-",
-          "artist": "Nekomata L.E.D.Master+",
-          "creator": "LuroxS",
-          "approved_date": "2025-04-14 09:23:14",
-          "difficulties": [
-            {
-              "beatmap_id": "4647247",
-              "version": "EQUILIBRIUMs",
-              "difficultyrating": "6.25389",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4819432",
-              "version": "ONI",
-              "difficultyrating": "4.73461",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4820415",
-              "version": "MUZUKASHII",
-              "difficultyrating": "3.4818",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4822179",
-              "version": "FUTSUU",
-              "difficultyrating": "2.53374",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4824839",
-              "version": "KANTAN",
-              "difficultyrating": "1.48048",
-              "mode": "1",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2285335",
-          "title": "Elevator (Nightcore Mix)",
-          "artist": "Eliminate",
-          "creator": "LuroxS",
-          "approved_date": "2025-06-01 13:04:46",
-          "difficulties": [
-            {
-              "beatmap_id": "4874722",
-              "version": "Malfunction",
-              "difficultyrating": "5.8607",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5001536",
-              "version": "Kantan",
-              "difficultyrating": "1.45197",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5001537",
-              "version": "Oni",
-              "difficultyrating": "4.41739",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5002444",
-              "version": "Futsuu",
-              "difficultyrating": "2.34699",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5002445",
-              "version": "vzlen's Muzukashii",
-              "difficultyrating": "3.45916",
-              "mode": "1",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2351719",
-          "title": "Final Boss",
-          "artist": "Nitro Fun",
-          "creator": "LuroxS",
-          "approved_date": "2025-08-25 15:43:08",
-          "difficulties": [
-            {
-              "beatmap_id": "5061302",
-              "version": "01000111 01000001 01001101 01000101 01001111 01010110 01000101 01010010",
-              "difficultyrating": "5.42269",
-              "mode": "1",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2330279",
-          "title": "Weeaboo Spookfest II - Necro-Degeneracy",
-          "artist": "ReeK",
-          "creator": "LuroxS",
-          "approved_date": "2025-10-31 04:02:28",
-          "difficulties": [
-            {
-              "beatmap_id": "4998242",
-              "version": "Case File #727: Supernatural Murder",
-              "difficultyrating": "7.29546",
-              "mode": "1",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2416399",
-          "title": "A Cybernetic-Superluminal-Apocalyptic Post-War Divination",
-          "artist": "Xyris",
-          "creator": "LuroxS",
-          "approved_date": "2025-12-25 06:45:38",
-          "difficulties": [
-            {
-              "beatmap_id": "5252765",
-              "version": "The Rebellion of the Machines",
-              "difficultyrating": "7.34623",
-              "mode": "1",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2493653",
-          "title": "Gumbarlzo!",
-          "artist": "t+pazolite",
-          "creator": "LuroxS",
-          "approved_date": "2026-03-24 03:43:30",
-          "difficulties": [
-            {
-              "beatmap_id": "5480002",
-              "version": "I'LL DO MY BEST!",
-              "difficultyrating": "7.28139",
-              "mode": "1",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2473472",
-          "title": "Eviternity",
-          "artist": "Xyris",
-          "creator": "LuroxS",
-          "approved_date": "2026-04-13 19:21:56",
-          "difficulties": [
-            {
-              "beatmap_id": "5421144",
-              "version": "Eternauta",
-              "difficultyrating": "7.06692",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5440411",
-              "version": "Inner Oni",
-              "difficultyrating": "6.30988",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5468797",
-              "version": "Oni",
-              "difficultyrating": "5.3023",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5486814",
-              "version": "Muzukashii",
-              "difficultyrating": "4.41777",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5487110",
-              "version": "Futsuu",
-              "difficultyrating": "3.0491",
-              "mode": "1",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2521671",
-          "title": "Eternity",
-          "artist": "Yooh",
-          "creator": "LuroxS",
-          "approved_date": "2026-04-16 07:03:57",
-          "difficulties": [
-            {
-              "beatmap_id": "5566806",
-              "version": "Everlasting",
-              "difficultyrating": "7.28314",
-              "mode": "1",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2603925",
-          "title": "Spark of Mayhem",
-          "artist": "Kobaryo feat. blaxervant",
-          "creator": "LuroxS",
-          "approved_date": "2026-11-29 04:04:57",
-          "difficulties": [
-            {
-              "beatmap_id": "5823825",
-              "version": "Edge of Insanity",
-              "difficultyrating": "8.31796",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5825240",
-              "version": "Hell Oni",
-              "difficultyrating": "7.43141",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5828864",
-              "version": "Inner Oni",
-              "difficultyrating": "6.30264",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5832422",
-              "version": "Oni",
-              "difficultyrating": "5.3724",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5842660",
-              "version": "2199's Muzukashii",
-              "difficultyrating": "4.31247",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5853429",
-              "version": "Fabri's Futsuu",
-              "difficultyrating": "2.97728",
-              "mode": "1",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5853430",
-              "version": "Zonda's Kantan",
-              "difficultyrating": "1.83803",
-              "mode": "1",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true,
-          "favourite_count": "61",
-          "playcount": "2449"
         }
       ],
       "guestDifficulties": [],
@@ -35800,20 +36230,64 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 42
       },
-      "lastUpdated": "2026-12-16T13:20:03.598Z"
+      "lastUpdated": "2026-12-30T09:09:16.570Z"
     },
     {
       "user_id": "6707918",
       "username": "MaestroSplinter",
       "aliases": [],
       "country": "AR",
-      "rankedBeatmaps": 34,
-      "rankedBeatmapsets": 10,
-      "ownBeatmapsets": 10,
+      "rankedBeatmaps": 35,
+      "rankedBeatmapsets": 11,
+      "ownBeatmapsets": 11,
       "guestBeatmapsets": 0,
       "totalGuestDiffs": 0,
       "ownDifficulties": 27,
       "beatmaps": [
+        {
+          "beatmapset_id": "2617039",
+          "beatmap_id": "5869935",
+          "approved": "1",
+          "total_length": "518",
+          "hit_length": "468",
+          "version": "Masquerade",
+          "file_md5": "317e0da2a626b9dd3ae33f52a95b2285",
+          "diff_size": "4",
+          "diff_overall": "9.4",
+          "diff_approach": "9.8",
+          "diff_drain": "4.5",
+          "mode": "0",
+          "count_normal": "1776",
+          "count_slider": "1062",
+          "count_spinner": "3",
+          "submit_date": "2026-09-07 20:32:15",
+          "approved_date": "2026-12-26 16:04:45",
+          "last_update": "2026-12-22 22:32:53",
+          "artist": "THE BEAT WIZARD",
+          "artist_unicode": "THE BEAT WIZARD",
+          "title": "Rhapsody for the Regina in C minor, Op. 10",
+          "title_unicode": "Rhapsody for the Regina in C minor, Op. 10",
+          "creator": "MaestroSplinter",
+          "creator_id": "6707918",
+          "bpm": "200",
+          "source": "4 Digit World Cup 2026",
+          "tags": "raybean opus lince_cosmico julian alvarez 4 digit world cup 2026 4wc2026 original tb tie breaker gf grand finals lince cosmico megafan alty yeling mestrosplinter arthro linnune ilyne tenma saki ifz mejiro dober darkos pho electronic instrumental",
+          "genre_id": "10",
+          "language_id": "5",
+          "favourite_count": "73",
+          "rating": "9.66667",
+          "storyboard": "1",
+          "video": "1",
+          "download_unavailable": "0",
+          "audio_unavailable": "0",
+          "playcount": "989",
+          "passcount": "130",
+          "packs": null,
+          "max_combo": "4129",
+          "diff_aim": "4.32513",
+          "diff_speed": "3.83582",
+          "difficultyrating": "8.36416"
+        },
         {
           "beatmapset_id": "2508033",
           "beatmap_id": "5523908",
@@ -37649,18 +38123,35 @@
             }
           ],
           "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2617039",
+          "title": "Rhapsody for the Regina in C minor, Op. 10",
+          "artist": "THE BEAT WIZARD",
+          "creator": "MaestroSplinter",
+          "approved_date": "2026-12-26 16:04:45",
+          "difficulties": [
+            {
+              "beatmap_id": "5869935",
+              "version": "Masquerade",
+              "difficultyrating": "8.36416",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
         }
       ],
       "guestDifficulties": [],
       "stats": {
-        "totalBeatmaps": 34,
-        "totalBeatmapsets": 10,
-        "ownBeatmapsets": 10,
+        "totalBeatmaps": 35,
+        "totalBeatmapsets": 11,
+        "ownBeatmapsets": 11,
         "guestBeatmapsets": 0,
         "totalGuestDiffs": 0,
-        "ownDifficulties": 34
+        "ownDifficulties": 35
       },
-      "lastUpdated": "2026-12-16T13:20:03.598Z"
+      "lastUpdated": "2026-12-30T09:09:16.570Z"
     },
     {
       "user_id": "4937690",
@@ -38909,106 +39400,99 @@
       ],
       "beatmapsets": [
         {
-          "beatmapset_id": "1278575",
-          "title": "Kirameki (TV Size)",
-          "artist": "wacci",
+          "beatmapset_id": "1876396",
+          "title": "Dear You (DJ Genericname DnB Remix)",
+          "artist": "Yuzuki",
           "creator": "NekuMagetsu",
-          "approved_date": "2022-03-01 10:01:47",
+          "approved_date": "2026-12-01 00:44:58",
           "difficulties": [
             {
-              "beatmap_id": "2656176",
-              "version": "Orchestra",
-              "difficultyrating": "2.77119",
-              "mode": "1",
+              "beatmap_id": "4168692",
+              "version": "Dear Normal",
+              "difficultyrating": "2.19028",
+              "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "3271223",
-              "version": "Futsuu",
-              "difficultyrating": "1.60092",
-              "mode": "1",
+              "beatmap_id": "4938801",
+              "version": "Dear Neku",
+              "difficultyrating": "4.88613",
+              "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "3272676",
-              "version": "Jaltzu's Muzukashii",
-              "difficultyrating": "2.31535",
-              "mode": "1",
+              "beatmap_id": "4942837",
+              "version": "Dear Shadow (Easy)",
+              "difficultyrating": "1.80958",
+              "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "3483595",
-              "version": "Kantan",
-              "difficultyrating": "1.04521",
-              "mode": "1",
+              "beatmap_id": "5024689",
+              "version": "Dear SUISEI (Insane)",
+              "difficultyrating": "4.32299",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5130512",
+              "version": "Dear KeyWee (Hard)",
+              "difficultyrating": "3.49634",
+              "mode": "0",
               "isGuestDiff": false
             }
           ],
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "1501157",
-          "title": "Dango Dango Daikazoku (Drum and Bass Remix)",
-          "artist": "DJ Genericname",
+          "beatmapset_id": "2295361",
+          "title": "Akai Tsuki ~Story of Scarlett~",
+          "artist": "Yellow Zebra",
           "creator": "NekuMagetsu",
-          "approved_date": "2023-03-25 16:43:19",
+          "approved_date": "2026-05-07 21:42:13",
           "difficulties": [
             {
-              "beatmap_id": "3535449",
+              "beatmap_id": "4901942",
+              "version": "Lunatic",
+              "difficultyrating": "4.20385",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2334280",
+          "title": "Loop-the-Loop (TV Size)",
+          "artist": "KOTOKO",
+          "creator": "NekuMagetsu",
+          "approved_date": "2026-02-22 01:26:03",
+          "difficulties": [
+            {
+              "beatmap_id": "5009964",
+              "version": "Flying Saucer",
+              "difficultyrating": "4.07688",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5020979",
+              "version": "TheShadow's Easy",
+              "difficultyrating": "1.7848",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5150827",
               "version": "Normal",
-              "difficultyrating": "2.07378",
+              "difficultyrating": "2.0261",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "3628098",
-              "version": "Ninym's Hard",
-              "difficultyrating": "3.41572",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "3765951",
-              "version": "anpan",
-              "difficultyrating": "4.8998",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "3767532",
-              "version": "Easy",
-              "difficultyrating": "1.84119",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "3806831",
-              "version": "chaser01's Insane",
-              "difficultyrating": "4.43666",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2282492",
-          "title": "Koiiro no Yume",
-          "artist": "SOUND HOLIC feat. Meramipop",
-          "creator": "NekuMagetsu",
-          "approved_date": "2025-03-22 19:23:23",
-          "difficulties": [
-            {
-              "beatmap_id": "4866922",
-              "version": "Love Sign \"Master Spark\"",
-              "difficultyrating": "4.26656",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4883166",
-              "version": "lit120's Hard",
-              "difficultyrating": "3.24716",
+              "beatmap_id": "5188139",
+              "version": "Sonoda's Hard",
+              "difficultyrating": "3.14403",
               "mode": "0",
               "isGuestDiff": false
             }
@@ -39075,37 +39559,68 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "2334280",
-          "title": "Loop-the-Loop (TV Size)",
-          "artist": "KOTOKO",
+          "beatmapset_id": "2282492",
+          "title": "Koiiro no Yume",
+          "artist": "SOUND HOLIC feat. Meramipop",
           "creator": "NekuMagetsu",
-          "approved_date": "2026-02-22 01:26:03",
+          "approved_date": "2025-03-22 19:23:23",
           "difficulties": [
             {
-              "beatmap_id": "5009964",
-              "version": "Flying Saucer",
-              "difficultyrating": "4.07688",
+              "beatmap_id": "4866922",
+              "version": "Love Sign \"Master Spark\"",
+              "difficultyrating": "4.26656",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5020979",
-              "version": "TheShadow's Easy",
-              "difficultyrating": "1.7848",
+              "beatmap_id": "4883166",
+              "version": "lit120's Hard",
+              "difficultyrating": "3.24716",
               "mode": "0",
               "isGuestDiff": false
-            },
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "1501157",
+          "title": "Dango Dango Daikazoku (Drum and Bass Remix)",
+          "artist": "DJ Genericname",
+          "creator": "NekuMagetsu",
+          "approved_date": "2023-03-25 16:43:19",
+          "difficulties": [
             {
-              "beatmap_id": "5150827",
+              "beatmap_id": "3535449",
               "version": "Normal",
-              "difficultyrating": "2.0261",
+              "difficultyrating": "2.07378",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5188139",
-              "version": "Sonoda's Hard",
-              "difficultyrating": "3.14403",
+              "beatmap_id": "3628098",
+              "version": "Ninym's Hard",
+              "difficultyrating": "3.41572",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "3765951",
+              "version": "anpan",
+              "difficultyrating": "4.8998",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "3767532",
+              "version": "Easy",
+              "difficultyrating": "1.84119",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "3806831",
+              "version": "chaser01's Insane",
+              "difficultyrating": "4.43666",
               "mode": "0",
               "isGuestDiff": false
             }
@@ -39113,68 +39628,42 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "2295361",
-          "title": "Akai Tsuki ~Story of Scarlett~",
-          "artist": "Yellow Zebra",
+          "beatmapset_id": "1278575",
+          "title": "Kirameki (TV Size)",
+          "artist": "wacci",
           "creator": "NekuMagetsu",
-          "approved_date": "2026-05-07 21:42:13",
+          "approved_date": "2022-03-01 10:01:47",
           "difficulties": [
             {
-              "beatmap_id": "4901942",
-              "version": "Lunatic",
-              "difficultyrating": "4.20385",
-              "mode": "0",
+              "beatmap_id": "2656176",
+              "version": "Orchestra",
+              "difficultyrating": "2.77119",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "3271223",
+              "version": "Futsuu",
+              "difficultyrating": "1.60092",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "3272676",
+              "version": "Jaltzu's Muzukashii",
+              "difficultyrating": "2.31535",
+              "mode": "1",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "3483595",
+              "version": "Kantan",
+              "difficultyrating": "1.04521",
+              "mode": "1",
               "isGuestDiff": false
             }
           ],
           "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "1876396",
-          "title": "Dear You (DJ Genericname DnB Remix)",
-          "artist": "Yuzuki",
-          "creator": "NekuMagetsu",
-          "approved_date": "2026-12-01 00:44:58",
-          "difficulties": [
-            {
-              "beatmap_id": "4168692",
-              "version": "Dear Normal",
-              "difficultyrating": "2.19028",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4938801",
-              "version": "Dear Neku",
-              "difficultyrating": "4.88613",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4942837",
-              "version": "Dear Shadow (Easy)",
-              "difficultyrating": "1.80958",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5024689",
-              "version": "Dear SUISEI (Insane)",
-              "difficultyrating": "4.32299",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5130512",
-              "version": "Dear KeyWee (Hard)",
-              "difficultyrating": "3.49634",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true,
-          "favourite_count": "53",
-          "playcount": "19156"
         }
       ],
       "guestDifficulties": [],
@@ -39186,7 +39675,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 28
       },
-      "lastUpdated": "2026-12-16T13:20:03.598Z"
+      "lastUpdated": "2026-12-30T09:09:16.570Z"
     },
     {
       "user_id": "4729546",
@@ -40516,7 +41005,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 24
       },
-      "lastUpdated": "2026-12-16T13:20:03.598Z"
+      "lastUpdated": "2026-12-30T09:09:16.570Z"
     },
     {
       "user_id": "4761930",
@@ -41469,7 +41958,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 17
       },
-      "lastUpdated": "2026-12-16T13:20:03.598Z"
+      "lastUpdated": "2026-12-30T09:09:16.570Z"
     },
     {
       "user_id": "1834516",
@@ -42119,7 +42608,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 12
       },
-      "lastUpdated": "2026-12-16T13:20:03.598Z"
+      "lastUpdated": "2026-12-30T09:09:16.570Z"
     },
     {
       "user_id": "4632730",
@@ -42552,7 +43041,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 7
       },
-      "lastUpdated": "2026-12-16T13:20:03.598Z"
+      "lastUpdated": "2026-12-30T09:09:16.570Z"
     },
     {
       "user_id": "1740102",
@@ -42894,7 +43383,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 6
       },
-      "lastUpdated": "2026-12-16T13:20:03.598Z"
+      "lastUpdated": "2026-12-30T09:09:16.570Z"
     },
     {
       "user_id": "2498731",
@@ -43236,7 +43725,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 6
       },
-      "lastUpdated": "2026-12-16T13:20:03.598Z"
+      "lastUpdated": "2026-12-30T09:09:16.570Z"
     },
     {
       "user_id": "2490015",
@@ -43478,7 +43967,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 4
       },
-      "lastUpdated": "2026-12-16T13:20:03.598Z"
+      "lastUpdated": "2026-12-30T09:09:16.570Z"
     },
     {
       "user_id": "8172283",
@@ -43673,33 +44162,16 @@
       ],
       "beatmapsets": [
         {
-          "beatmapset_id": "1546722",
-          "title": "AO-Infinity",
-          "artist": "Seiryu",
-          "creator": "-Story-",
-          "approved_date": "2022-11-07 22:24:11",
+          "beatmapset_id": "1695393",
+          "title": "sink to the deep sea world",
+          "artist": "Chroma",
+          "creator": "Story",
+          "approved_date": "2026-12-06 16:30:49",
           "difficulties": [
             {
-              "beatmap_id": "3161154",
-              "version": "Road to Carry",
-              "difficultyrating": "7.13756",
-              "mode": "2",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "978329",
-          "title": "CYBER INDUCTANCE",
-          "artist": "DJ SHARPNEL",
-          "creator": "-Story-",
-          "approved_date": "2025-08-08 15:28:20",
-          "difficulties": [
-            {
-              "beatmap_id": "3336725",
-              "version": "Dustamina",
-              "difficultyrating": "7.97553",
+              "beatmap_id": "3464138",
+              "version": "A Lovely Story in the Sea",
+              "difficultyrating": "7.96798",
               "mode": "2",
               "isGuestDiff": false
             }
@@ -43724,23 +44196,38 @@
           "isOwnMapset": true
         },
         {
-          "beatmapset_id": "1695393",
-          "title": "sink to the deep sea world",
-          "artist": "Chroma",
-          "creator": "Story",
-          "approved_date": "2026-12-06 16:30:49",
+          "beatmapset_id": "978329",
+          "title": "CYBER INDUCTANCE",
+          "artist": "DJ SHARPNEL",
+          "creator": "-Story-",
+          "approved_date": "2025-08-08 15:28:20",
           "difficulties": [
             {
-              "beatmap_id": "3464138",
-              "version": "A Lovely Story in the Sea",
-              "difficultyrating": "7.96798",
+              "beatmap_id": "3336725",
+              "version": "Dustamina",
+              "difficultyrating": "7.97553",
               "mode": "2",
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "95",
-          "playcount": "711"
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "1546722",
+          "title": "AO-Infinity",
+          "artist": "Seiryu",
+          "creator": "-Story-",
+          "approved_date": "2022-11-07 22:24:11",
+          "difficulties": [
+            {
+              "beatmap_id": "3161154",
+              "version": "Road to Carry",
+              "difficultyrating": "7.13756",
+              "mode": "2",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
         }
       ],
       "guestDifficulties": [],
@@ -43752,7 +44239,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 4
       },
-      "lastUpdated": "2026-12-16T13:20:03.598Z"
+      "lastUpdated": "2026-12-30T09:09:16.570Z"
     },
     {
       "user_id": "555",
@@ -43961,7 +44448,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 3
       },
-      "lastUpdated": "2026-12-16T13:20:03.598Z"
+      "lastUpdated": "2026-12-30T09:09:16.570Z"
     },
     {
       "user_id": "101521",
@@ -44150,7 +44637,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 3
       },
-      "lastUpdated": "2026-12-16T13:20:03.598Z"
+      "lastUpdated": "2026-12-30T09:09:16.570Z"
     },
     {
       "user_id": "1866926",
@@ -44341,7 +44828,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 3
       },
-      "lastUpdated": "2026-12-16T13:20:03.598Z"
+      "lastUpdated": "2026-12-30T09:09:16.570Z"
     },
     {
       "user_id": "1961",
@@ -44479,7 +44966,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 2
       },
-      "lastUpdated": "2026-12-16T13:20:03.598Z"
+      "lastUpdated": "2026-12-30T09:09:16.570Z"
     },
     {
       "user_id": "41568",
@@ -44617,7 +45104,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 2
       },
-      "lastUpdated": "2026-12-16T13:20:03.598Z"
+      "lastUpdated": "2026-12-30T09:09:16.570Z"
     }
   ]
 }

@@ -5,7 +5,7 @@
     "demonym": "Pakistan",
     "nativeName": "Pakistan"
   },
-  "lastUpdated": "2026-12-16T13:20:36.530Z",
+  "lastUpdated": "2026-12-30T09:09:54.263Z",
   "totalMappers": 2,
   "totalBeatmaps": 268,
   "totalBeatmapsets": 64,
@@ -14021,7 +14021,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 262
       },
-      "lastUpdated": "2026-12-16T13:20:36.530Z"
+      "lastUpdated": "2026-12-30T09:09:54.263Z"
     },
     {
       "user_id": "27213915",
@@ -14302,30 +14302,6 @@
       ],
       "beatmapsets": [
         {
-          "beatmapset_id": "2457105",
-          "title": "Good Morning",
-          "artist": "Jami Lynne",
-          "creator": "Frank_WhyNot",
-          "approved_date": "2026-01-12 11:03:45",
-          "difficulties": [
-            {
-              "beatmap_id": "5371567",
-              "version": "Morning Starts Without Me",
-              "difficultyrating": "2.46147",
-              "mode": "3",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5373347",
-              "version": "Normal",
-              "difficultyrating": "1.72843",
-              "mode": "3",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
           "beatmapset_id": "2535898",
           "title": "You Would Never",
           "artist": "Jazz Emu",
@@ -14361,9 +14337,31 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "22",
-          "playcount": "1368"
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2457105",
+          "title": "Good Morning",
+          "artist": "Jami Lynne",
+          "creator": "Frank_WhyNot",
+          "approved_date": "2026-01-12 11:03:45",
+          "difficulties": [
+            {
+              "beatmap_id": "5371567",
+              "version": "Morning Starts Without Me",
+              "difficultyrating": "2.46147",
+              "mode": "3",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5373347",
+              "version": "Normal",
+              "difficultyrating": "1.72843",
+              "mode": "3",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
         }
       ],
       "guestDifficulties": [],
@@ -14375,7 +14373,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 6
       },
-      "lastUpdated": "2026-12-16T13:20:36.530Z"
+      "lastUpdated": "2026-12-30T09:09:54.263Z"
     }
   ]
 }
