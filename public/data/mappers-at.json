@@ -5,11 +5,11 @@
     "demonym": "Austria",
     "nativeName": "Austria"
   },
-  "lastUpdated": "2026-12-17T08:15:24.806Z",
+  "lastUpdated": "2026-12-31T09:08:14.655Z",
   "totalMappers": 4,
-  "totalBeatmaps": 204,
-  "totalBeatmapsets": 67,
-  "totalOwnBeatmapsets": 67,
+  "totalBeatmaps": 208,
+  "totalBeatmapsets": 68,
+  "totalOwnBeatmapsets": 68,
   "totalGuestBeatmapsets": 0,
   "totalGuestDiffs": 0,
   "totalOwnDifficulties": 202,
@@ -22,13 +22,189 @@
         "NyalettOwO x3"
       ],
       "country": "AT",
-      "rankedBeatmaps": 143,
-      "rankedBeatmapsets": 54,
-      "ownBeatmapsets": 54,
+      "rankedBeatmaps": 147,
+      "rankedBeatmapsets": 55,
+      "ownBeatmapsets": 55,
       "guestBeatmapsets": 0,
       "totalGuestDiffs": 0,
       "ownDifficulties": 141,
       "beatmaps": [
+        {
+          "beatmapset_id": "2670427",
+          "beatmap_id": "6058463",
+          "approved": "1",
+          "total_length": "33",
+          "hit_length": "32",
+          "version": "Cup",
+          "file_md5": "d3fd8d7b81db00d10469df8dde2f5c5c",
+          "diff_size": "2.5",
+          "diff_overall": "6",
+          "diff_approach": "6",
+          "diff_drain": "2",
+          "mode": "2",
+          "count_normal": "36",
+          "count_slider": "21",
+          "count_spinner": "1",
+          "submit_date": "2026-12-14 19:44:34",
+          "approved_date": "2026-12-25 16:47:31",
+          "last_update": "2026-12-18 14:05:08",
+          "artist": "coolduck",
+          "artist_unicode": "coolduck",
+          "title": "Meisho Doto Funk",
+          "title_unicode": "Meisho Doto Funk",
+          "creator": "Daletto",
+          "creator_id": "7592136",
+          "bpm": "130",
+          "source": "",
+          "tags": "hex -hex- desu novelty videogame video game プリティーダービー メイショウドトウ misaki watada 和多田美咲 japanese mambo umamusume phonk meme remix electronic tiktok tik-tok uma musume pretty derby horse",
+          "genre_id": "7",
+          "language_id": "3",
+          "favourite_count": "25",
+          "rating": "8.71429",
+          "storyboard": "0",
+          "video": "0",
+          "download_unavailable": "0",
+          "audio_unavailable": "0",
+          "playcount": "498",
+          "passcount": "285",
+          "packs": null,
+          "max_combo": "78",
+          "diff_aim": "1.12768",
+          "diff_speed": null,
+          "difficultyrating": "1.12768"
+        },
+        {
+          "beatmapset_id": "2670427",
+          "beatmap_id": "6058659",
+          "approved": "1",
+          "total_length": "33",
+          "hit_length": "32",
+          "version": "Salad",
+          "file_md5": "6b051a1f1298a32daeedf271d3c20176",
+          "diff_size": "3.2",
+          "diff_overall": "7",
+          "diff_approach": "7",
+          "diff_drain": "3",
+          "mode": "2",
+          "count_normal": "32",
+          "count_slider": "30",
+          "count_spinner": "1",
+          "submit_date": "2026-12-14 19:44:34",
+          "approved_date": "2026-12-25 16:47:31",
+          "last_update": "2026-12-18 14:05:08",
+          "artist": "coolduck",
+          "artist_unicode": "coolduck",
+          "title": "Meisho Doto Funk",
+          "title_unicode": "Meisho Doto Funk",
+          "creator": "Daletto",
+          "creator_id": "7592136",
+          "bpm": "130",
+          "source": "",
+          "tags": "hex -hex- desu novelty videogame video game プリティーダービー メイショウドトウ misaki watada 和多田美咲 japanese mambo umamusume phonk meme remix electronic tiktok tik-tok uma musume pretty derby horse",
+          "genre_id": "7",
+          "language_id": "3",
+          "favourite_count": "25",
+          "rating": "8.71429",
+          "storyboard": "0",
+          "video": "0",
+          "download_unavailable": "0",
+          "audio_unavailable": "0",
+          "playcount": "509",
+          "passcount": "219",
+          "packs": null,
+          "max_combo": "92",
+          "diff_aim": "1.6548",
+          "diff_speed": null,
+          "difficultyrating": "1.6548"
+        },
+        {
+          "beatmapset_id": "2670427",
+          "beatmap_id": "6058785",
+          "approved": "1",
+          "total_length": "33",
+          "hit_length": "32",
+          "version": "Platter",
+          "file_md5": "32fc04f874eeb0c5bdaffa6c4bad6f2b",
+          "diff_size": "3.9",
+          "diff_overall": "8",
+          "diff_approach": "8",
+          "diff_drain": "4",
+          "mode": "2",
+          "count_normal": "32",
+          "count_slider": "43",
+          "count_spinner": "1",
+          "submit_date": "2026-12-14 19:44:34",
+          "approved_date": "2026-12-25 16:47:31",
+          "last_update": "2026-12-18 14:05:08",
+          "artist": "coolduck",
+          "artist_unicode": "coolduck",
+          "title": "Meisho Doto Funk",
+          "title_unicode": "Meisho Doto Funk",
+          "creator": "Daletto",
+          "creator_id": "7592136",
+          "bpm": "130",
+          "source": "",
+          "tags": "hex -hex- desu novelty videogame video game プリティーダービー メイショウドトウ misaki watada 和多田美咲 japanese mambo umamusume phonk meme remix electronic tiktok tik-tok uma musume pretty derby horse",
+          "genre_id": "7",
+          "language_id": "3",
+          "favourite_count": "25",
+          "rating": "8.71429",
+          "storyboard": "0",
+          "video": "0",
+          "download_unavailable": "0",
+          "audio_unavailable": "0",
+          "playcount": "642",
+          "passcount": "226",
+          "packs": null,
+          "max_combo": "118",
+          "diff_aim": "2.35415",
+          "diff_speed": null,
+          "difficultyrating": "2.35415"
+        },
+        {
+          "beatmapset_id": "2670427",
+          "beatmap_id": "6060440",
+          "approved": "1",
+          "total_length": "33",
+          "hit_length": "32",
+          "version": "Hex's Awawawawa",
+          "file_md5": "aa30b37a56f9db79f87298a6e0a01c68",
+          "diff_size": "4.6",
+          "diff_overall": "9",
+          "diff_approach": "9",
+          "diff_drain": "5",
+          "mode": "2",
+          "count_normal": "42",
+          "count_slider": "53",
+          "count_spinner": "1",
+          "submit_date": "2026-12-14 19:44:34",
+          "approved_date": "2026-12-25 16:47:31",
+          "last_update": "2026-12-18 14:05:08",
+          "artist": "coolduck",
+          "artist_unicode": "coolduck",
+          "title": "Meisho Doto Funk",
+          "title_unicode": "Meisho Doto Funk",
+          "creator": "Daletto",
+          "creator_id": "7592136",
+          "bpm": "130",
+          "source": "",
+          "tags": "hex -hex- desu novelty videogame video game プリティーダービー メイショウドトウ misaki watada 和多田美咲 japanese mambo umamusume phonk meme remix electronic tiktok tik-tok uma musume pretty derby horse",
+          "genre_id": "7",
+          "language_id": "3",
+          "favourite_count": "25",
+          "rating": "8.71429",
+          "storyboard": "0",
+          "video": "0",
+          "download_unavailable": "0",
+          "audio_unavailable": "0",
+          "playcount": "718",
+          "passcount": "190",
+          "packs": null,
+          "max_combo": "150",
+          "diff_aim": "3.10337",
+          "diff_speed": null,
+          "difficultyrating": "3.10337"
+        },
         {
           "beatmapset_id": "2581072",
           "beatmap_id": "5752996",
@@ -7863,18 +8039,56 @@
             }
           ],
           "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2670427",
+          "title": "Meisho Doto Funk",
+          "artist": "coolduck",
+          "creator": "Daletto",
+          "approved_date": "2026-12-25 16:47:31",
+          "difficulties": [
+            {
+              "beatmap_id": "6058463",
+              "version": "Cup",
+              "difficultyrating": "1.12768",
+              "mode": "2",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "6058659",
+              "version": "Salad",
+              "difficultyrating": "1.6548",
+              "mode": "2",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "6058785",
+              "version": "Platter",
+              "difficultyrating": "2.35415",
+              "mode": "2",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "6060440",
+              "version": "Hex's Awawawawa",
+              "difficultyrating": "3.10337",
+              "mode": "2",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
         }
       ],
       "guestDifficulties": [],
       "stats": {
-        "totalBeatmaps": 143,
-        "totalBeatmapsets": 54,
-        "ownBeatmapsets": 54,
+        "totalBeatmaps": 147,
+        "totalBeatmapsets": 55,
+        "ownBeatmapsets": 55,
         "guestBeatmapsets": 0,
         "totalGuestDiffs": 0,
-        "ownDifficulties": 143
+        "ownDifficulties": 147
       },
-      "lastUpdated": "2026-12-17T08:15:24.806Z"
+      "lastUpdated": "2026-12-31T09:08:14.655Z"
     },
     {
       "user_id": "11904298",
@@ -9742,255 +9956,30 @@
       ],
       "beatmapsets": [
         {
-          "beatmapset_id": "1837976",
-          "title": "white light",
-          "artist": "fhana",
-          "creator": "Sekiri",
-          "approved_date": "2022-09-24 02:05:47",
-          "difficulties": [
-            {
-              "beatmap_id": "3773976",
-              "version": "Leaving The Melancholic Past, As I'm Walking Towards The Horizon.",
-              "difficultyrating": "5.7725",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2071577",
-          "title": "Entertainment (TV Size)",
-          "artist": "Mili",
-          "creator": "Sekiri",
-          "approved_date": "2024-05-16 14:23:55",
-          "difficulties": [
-            {
-              "beatmap_id": "4375299",
-              "version": "Phynta's Another",
-              "difficultyrating": "5.10919",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4375743",
-              "version": "hakashii's Normal",
-              "difficultyrating": "2.22023",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4375807",
-              "version": "Hard feat. hakashii",
-              "difficultyrating": "3.09645",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4376465",
-              "version": "Amon's Expert",
-              "difficultyrating": "5.30957",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4377564",
-              "version": "Vengeance",
-              "difficultyrating": "5.93186",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4475754",
-              "version": "careIess' Insane",
-              "difficultyrating": "4.49774",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2131914",
-          "title": "Musou Kyoku -Traeumerei-",
-          "artist": "RONDO",
-          "creator": "Sekiri",
-          "approved_date": "2024-10-20 21:43:35",
-          "difficulties": [
-            {
-              "beatmap_id": "4538347",
-              "version": "Crissa's Extreme",
-              "difficultyrating": "8.36151",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4538348",
-              "version": "Extra",
-              "difficultyrating": "6.92655",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4538350",
-              "version": "Sukiru's Hard",
-              "difficultyrating": "4.01937",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4630395",
-              "version": "Adinda's Insane",
-              "difficultyrating": "4.81942",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4647233",
-              "version": "PaRaDogi's Expert",
-              "difficultyrating": "5.61876",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2247535",
-          "title": "The 7th Element",
-          "artist": "Vitas",
-          "creator": "whalermelon",
-          "approved_date": "2025-01-02 21:02:47",
-          "difficulties": [
-            {
-              "beatmap_id": "4778985",
-              "version": "Insane",
-              "difficultyrating": "4.26649",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4831777",
-              "version": "Ducky-'s Hard",
-              "difficultyrating": "3.52883",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2354913",
-          "title": "Atlas",
-          "artist": "Good Kid",
-          "creator": "whalermelon",
-          "approved_date": "2025-07-10 14:46:41",
-          "difficulties": [
-            {
-              "beatmap_id": "5070290",
-              "version": "ethan's this is a humanly reference",
-              "difficultyrating": "6.91652",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5070291",
-              "version": "expert",
-              "difficultyrating": "5.60552",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5071535",
-              "version": "boifrosty's insane",
-              "difficultyrating": "5.15298",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5072432",
-              "version": "hakashii & whalermelon's normal",
-              "difficultyrating": "2.83563",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5083823",
-              "version": "careIess & ethan's throwback extra",
-              "difficultyrating": "6.60145",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "5094899",
-              "version": "shiny braixen's hard",
-              "difficultyrating": "3.99607",
-              "mode": "0",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "1863796",
-          "title": "Tatakai",
-          "artist": "Yoshiaki Fujisawa",
+          "beatmapset_id": "2310711",
+          "title": "Euclase",
+          "artist": "TEARS OF TRAGEDY",
           "creator": "topXD",
-          "approved_date": "2026-06-27 18:55:04",
+          "approved_date": "2026-11-25 14:03:25",
           "difficulties": [
             {
-              "beatmap_id": "3832831",
-              "version": "rhodochrosite",
-              "difficultyrating": "7.79539",
+              "beatmap_id": "4943278",
+              "version": "collab extra",
+              "difficultyrating": "7.55339",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "4030678",
-              "version": "normal feat. sylia",
-              "difficultyrating": "2.2733",
+              "beatmap_id": "4951914",
+              "version": "expert",
+              "difficultyrating": "5.96189",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "4035884",
-              "version": "mint_'s insane",
-              "difficultyrating": "4.99206",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4080975",
-              "version": "bekko's special another",
-              "difficultyrating": "5.29129",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4174392",
-              "version": "hakashii's hard",
-              "difficultyrating": "3.04378",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4174981",
-              "version": "amats' easy",
-              "difficultyrating": "1.61666",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4182424",
-              "version": "amon's light insane",
-              "difficultyrating": "4.35114",
-              "mode": "0",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "4437568",
-              "version": "hamano's pearl feat. ruvari",
-              "difficultyrating": "7.36729",
+              "beatmap_id": "5604252",
+              "version": "bazuso's decaying prophecy",
+              "difficultyrating": "6.82584",
               "mode": "0",
               "isGuestDiff": false
             }
@@ -10082,42 +10071,263 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "101",
-          "playcount": "35039"
+          "isOwnMapset": true
         },
         {
-          "beatmapset_id": "2310711",
-          "title": "Euclase",
-          "artist": "TEARS OF TRAGEDY",
+          "beatmapset_id": "1863796",
+          "title": "Tatakai",
+          "artist": "Yoshiaki Fujisawa",
           "creator": "topXD",
-          "approved_date": "2026-11-25 14:03:25",
+          "approved_date": "2026-06-27 18:55:04",
           "difficulties": [
             {
-              "beatmap_id": "4943278",
-              "version": "collab extra",
-              "difficultyrating": "7.55339",
+              "beatmap_id": "3832831",
+              "version": "rhodochrosite",
+              "difficultyrating": "7.79539",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "4951914",
-              "version": "expert",
-              "difficultyrating": "5.96189",
+              "beatmap_id": "4030678",
+              "version": "normal feat. sylia",
+              "difficultyrating": "2.2733",
               "mode": "0",
               "isGuestDiff": false
             },
             {
-              "beatmap_id": "5604252",
-              "version": "bazuso's decaying prophecy",
-              "difficultyrating": "6.82584",
+              "beatmap_id": "4035884",
+              "version": "mint_'s insane",
+              "difficultyrating": "4.99206",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4080975",
+              "version": "bekko's special another",
+              "difficultyrating": "5.29129",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4174392",
+              "version": "hakashii's hard",
+              "difficultyrating": "3.04378",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4174981",
+              "version": "amats' easy",
+              "difficultyrating": "1.61666",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4182424",
+              "version": "amon's light insane",
+              "difficultyrating": "4.35114",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4437568",
+              "version": "hamano's pearl feat. ruvari",
+              "difficultyrating": "7.36729",
               "mode": "0",
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "53",
-          "playcount": "7644"
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2354913",
+          "title": "Atlas",
+          "artist": "Good Kid",
+          "creator": "whalermelon",
+          "approved_date": "2025-07-10 14:46:41",
+          "difficulties": [
+            {
+              "beatmap_id": "5070290",
+              "version": "ethan's this is a humanly reference",
+              "difficultyrating": "6.91652",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5070291",
+              "version": "expert",
+              "difficultyrating": "5.60552",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5071535",
+              "version": "boifrosty's insane",
+              "difficultyrating": "5.15298",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5072432",
+              "version": "hakashii & whalermelon's normal",
+              "difficultyrating": "2.83563",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5083823",
+              "version": "careIess & ethan's throwback extra",
+              "difficultyrating": "6.60145",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "5094899",
+              "version": "shiny braixen's hard",
+              "difficultyrating": "3.99607",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2247535",
+          "title": "The 7th Element",
+          "artist": "Vitas",
+          "creator": "whalermelon",
+          "approved_date": "2025-01-02 21:02:47",
+          "difficulties": [
+            {
+              "beatmap_id": "4778985",
+              "version": "Insane",
+              "difficultyrating": "4.26649",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4831777",
+              "version": "Ducky-'s Hard",
+              "difficultyrating": "3.52883",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2131914",
+          "title": "Musou Kyoku -Traeumerei-",
+          "artist": "RONDO",
+          "creator": "Sekiri",
+          "approved_date": "2024-10-20 21:43:35",
+          "difficulties": [
+            {
+              "beatmap_id": "4538347",
+              "version": "Crissa's Extreme",
+              "difficultyrating": "8.36151",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4538348",
+              "version": "Extra",
+              "difficultyrating": "6.92655",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4538350",
+              "version": "Sukiru's Hard",
+              "difficultyrating": "4.01937",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4630395",
+              "version": "Adinda's Insane",
+              "difficultyrating": "4.81942",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4647233",
+              "version": "PaRaDogi's Expert",
+              "difficultyrating": "5.61876",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "2071577",
+          "title": "Entertainment (TV Size)",
+          "artist": "Mili",
+          "creator": "Sekiri",
+          "approved_date": "2024-05-16 14:23:55",
+          "difficulties": [
+            {
+              "beatmap_id": "4375299",
+              "version": "Phynta's Another",
+              "difficultyrating": "5.10919",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4375743",
+              "version": "hakashii's Normal",
+              "difficultyrating": "2.22023",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4375807",
+              "version": "Hard feat. hakashii",
+              "difficultyrating": "3.09645",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4376465",
+              "version": "Amon's Expert",
+              "difficultyrating": "5.30957",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4377564",
+              "version": "Vengeance",
+              "difficultyrating": "5.93186",
+              "mode": "0",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "4475754",
+              "version": "careIess' Insane",
+              "difficultyrating": "4.49774",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
+          "beatmapset_id": "1837976",
+          "title": "white light",
+          "artist": "fhana",
+          "creator": "Sekiri",
+          "approved_date": "2022-09-24 02:05:47",
+          "difficulties": [
+            {
+              "beatmap_id": "3773976",
+              "version": "Leaving The Melancholic Past, As I'm Walking Towards The Horizon.",
+              "difficultyrating": "5.7725",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
         }
       ],
       "guestDifficulties": [],
@@ -10129,7 +10339,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 42
       },
-      "lastUpdated": "2026-12-17T08:15:24.806Z"
+      "lastUpdated": "2026-12-31T09:08:14.655Z"
     },
     {
       "user_id": "73480",
@@ -11062,7 +11272,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 17
       },
-      "lastUpdated": "2026-12-17T08:15:24.806Z"
+      "lastUpdated": "2026-12-31T09:08:14.655Z"
     },
     {
       "user_id": "9458469",
@@ -11188,9 +11398,7 @@
               "isGuestDiff": false
             }
           ],
-          "isOwnMapset": true,
-          "favourite_count": "105",
-          "playcount": "5996"
+          "isOwnMapset": true
         }
       ],
       "guestDifficulties": [],
@@ -11202,7 +11410,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 2
       },
-      "lastUpdated": "2026-12-17T08:15:24.806Z"
+      "lastUpdated": "2026-12-31T09:08:14.655Z"
     }
   ]
 }

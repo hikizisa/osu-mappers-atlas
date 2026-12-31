@@ -1,6 +1,6 @@
 {
   "defaultCountry": "KR",
-  "generatedAt": "2026-12-30T09:09:56.744Z",
+  "generatedAt": "2026-12-31T09:08:43.743Z",
   "source": "https://osu.ppy.sh/rankings/osu/country",
   "countries": [
     {
@@ -145,7 +145,7 @@
       "nativeName": "Austria",
       "hasData": true,
       "mapperCount": 4,
-      "lastUpdated": "2026-12-17T08:15:24.806Z"
+      "lastUpdated": "2026-12-31T09:08:14.655Z"
     },
     {
       "code": "AZ",
@@ -765,8 +765,8 @@
       "demonym": "Greece",
       "nativeName": "Greece",
       "hasData": true,
-      "mapperCount": 5,
-      "lastUpdated": "2026-12-17T08:15:26.472Z"
+      "mapperCount": 6,
+      "lastUpdated": "2026-12-31T09:08:16.201Z"
     },
     {
       "code": "GL",
@@ -1503,8 +1503,8 @@
       "demonym": "Poland",
       "nativeName": "Poland",
       "hasData": true,
-      "mapperCount": 56,
-      "lastUpdated": "2026-12-17T08:15:28.449Z"
+      "mapperCount": 59,
+      "lastUpdated": "2026-12-31T09:08:18.606Z"
     },
     {
       "code": "PT",
