@@ -5,7 +5,7 @@
     "demonym": "Greece",
     "nativeName": "Greece"
   },
-  "lastUpdated": "2026-12-31T09:08:16.201Z",
+  "lastUpdated": "2027-01-01T09:31:35.536Z",
   "totalMappers": 6,
   "totalBeatmaps": 403,
   "totalBeatmapsets": 109,
@@ -13,7 +13,7 @@
   "totalGuestBeatmapsets": 0,
   "totalGuestDiffs": 0,
   "totalOwnDifficulties": 398,
-  "scanType": "full",
+  "scanType": "incremental",
   "mappers": [
     {
       "user_id": "3196091",
@@ -17942,7 +17942,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 333
       },
-      "lastUpdated": "2026-12-31T09:08:16.201Z"
+      "lastUpdated": "2027-01-01T09:31:35.536Z"
     },
     {
       "user_id": "5530",
@@ -19771,7 +19771,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 33
       },
-      "lastUpdated": "2026-12-31T09:08:16.201Z"
+      "lastUpdated": "2027-01-01T09:31:35.536Z"
     },
     {
       "user_id": "4625954",
@@ -20480,7 +20480,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 13
       },
-      "lastUpdated": "2026-12-31T09:08:16.201Z"
+      "lastUpdated": "2027-01-01T09:31:35.536Z"
     },
     {
       "user_id": "9315355",
@@ -20975,7 +20975,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 9
       },
-      "lastUpdated": "2026-12-31T09:08:16.201Z"
+      "lastUpdated": "2027-01-01T09:31:35.536Z"
     },
     {
       "user_id": "5572371",
@@ -21419,7 +21419,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 8
       },
-      "lastUpdated": "2026-12-31T09:08:16.201Z"
+      "lastUpdated": "2027-01-01T09:31:35.536Z"
     },
     {
       "user_id": "1990890",
@@ -21812,7 +21812,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 7
       },
-      "lastUpdated": "2026-12-31T09:08:16.201Z"
+      "lastUpdated": "2027-01-01T09:31:35.536Z"
     }
   ]
 }

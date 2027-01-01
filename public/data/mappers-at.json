@@ -5,7 +5,7 @@
     "demonym": "Austria",
     "nativeName": "Austria"
   },
-  "lastUpdated": "2026-12-31T09:08:14.655Z",
+  "lastUpdated": "2027-01-01T09:31:34.055Z",
   "totalMappers": 4,
   "totalBeatmaps": 208,
   "totalBeatmapsets": 68,
@@ -13,7 +13,7 @@
   "totalGuestBeatmapsets": 0,
   "totalGuestDiffs": 0,
   "totalOwnDifficulties": 202,
-  "scanType": "full",
+  "scanType": "incremental",
   "mappers": [
     {
       "user_id": "7592136",
@@ -6500,6 +6500,44 @@
       ],
       "beatmapsets": [
         {
+          "beatmapset_id": "2670427",
+          "title": "Meisho Doto Funk",
+          "artist": "coolduck",
+          "creator": "Daletto",
+          "approved_date": "2026-12-25 16:47:31",
+          "difficulties": [
+            {
+              "beatmap_id": "6058463",
+              "version": "Cup",
+              "difficultyrating": "1.12768",
+              "mode": "2",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "6058659",
+              "version": "Salad",
+              "difficultyrating": "1.6548",
+              "mode": "2",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "6058785",
+              "version": "Platter",
+              "difficultyrating": "2.35415",
+              "mode": "2",
+              "isGuestDiff": false
+            },
+            {
+              "beatmap_id": "6060440",
+              "version": "Hex's Awawawawa",
+              "difficultyrating": "3.10337",
+              "mode": "2",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        },
+        {
           "beatmapset_id": "2581072",
           "title": "Winter",
           "artist": "Synestia, Disembodied Tyrant",
@@ -8039,44 +8077,6 @@
             }
           ],
           "isOwnMapset": true
-        },
-        {
-          "beatmapset_id": "2670427",
-          "title": "Meisho Doto Funk",
-          "artist": "coolduck",
-          "creator": "Daletto",
-          "approved_date": "2026-12-25 16:47:31",
-          "difficulties": [
-            {
-              "beatmap_id": "6058463",
-              "version": "Cup",
-              "difficultyrating": "1.12768",
-              "mode": "2",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "6058659",
-              "version": "Salad",
-              "difficultyrating": "1.6548",
-              "mode": "2",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "6058785",
-              "version": "Platter",
-              "difficultyrating": "2.35415",
-              "mode": "2",
-              "isGuestDiff": false
-            },
-            {
-              "beatmap_id": "6060440",
-              "version": "Hex's Awawawawa",
-              "difficultyrating": "3.10337",
-              "mode": "2",
-              "isGuestDiff": false
-            }
-          ],
-          "isOwnMapset": true
         }
       ],
       "guestDifficulties": [],
@@ -8088,7 +8088,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 147
       },
-      "lastUpdated": "2026-12-31T09:08:14.655Z"
+      "lastUpdated": "2027-01-01T09:31:34.055Z"
     },
     {
       "user_id": "11904298",
@@ -10339,7 +10339,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 42
       },
-      "lastUpdated": "2026-12-31T09:08:14.655Z"
+      "lastUpdated": "2027-01-01T09:31:34.055Z"
     },
     {
       "user_id": "73480",
@@ -11272,7 +11272,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 17
       },
-      "lastUpdated": "2026-12-31T09:08:14.655Z"
+      "lastUpdated": "2027-01-01T09:31:34.055Z"
     },
     {
       "user_id": "9458469",
@@ -11410,7 +11410,7 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 2
       },
-      "lastUpdated": "2026-12-31T09:08:14.655Z"
+      "lastUpdated": "2027-01-01T09:31:34.055Z"
     }
   ]
 }
