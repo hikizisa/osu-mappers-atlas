@@ -5,14 +5,14 @@
     "demonym": "Iceland",
     "nativeName": "Iceland"
   },
-  "lastUpdated": "2026-12-21T08:40:03.499Z",
-  "totalMappers": 1,
-  "totalBeatmaps": 88,
-  "totalBeatmapsets": 19,
-  "totalOwnBeatmapsets": 19,
+  "lastUpdated": "2027-01-01T10:53:55.706Z",
+  "totalMappers": 2,
+  "totalBeatmaps": 89,
+  "totalBeatmapsets": 20,
+  "totalOwnBeatmapsets": 20,
   "totalGuestBeatmapsets": 0,
   "totalGuestDiffs": 0,
-  "totalOwnDifficulties": 88,
+  "totalOwnDifficulties": 89,
   "scanType": "full",
   "mappers": [
     {
@@ -4717,7 +4717,96 @@
         "totalGuestDiffs": 0,
         "ownDifficulties": 88
       },
-      "lastUpdated": "2026-12-21T08:40:03.499Z"
+      "lastUpdated": "2027-01-01T10:53:55.706Z"
+    },
+    {
+      "user_id": "5134380",
+      "username": "rawrneru",
+      "aliases": [
+        "i love traps"
+      ],
+      "country": "IS",
+      "rankedBeatmaps": 1,
+      "rankedBeatmapsets": 1,
+      "ownBeatmapsets": 1,
+      "guestBeatmapsets": 0,
+      "totalGuestDiffs": 0,
+      "ownDifficulties": 1,
+      "beatmaps": [
+        {
+          "beatmapset_id": "746498",
+          "beatmap_id": "1573308",
+          "approved": "1",
+          "total_length": "292",
+          "hit_length": "291",
+          "version": "Hanabi",
+          "file_md5": "f915b1a2e611fed9b164de88bdc541c4",
+          "diff_size": "4",
+          "diff_overall": "8",
+          "diff_approach": "9.3",
+          "diff_drain": "5",
+          "mode": "0",
+          "count_normal": "674",
+          "count_slider": "569",
+          "count_spinner": "2",
+          "submit_date": "2018-03-09 21:40:29",
+          "approved_date": "2018-05-08 11:40:09",
+          "last_update": "2018-04-30 18:22:07",
+          "artist": "Shimotsuki Haruka",
+          "artist_unicode": "霜月はるか",
+          "title": "Youka to Yumeutsutsu",
+          "title_unicode": "妖花ト夢現",
+          "creator": "i love traps",
+          "creator_id": "5134380",
+          "bpm": "186",
+          "source": "",
+          "tags": "しちごさん。 753. absolute castaway 753×absolute castaway another flower 日山 尚 hiyama nao 塚越雄 tsukagoshi yuichiro nanosizemir ayakashibana",
+          "genre_id": "5",
+          "language_id": "3",
+          "favourite_count": "253",
+          "rating": "9.68455",
+          "storyboard": "0",
+          "video": "0",
+          "download_unavailable": "0",
+          "audio_unavailable": "0",
+          "playcount": "141237",
+          "passcount": "24741",
+          "packs": "S648",
+          "max_combo": "1884",
+          "diff_aim": "3.18759",
+          "diff_speed": "2.56257",
+          "difficultyrating": "5.95515"
+        }
+      ],
+      "beatmapsets": [
+        {
+          "beatmapset_id": "746498",
+          "title": "Youka to Yumeutsutsu",
+          "artist": "Shimotsuki Haruka",
+          "creator": "i love traps",
+          "approved_date": "2018-05-08 11:40:09",
+          "difficulties": [
+            {
+              "beatmap_id": "1573308",
+              "version": "Hanabi",
+              "difficultyrating": "5.95515",
+              "mode": "0",
+              "isGuestDiff": false
+            }
+          ],
+          "isOwnMapset": true
+        }
+      ],
+      "guestDifficulties": [],
+      "stats": {
+        "totalBeatmaps": 1,
+        "totalBeatmapsets": 1,
+        "ownBeatmapsets": 1,
+        "guestBeatmapsets": 0,
+        "totalGuestDiffs": 0,
+        "ownDifficulties": 1
+      },
+      "lastUpdated": "2027-01-01T10:53:55.706Z"
     }
   ]
 }

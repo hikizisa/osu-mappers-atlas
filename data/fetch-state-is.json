@@ -1,10 +1,13 @@
 {
-  "lastChecked": "2026-12-21T08:40:03.499Z",
+  "lastChecked": "2027-01-01T10:53:55.706Z",
   "mapperStates": {
+    "5134380": {
+      "lastBeatmapCheck": "2027-01-01T10:53:55.706Z"
+    },
     "12084288": {
-      "lastBeatmapCheck": "2026-12-21T08:40:03.499Z"
+      "lastBeatmapCheck": "2027-01-01T10:53:55.706Z"
     }
   },
-  "totalBeatmaps": 88,
-  "lastFullScan": "2026-12-21T08:40:03.499Z"
+  "totalBeatmaps": 89,
+  "lastFullScan": "2027-01-01T10:53:55.706Z"
 }

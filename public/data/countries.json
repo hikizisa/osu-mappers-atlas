@@ -1,6 +1,6 @@
 {
   "defaultCountry": "KR",
-  "generatedAt": "2027-01-01T09:32:02.574Z",
+  "generatedAt": "2027-01-01T10:54:48.441Z",
   "source": "https://osu.ppy.sh/rankings/osu/country",
   "countries": [
     {
@@ -144,8 +144,8 @@
       "demonym": "Austria",
       "nativeName": "Austria",
       "hasData": true,
-      "mapperCount": 4,
-      "lastUpdated": "2027-01-01T09:31:34.055Z"
+      "mapperCount": 14,
+      "lastUpdated": "2027-01-01T10:52:44.727Z"
     },
     {
       "code": "AZ",
@@ -396,8 +396,8 @@
       "demonym": "Chile",
       "nativeName": "Chile",
       "hasData": true,
-      "mapperCount": 22,
-      "lastUpdated": "2026-12-23T08:35:10.152Z"
+      "mapperCount": 53,
+      "lastUpdated": "2027-01-01T10:52:50.375Z"
     },
     {
       "code": "CN",
@@ -684,8 +684,8 @@
       "demonym": "France",
       "nativeName": "France",
       "hasData": true,
-      "mapperCount": 35,
-      "lastUpdated": "2026-12-29T09:19:26.135Z"
+      "mapperCount": 114,
+      "lastUpdated": "2027-01-01T10:53:11.743Z"
     },
     {
       "code": "GF",
@@ -891,8 +891,8 @@
       "demonym": "Iceland",
       "nativeName": "Iceland",
       "hasData": true,
-      "mapperCount": 1,
-      "lastUpdated": "2026-12-21T08:40:03.499Z"
+      "mapperCount": 2,
+      "lastUpdated": "2027-01-01T10:53:55.706Z"
     },
     {
       "code": "IN",
@@ -1422,8 +1422,8 @@
       "demonym": "Norway",
       "nativeName": "Norway",
       "hasData": true,
-      "mapperCount": 12,
-      "lastUpdated": "2026-12-27T08:32:10.327Z"
+      "mapperCount": 24,
+      "lastUpdated": "2027-01-01T10:53:56.544Z"
     },
     {
       "code": "OM",
@@ -1674,8 +1674,8 @@
       "demonym": "Serbia",
       "nativeName": "Serbia",
       "hasData": true,
-      "mapperCount": 4,
-      "lastUpdated": "2026-12-19T07:40:39.808Z"
+      "mapperCount": 6,
+      "lastUpdated": "2027-01-01T10:54:05.917Z"
     },
     {
       "code": "SC",
@@ -1863,8 +1863,8 @@
       "demonym": "Taiwan",
       "nativeName": "Taiwan",
       "hasData": true,
-      "mapperCount": 44,
-      "lastUpdated": "2026-12-25T08:49:46.798Z"
+      "mapperCount": 102,
+      "lastUpdated": "2027-01-01T10:54:08.310Z"
     },
     {
       "code": "TJ",
